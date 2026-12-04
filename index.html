@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Awesome GitHub Profile — design-led README templates your agent can fill in</title>
-<meta name="description" content="Forty-four design-led GitHub profile README templates. Paste one line into Claude Code, Cursor or Codex and it fills one in from your GitHub, fitted to the design.">
+<meta name="description" content="Forty-eight design-led GitHub profile README templates. Paste one line into Claude Code, Cursor or Codex and it fills one in from your GitHub, fitted to the design.">
 <meta property="og:title" content="Awesome GitHub Profile">
 <meta property="og:description" content="Design-led GitHub profile README templates your coding agent can fill in.">
 <meta property="og:image" content="assets/shared/og.png">
@@ -362,7 +362,7 @@
   </header>
 
   <section class="hero">
-    <span class="pill">44 templates, now installable by your coding agent</span>
+    <span class="pill">48 templates, now installable by your coding agent</span>
     <h1>profile READMEs <span>your agent fills in</span></h1>
     <p class="lede">Pick a design. Paste one line into Claude Code, Cursor or Codex. It writes the words from your GitHub, and a script fits every line to the layout — or refuses it.</p>
     <a class="btn" href="#collection">browse the templates
@@ -395,7 +395,7 @@
     <ol class="steps">
       <li>
         <h3>pick a template</h3>
-        <p>Forty-four designs, from a riso poster to a split-flap departures board. Each one says what it costs you: a file you commit, plain markdown, or a GitHub Action.</p>
+        <p>Forty-eight designs, from a riso poster to a split-flap departures board. Each one says what it costs you: a file you commit, plain markdown, or a GitHub Action.</p>
       </li>
       <li>
         <h3>paste one line into your agent</h3>
@@ -865,7 +865,7 @@ async function personalise(t) {
     try { render = (await import(`./${t.generator}`)).render } catch { render = null }
     if (studio.dataset.slug !== t.slug) return
   }
-  const base = () => (render ? render(values) : svgFile.svg)
+  const base = () => (render ? render(values, { locale }) : svgFile.svg)
 
   const update = () => {
     let over = 0

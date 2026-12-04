@@ -1,6 +1,6 @@
 # Awesome GitHub Profile
 
-> 44 design-led GitHub profile README templates across 15 categories. Every template can be filled in by an agent: a zero-dependency CLI writes the files and holds each line of text to what the design can fit.
+> 48 design-led GitHub profile README templates across 16 categories. Every template can be filled in by an agent: a zero-dependency CLI writes the files and holds each line of text to what the design can fit.
 
 Gallery: https://beydemirfurkan.github.io/awesome-github-profile/
 Repository: https://github.com/beydemirfurkan/awesome-github-profile
@@ -108,4 +108,11 @@ You need Node 18+, git and the GitHub CLI (`gh`, signed in) on the user's machin
 - [Cross-Stitch](https://beydemirfurkan.github.io/awesome-github-profile/assets/ephemera/cross-stitch.svg): `cross-stitch` — svg, intermediate. An embroidered sampler. Your motto, worked in crosses.
 - [Playbill](https://beydemirfurkan.github.io/awesome-github-profile/assets/ephemera/playbill.svg): `playbill` — svg, basic. A Victorian wood-type theatre bill, starring you.
 - [Mission Patch](https://beydemirfurkan.github.io/awesome-github-profile/assets/ephemera/mission-patch.svg): `mission-patch` — svg, intermediate. An embroidered mission patch, a name tape and your badges.
-- [Sheet Music](https://beydemirfurkan.github.io/awesome-github-profile/assets/ephemera/sheet-music.svg): `sheet-music` — svg, advanced. An engraved score whose melody spells your name.
+
+### Encoded
+
+- [Punch Card](https://beydemirfurkan.github.io/awesome-github-profile/assets/encoded/punch-card.svg): `punch-card` — svg, intermediate. An 80-column card, really punched with your FORTRAN line.
+- [Signal Flags](https://beydemirfurkan.github.io/awesome-github-profile/assets/encoded/signal-flags.svg): `signal-flags` — svg, intermediate. Your name, hoisted in international maritime signal flags.
+- [Braille](https://beydemirfurkan.github.io/awesome-github-profile/assets/encoded/braille.svg): `braille` — svg, intermediate. Your name embossed in braille. The light moves; the dots cast.
+- [Kilim](https://beydemirfurkan.github.io/awesome-github-profile/assets/encoded/kilim.svg): `kilim` — svg, advanced. A flat-woven kilim seeded by your name. Every name, a new rug.
+- [Sheet Music](https://beydemirfurkan.github.io/awesome-github-profile/assets/encoded/sheet-music.svg): `sheet-music` — svg, advanced. An engraved score whose melody spells your name.

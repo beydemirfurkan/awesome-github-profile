@@ -1,8 +1,8 @@
 {
   "generated": "scripts/build.mjs — do not edit by hand",
   "counts": {
-    "templates": 44,
-    "categories": 15
+    "templates": 48,
+    "categories": 16
   },
   "categories": [
     {
@@ -92,7 +92,13 @@
     {
       "id": "15-ephemera",
       "title": "Ephemera",
-      "tagline": "Things printed, stitched or flipped for a moment and kept for decades: a departures board, a weather chart, a sampler, a playbill, a mission patch, a score.",
+      "tagline": "Things printed, stitched or flipped for a moment and kept for decades: a departures board, a weather chart, a sampler, a playbill, a mission patch.",
+      "showcase": false
+    },
+    {
+      "id": "16-encoded",
+      "title": "Encoded",
+      "tagline": "Your name, run through a code: punched in Hollerith, hoisted in signal flags, embossed in braille, woven into a kilim, set to music. Type a different name and the artwork itself changes.",
       "showcase": false
     }
   ],
@@ -4678,10 +4684,360 @@
       "pitch": "An embroidered mission patch on flight-suit twill, with a hook-and-loop name tape, an arched rocker for your role and four qualification badges for your stack."
     },
     {
+      "slug": "punch-card",
+      "name": "Punch Card",
+      "category": "16-encoded",
+      "categoryTitle": "Encoded",
+      "kind": "svg",
+      "difficulty": "Intermediate",
+      "blurb": "An 80-column card, really punched with your FORTRAN line.",
+      "tags": [
+        "encoded",
+        "punch-card",
+        "fortran",
+        "retro-computing",
+        "self-hosted"
+      ],
+      "asset": "assets/encoded/punch-card.svg",
+      "href": "templates/16-encoded/punch-card/",
+      "picture": false,
+      "services": [],
+      "generator": "generators/punch-card.mjs",
+      "placeholders": [
+        {
+          "token": "statement",
+          "where": "markdown",
+          "description": "The FORTRAN statement punched into columns 7–72 — also the image alt text, upper-cased. Letters, digits and FORTRAN punctuation; accents are punched without them",
+          "example": "PRINT *, 'HELLO, I AM JANE DOE'",
+          "fits": "66 chars"
+        },
+        {
+          "token": "about",
+          "where": "markdown",
+          "description": "A short paragraph",
+          "example": "I still number my releases like card decks: in order, and labelled in case I drop them."
+        },
+        {
+          "token": "project_*_name",
+          "where": "markdown",
+          "description": "Project name, one per bullet (one–three)",
+          "example": "tidy-sql"
+        },
+        {
+          "token": "project_*_desc",
+          "where": "markdown",
+          "description": "One line on what it is",
+          "example": "a formatter people stopped arguing about"
+        },
+        {
+          "token": "website",
+          "where": "markdown",
+          "description": "Domain shown to the reader",
+          "example": "jane.dev"
+        },
+        {
+          "token": "website_url",
+          "where": "markdown",
+          "description": "Site URL with protocol",
+          "example": "https://jane.dev"
+        },
+        {
+          "token": "username",
+          "where": "markdown",
+          "description": "GitHub username",
+          "example": "janedoe"
+        },
+        {
+          "token": "sequence",
+          "where": "asset",
+          "description": "Identification field, columns 73–80: initials and a sequence number",
+          "example": "JD000010",
+          "fits": "8 chars"
+        },
+        {
+          "token": "name",
+          "where": "asset",
+          "description": "Programmer on the job ticket, upper-cased",
+          "example": "Jane Doe",
+          "fits": "17 chars"
+        },
+        {
+          "token": "role",
+          "where": "asset",
+          "description": "Department on the job ticket, upper-cased",
+          "example": "Backend systems",
+          "fits": "22 chars"
+        },
+        {
+          "token": "remark_*",
+          "where": "asset",
+          "description": "A remark on the ticket (one–two)",
+          "example": "runs first time, mostly",
+          "fits": "24 chars"
+        }
+      ],
+      "credits": [],
+      "sample": "<p align=\"center\">\n  <img src=\"./assets/punch-card.svg\" alt=\"{{statement}}\" width=\"100%\" />\n</p>\n\n{{about}}\n\n- **{{project_one_name}}** — {{project_one_desc}}\n- **{{project_two_name}}** — {{project_two_desc}}\n- **{{project_three_name}}** — {{project_three_desc}}\n\n[{{website}}]({{website_url}}) · [GitHub](https://github.com/{{username}})",
+      "agentPrompt": "Set up the Punch Card template from https://beydemirfurkan.github.io/awesome-github-profile/llms.txt in my GitHub profile repo.",
+      "pitch": "A manila 80-column card punched in real Hollerith code with a FORTRAN statement you write — the holes are computed from the text, so the card reads back exactly what it prints."
+    },
+    {
+      "slug": "signal-flags",
+      "name": "Signal Flags",
+      "category": "16-encoded",
+      "categoryTitle": "Encoded",
+      "kind": "svg",
+      "difficulty": "Intermediate",
+      "blurb": "Your name, hoisted in international maritime signal flags.",
+      "tags": [
+        "encoded",
+        "maritime",
+        "flags",
+        "nautical",
+        "self-hosted"
+      ],
+      "asset": "assets/encoded/signal-flags.svg",
+      "href": "templates/16-encoded/signal-flags/",
+      "picture": false,
+      "services": [],
+      "generator": "generators/signal-flags.mjs",
+      "placeholders": [
+        {
+          "token": "name",
+          "where": "markdown",
+          "description": "Display name — also hoisted in flags and written on the signal-book page",
+          "example": "Jane Doe",
+          "fits": "16 chars"
+        },
+        {
+          "token": "about",
+          "where": "markdown",
+          "description": "A short paragraph",
+          "example": "Steady hand on the backend; signals early, signals often."
+        },
+        {
+          "token": "project_*_name",
+          "where": "markdown",
+          "description": "Project name, one per bullet (one–three)",
+          "example": "tidy-sql"
+        },
+        {
+          "token": "project_*_desc",
+          "where": "markdown",
+          "description": "One line on what it is",
+          "example": "a formatter people stopped arguing about"
+        },
+        {
+          "token": "website",
+          "where": "markdown",
+          "description": "Domain shown to the reader",
+          "example": "jane.dev"
+        },
+        {
+          "token": "website_url",
+          "where": "markdown",
+          "description": "Site URL with protocol",
+          "example": "https://jane.dev"
+        },
+        {
+          "token": "username",
+          "where": "markdown",
+          "description": "GitHub username",
+          "example": "janedoe"
+        },
+        {
+          "token": "tagline",
+          "where": "asset",
+          "description": "Italic line on the signal-book page",
+          "example": "signalling from the backend",
+          "fits": "34 chars"
+        },
+        {
+          "token": "vessel",
+          "where": "asset",
+          "description": "Your vessel — a ship name for your company, team or project",
+          "example": "MV Pull Request",
+          "fits": "22 chars"
+        }
+      ],
+      "credits": [],
+      "sample": "<p align=\"center\">\n  <img src=\"./assets/signal-flags.svg\" alt=\"{{name}}, in signal flags\" width=\"100%\" />\n</p>\n\n{{about}}\n\n- **{{project_one_name}}** — {{project_one_desc}}\n- **{{project_two_name}}** — {{project_two_desc}}\n- **{{project_three_name}}** — {{project_three_desc}}\n\n[{{website}}]({{website_url}}) · [GitHub](https://github.com/{{username}})",
+      "agentPrompt": "Set up the Signal Flags template from https://beydemirfurkan.github.io/awesome-github-profile/llms.txt in my GitHub profile repo.",
+      "pitch": "Your name hoisted from a ship's yard in the International Code of Signals: one flag per letter, read top to bottom, one hoist per word — recomputed for whatever name you fill in."
+    },
+    {
+      "slug": "braille",
+      "name": "Braille",
+      "category": "16-encoded",
+      "categoryTitle": "Encoded",
+      "kind": "svg",
+      "difficulty": "Intermediate",
+      "blurb": "Your name embossed in braille. The light moves; the dots cast.",
+      "tags": [
+        "encoded",
+        "braille",
+        "emboss",
+        "minimal",
+        "self-hosted"
+      ],
+      "asset": "assets/encoded/braille.svg",
+      "href": "templates/16-encoded/braille/",
+      "picture": false,
+      "services": [],
+      "generator": "generators/braille.mjs",
+      "placeholders": [
+        {
+          "token": "name",
+          "where": "markdown",
+          "description": "Display name — embossed in large braille and printed beneath",
+          "example": "Jane Doe",
+          "fits": "15 chars"
+        },
+        {
+          "token": "tagline",
+          "where": "markdown",
+          "description": "A line about you — embossed in smaller braille and printed beneath",
+          "example": "builds quiet, sturdy software",
+          "fits": "40 chars"
+        },
+        {
+          "token": "about",
+          "where": "markdown",
+          "description": "A short paragraph",
+          "example": "Accessibility is the default, not the feature."
+        },
+        {
+          "token": "project_*_name",
+          "where": "markdown",
+          "description": "Project name, one per bullet (one–three)",
+          "example": "tidy-sql"
+        },
+        {
+          "token": "project_*_desc",
+          "where": "markdown",
+          "description": "One line on what it is",
+          "example": "a formatter people stopped arguing about"
+        },
+        {
+          "token": "website",
+          "where": "markdown",
+          "description": "Domain shown to the reader",
+          "example": "jane.dev"
+        },
+        {
+          "token": "website_url",
+          "where": "markdown",
+          "description": "Site URL with protocol",
+          "example": "https://jane.dev"
+        },
+        {
+          "token": "username",
+          "where": "markdown",
+          "description": "GitHub username",
+          "example": "janedoe"
+        },
+        {
+          "token": "footnote",
+          "where": "asset",
+          "description": "Small line at the foot, upper-cased",
+          "example": "Grade 1 braille · run a finger across the screen",
+          "fits": "60 chars"
+        }
+      ],
+      "credits": [],
+      "sample": "<p align=\"center\">\n  <img src=\"./assets/braille.svg\" alt=\"{{name}} — {{tagline}}, in braille\" width=\"100%\" />\n</p>\n\n{{about}}\n\n- **{{project_one_name}}** — {{project_one_desc}}\n- **{{project_two_name}}** — {{project_two_desc}}\n- **{{project_three_name}}** — {{project_three_desc}}\n\n[{{website}}]({{website_url}}) · [GitHub](https://github.com/{{username}})",
+      "agentPrompt": "Set up the Braille template from https://beydemirfurkan.github.io/awesome-github-profile/llms.txt in my GitHub profile repo.",
+      "pitch": "Your name and a line about you embossed in grade 1 braille on heavy paper, lit by a slowly moving light — the dots are computed from your text, and the shading is real lighting, not a drawing of it."
+    },
+    {
+      "slug": "kilim",
+      "name": "Kilim",
+      "category": "16-encoded",
+      "categoryTitle": "Encoded",
+      "kind": "svg",
+      "difficulty": "Advanced",
+      "blurb": "A flat-woven kilim seeded by your name. Every name, a new rug.",
+      "tags": [
+        "encoded",
+        "kilim",
+        "textile",
+        "generative",
+        "self-hosted"
+      ],
+      "asset": "assets/encoded/kilim.svg",
+      "href": "templates/16-encoded/kilim/",
+      "picture": false,
+      "services": [],
+      "generator": "generators/kilim.mjs",
+      "placeholders": [
+        {
+          "token": "name",
+          "where": "markdown",
+          "description": "Display name — the seed of the whole design, woven into the rug and written on the label",
+          "example": "Jane Doe",
+          "fits": "16 chars"
+        },
+        {
+          "token": "about",
+          "where": "markdown",
+          "description": "A short paragraph",
+          "example": "Patterns are a vocabulary; I like the ones that have been in use for a thousand years."
+        },
+        {
+          "token": "project_*_name",
+          "where": "markdown",
+          "description": "Project name, one per bullet (one–three)",
+          "example": "tidy-sql"
+        },
+        {
+          "token": "project_*_desc",
+          "where": "markdown",
+          "description": "One line on what it is",
+          "example": "a formatter people stopped arguing about"
+        },
+        {
+          "token": "website",
+          "where": "markdown",
+          "description": "Domain shown to the reader",
+          "example": "jane.dev"
+        },
+        {
+          "token": "website_url",
+          "where": "markdown",
+          "description": "Site URL with protocol",
+          "example": "https://jane.dev"
+        },
+        {
+          "token": "username",
+          "where": "markdown",
+          "description": "GitHub username",
+          "example": "janedoe"
+        },
+        {
+          "token": "place",
+          "where": "asset",
+          "description": "Place and date on the label",
+          "example": "Istanbul, 2026",
+          "fits": "16 chars"
+        },
+        {
+          "token": "note",
+          "where": "asset",
+          "description": "Small italic note at the foot of the label",
+          "example": "pattern seeded by name",
+          "fits": "22 chars"
+        }
+      ],
+      "credits": [],
+      "sample": "<p align=\"center\">\n  <img src=\"./assets/kilim.svg\" alt=\"A kilim woven for {{name}}\" width=\"100%\" />\n</p>\n\n{{about}}\n\n- **{{project_one_name}}** — {{project_one_desc}}\n- **{{project_two_name}}** — {{project_two_desc}}\n- **{{project_three_name}}** — {{project_three_desc}}\n\n[{{website}}]({{website_url}}) · [GitHub](https://github.com/{{username}})",
+      "agentPrompt": "Set up the Kilim template from https://beydemirfurkan.github.io/awesome-github-profile/llms.txt in my GitHub profile repo.",
+      "pitch": "An Anatolian flat-woven kilim whose whole design — natural-dye palette, medallion motifs, border — is seeded by your name, with the name itself woven into the lower band. Every name weaves a different rug."
+    },
+    {
       "slug": "sheet-music",
       "name": "Sheet Music",
-      "category": "15-ephemera",
-      "categoryTitle": "Ephemera",
+      "category": "16-encoded",
+      "categoryTitle": "Encoded",
       "kind": "svg",
       "difficulty": "Advanced",
       "blurb": "An engraved score whose melody spells your name.",
@@ -4692,8 +5048,8 @@
         "generative",
         "self-hosted"
       ],
-      "asset": "assets/ephemera/sheet-music.svg",
-      "href": "templates/15-ephemera/sheet-music/",
+      "asset": "assets/encoded/sheet-music.svg",
+      "href": "templates/16-encoded/sheet-music/",
       "picture": false,
       "services": [],
       "generator": "generators/sheet-music.mjs",

@@ -1,0 +1,75 @@
+{
+  "slug": "kilim",
+  "name": "Kilim",
+  "kind": "svg",
+  "difficulty": "Advanced",
+  "blurb": "A flat-woven kilim seeded by your name. Every name, a new rug.",
+  "asset": "assets/encoded/kilim.svg",
+  "picture": false,
+  "tags": [
+    "encoded",
+    "kilim",
+    "textile",
+    "generative",
+    "self-hosted"
+  ],
+  "services": [],
+  "generator": "generators/kilim.mjs",
+  "placeholders": [
+    {
+      "token": "name",
+      "where": "markdown",
+      "description": "Display name — the seed of the whole design, woven into the rug and written on the label",
+      "example": "Jane Doe"
+    },
+    {
+      "token": "about",
+      "where": "markdown",
+      "description": "A short paragraph",
+      "example": "Patterns are a vocabulary; I like the ones that have been in use for a thousand years."
+    },
+    {
+      "token": "project_*_name",
+      "where": "markdown",
+      "description": "Project name, one per bullet (one–three)",
+      "example": "tidy-sql"
+    },
+    {
+      "token": "project_*_desc",
+      "where": "markdown",
+      "description": "One line on what it is",
+      "example": "a formatter people stopped arguing about"
+    },
+    {
+      "token": "website",
+      "where": "markdown",
+      "description": "Domain shown to the reader",
+      "example": "jane.dev"
+    },
+    {
+      "token": "website_url",
+      "where": "markdown",
+      "description": "Site URL with protocol",
+      "example": "https://jane.dev"
+    },
+    {
+      "token": "username",
+      "where": "markdown",
+      "description": "GitHub username",
+      "example": "janedoe"
+    },
+    {
+      "token": "place",
+      "where": "asset",
+      "description": "Place and date on the label",
+      "example": "Istanbul, 2026"
+    },
+    {
+      "token": "note",
+      "where": "asset",
+      "description": "Small italic note at the foot of the label",
+      "example": "pattern seeded by name"
+    }
+  ],
+  "credits": []
+}

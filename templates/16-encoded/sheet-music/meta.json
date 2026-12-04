@@ -4,7 +4,7 @@
   "kind": "svg",
   "difficulty": "Advanced",
   "blurb": "An engraved score whose melody spells your name.",
-  "asset": "assets/ephemera/sheet-music.svg",
+  "asset": "assets/encoded/sheet-music.svg",
   "picture": false,
   "tags": [
     "ephemera",

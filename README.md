@@ -16,8 +16,8 @@
 
 <!-- BEGIN:badges -->
 <p align="center">
-  <a href="#categories"><img src="https://img.shields.io/badge/templates-44-111111?style=for-the-badge&labelColor=f5f3ee" alt="44 templates" /></a>
-  <a href="#categories"><img src="https://img.shields.io/badge/categories-15-111111?style=for-the-badge&labelColor=f5f3ee" alt="15 categories" /></a>
+  <a href="#categories"><img src="https://img.shields.io/badge/templates-48-111111?style=for-the-badge&labelColor=f5f3ee" alt="48 templates" /></a>
+  <a href="#categories"><img src="https://img.shields.io/badge/categories-16-111111?style=for-the-badge&labelColor=f5f3ee" alt="16 categories" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-111111?style=for-the-badge&labelColor=f5f3ee" alt="MIT license" /></a>
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-111111?style=for-the-badge&labelColor=f5f3ee" alt="contributions welcome" /></a>
 </p>
@@ -538,7 +538,7 @@ Templates are not all the same shape, and the gallery says which is which on eve
 
 ### 15 · Ephemera
 
-> Things printed, stitched or flipped for a moment and kept for decades: a departures board, a weather chart, a sampler, a playbill, a mission patch, a score.
+> Things printed, stitched or flipped for a moment and kept for decades: a departures board, a weather chart, a sampler, a playbill, a mission patch.
 
 <table border="0">
   <tr>
@@ -586,14 +586,61 @@ Templates are not all the same shape, and the gallery says which is which on eve
       <br><sub><code>svg</code> · Intermediate</sub>
       <br><sub>An embroidered mission patch, a name tape and your badges.</sub>
     </td>
+    <td width="50%"></td>
+  </tr>
+</table>
+
+### 16 · Encoded
+
+> Your name, run through a code: punched in Hollerith, hoisted in signal flags, embossed in braille, woven into a kilim, set to music. Type a different name and the artwork itself changes.
+
+<table border="0">
+  <tr>
     <td width="50%" align="center" valign="top">
-      <a href="./templates/15-ephemera/sheet-music/">
-        <img src="./assets/ephemera/sheet-music.svg" alt="Sheet Music" width="100%" />
+      <a href="./templates/16-encoded/punch-card/">
+        <img src="./assets/encoded/punch-card.svg" alt="Punch Card" width="100%" />
+        <br><strong>Punch Card</strong>
+      </a>
+      <br><sub><code>svg</code> · Intermediate</sub>
+      <br><sub>An 80-column card, really punched with your FORTRAN line.</sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="./templates/16-encoded/signal-flags/">
+        <img src="./assets/encoded/signal-flags.svg" alt="Signal Flags" width="100%" />
+        <br><strong>Signal Flags</strong>
+      </a>
+      <br><sub><code>svg</code> · Intermediate</sub>
+      <br><sub>Your name, hoisted in international maritime signal flags.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="./templates/16-encoded/braille/">
+        <img src="./assets/encoded/braille.svg" alt="Braille" width="100%" />
+        <br><strong>Braille</strong>
+      </a>
+      <br><sub><code>svg</code> · Intermediate</sub>
+      <br><sub>Your name embossed in braille. The light moves; the dots cast.</sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="./templates/16-encoded/kilim/">
+        <img src="./assets/encoded/kilim.svg" alt="Kilim" width="100%" />
+        <br><strong>Kilim</strong>
+      </a>
+      <br><sub><code>svg</code> · Advanced</sub>
+      <br><sub>A flat-woven kilim seeded by your name. Every name, a new rug.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="./templates/16-encoded/sheet-music/">
+        <img src="./assets/encoded/sheet-music.svg" alt="Sheet Music" width="100%" />
         <br><strong>Sheet Music</strong>
       </a>
       <br><sub><code>svg</code> · Advanced</sub>
       <br><sub>An engraved score whose melody spells your name.</sub>
     </td>
+    <td width="50%"></td>
   </tr>
 </table>
 <!-- END:gallery -->
@@ -648,7 +695,11 @@ Templates are not all the same shape, and the gallery says which is which on eve
 | 41 | [Cross-Stitch](./templates/15-ephemera/cross-stitch/) | Ephemera | `svg` | Intermediate | none |
 | 42 | [Playbill](./templates/15-ephemera/playbill/) | Ephemera | `svg` | Basic | none |
 | 43 | [Mission Patch](./templates/15-ephemera/mission-patch/) | Ephemera | `svg` | Intermediate | none |
-| 44 | [Sheet Music](./templates/15-ephemera/sheet-music/) | Ephemera | `svg` | Advanced | none |
+| 44 | [Punch Card](./templates/16-encoded/punch-card/) | Encoded | `svg` | Intermediate | none |
+| 45 | [Signal Flags](./templates/16-encoded/signal-flags/) | Encoded | `svg` | Intermediate | none |
+| 46 | [Braille](./templates/16-encoded/braille/) | Encoded | `svg` | Intermediate | none |
+| 47 | [Kilim](./templates/16-encoded/kilim/) | Encoded | `svg` | Advanced | none |
+| 48 | [Sheet Music](./templates/16-encoded/sheet-music/) | Encoded | `svg` | Advanced | none |
 <!-- END:index -->
 
 ---

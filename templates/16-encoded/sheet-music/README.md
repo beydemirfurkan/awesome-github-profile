@@ -1,7 +1,7 @@
 # Sheet Music
 
 <!-- BEGIN:preview -->
-![Sheet Music](../../../assets/ephemera/sheet-music.svg)
+![Sheet Music](../../../assets/encoded/sheet-music.svg)
 <!-- END:preview -->
 
 > An engraved page of music whose melody is your name, encoded the way Bach signed B-A-C-H — and re-encoded for whatever name you fill in.
@@ -27,11 +27,11 @@ Each repetition of the name climbs a step — a sequence, the oldest trick in th
 
 ## Live showcase
 
-![showcase](../../../assets/ephemera/sheet-music.svg)
+![showcase](../../../assets/encoded/sheet-music.svg)
 
 ## Setup
 
-1. Download [`sheet-music.svg`](../../../assets/ephemera/sheet-music.svg) — or better, use the gallery or `fill`, which re-encode the melody from your name.
+1. Download [`sheet-music.svg`](../../../assets/encoded/sheet-music.svg) — or better, use the gallery or `fill`, which re-encode the melody from your name.
 2. By hand: run `node generators/sheet-music.mjs assets/sheet-music.svg --name "Your Name"` in a clone of this repo, then edit the text.
 3. Edit the dedication, title, subtitle, tempo, your name, the note under it and the footer.
 4. Commit. Done.

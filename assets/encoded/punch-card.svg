@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="Punch Card — an 80-column card punched in Hollerith code with a FORTRAN statement">
+<title>Punch Card</title>
+<desc>A manila 80-column card on a dark desk. The top edge prints a FORTRAN statement and the holes below it punch the same characters in Hollerith code; a light passing behind the card shines through the holes column by column. A typed job ticket beside it names the programmer.</desc>
+<style>
+.lamp{animation:pc-read 7s linear infinite}
+@keyframes pc-read{from{transform:translateX(0)}to{transform:translateX(925px)}}
+@media (prefers-reduced-motion: reduce){.lamp{animation:none;opacity:0}}
+</style>
+<defs>
+<linearGradient id="pc-beam" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#ffe6a6" stop-opacity="0"/><stop offset="0.5" stop-color="#ffe6a6" stop-opacity="1"/><stop offset="1" stop-color="#ffe6a6" stop-opacity="0"/>
+</linearGradient>
+<mask id="pc-holes" maskUnits="userSpaceOnUse" x="0" y="0" width="1200" height="420">
+<path d="M52 15H899a8 8 0 0 1 8 8V397a8 8 0 0 1-8 8H30a8 8 0 0 1-8-8V45Z" fill="#fff"/>
+<path d="M111.4 67.5h6.6v15h-6.6ZM111.4 307.5h6.6v15h-6.6ZM121.9 67.5h6.6v15h-6.6ZM121.9 367.5h6.6v15h-6.6ZM132.3 37.5h6.6v15h-6.6ZM132.3 367.5h6.6v15h-6.6ZM142.8 67.5h6.6v15h-6.6ZM142.8 247.5h6.6v15h-6.6ZM153.2 97.5h6.6v15h-6.6ZM153.2 187.5h6.6v15h-6.6ZM174.1 67.5h6.6v15h-6.6ZM174.1 217.5h6.6v15h-6.6ZM174.1 337.5h6.6v15h-6.6ZM184.5 97.5h6.6v15h-6.6ZM184.5 187.5h6.6v15h-6.6ZM184.5 337.5h6.6v15h-6.6ZM205.4 247.5h6.6v15h-6.6ZM205.4 337.5h6.6v15h-6.6ZM215.8 37.5h6.6v15h-6.6ZM215.8 337.5h6.6v15h-6.6ZM226.3 37.5h6.6v15h-6.6ZM226.3 247.5h6.6v15h-6.6ZM236.7 67.5h6.6v15h-6.6ZM236.7 187.5h6.6v15h-6.6ZM247.2 67.5h6.6v15h-6.6ZM247.2 187.5h6.6v15h-6.6ZM257.6 67.5h6.6v15h-6.6ZM257.6 277.5h6.6v15h-6.6ZM268 97.5h6.6v15h-6.6ZM268 187.5h6.6v15h-6.6ZM268 337.5h6.6v15h-6.6ZM288.9 37.5h6.6v15h-6.6ZM288.9 367.5h6.6v15h-6.6ZM309.8 37.5h6.6v15h-6.6ZM309.8 127.5h6.6v15h-6.6ZM320.2 67.5h6.6v15h-6.6ZM320.2 217.5h6.6v15h-6.6ZM341.1 67.5h6.6v15h-6.6ZM341.1 127.5h6.6v15h-6.6ZM351.6 37.5h6.6v15h-6.6ZM351.6 127.5h6.6v15h-6.6ZM362 67.5h6.6v15h-6.6ZM362 247.5h6.6v15h-6.6ZM372.4 37.5h6.6v15h-6.6ZM372.4 247.5h6.6v15h-6.6ZM393.3 37.5h6.6v15h-6.6ZM393.3 217.5h6.6v15h-6.6ZM403.8 67.5h6.6v15h-6.6ZM403.8 277.5h6.6v15h-6.6ZM414.2 37.5h6.6v15h-6.6ZM414.2 247.5h6.6v15h-6.6ZM424.6 247.5h6.6v15h-6.6ZM424.6 337.5h6.6v15h-6.6ZM800.5 67.5h6.6v15h-6.6ZM800.5 127.5h6.6v15h-6.6ZM810.9 37.5h6.6v15h-6.6ZM810.9 217.5h6.6v15h-6.6ZM821.4 97.5h6.6v15h-6.6ZM831.8 97.5h6.6v15h-6.6ZM842.2 97.5h6.6v15h-6.6ZM852.7 97.5h6.6v15h-6.6ZM863.1 127.5h6.6v15h-6.6ZM873.6 97.5h6.6v15h-6.6Z" fill="#000"/>
+</mask>
+<filter id="pc-stock" x="0" y="0" width="100%" height="100%">
+<feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="2" seed="4"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.45  0 0 0 0 0.36  0 0 0 0 0.2  0 0 0 0.12 0"/>
+</filter>
+<filter id="pc-lift" x="-3%" y="-3%" width="106%" height="108%">
+<feDropShadow dx="2" dy="4" stdDeviation="4" flood-color="#000" flood-opacity="0.55"/>
+</filter>
+</defs>
+
+<rect width="1200" height="420" fill="#1d2124"/>
+<!-- the reader's lamp, seen only through the holes -->
+<g class="lamp"><rect x="-18" y="15" width="44" height="390" fill="url(#pc-beam)"/></g>
+
+<g filter="url(#pc-lift)">
+<g mask="url(#pc-holes)">
+<path d="M52 15H899a8 8 0 0 1 8 8V397a8 8 0 0 1-8 8H30a8 8 0 0 1-8-8V45Z" fill="#efe2bf"/>
+<path d="M52 15H899a8 8 0 0 1 8 8V397a8 8 0 0 1-8 8H30a8 8 0 0 1-8-8V45Z" filter="url(#pc-stock)"/>
+<g font-family="'Courier New', 'Liberation Mono', 'Nimbus Mono PS', Courier, monospace" font-size="8" letter-spacing="5.64" fill="#2e5e4e" opacity="0.85"><text x="49.7" y="108">00000000000000000000000000000000000000000000000000000000000000000000000000000000</text><text x="49.7" y="138">11111111111111111111111111111111111111111111111111111111111111111111111111111111</text><text x="49.7" y="168">22222222222222222222222222222222222222222222222222222222222222222222222222222222</text><text x="49.7" y="198">33333333333333333333333333333333333333333333333333333333333333333333333333333333</text><text x="49.7" y="228">44444444444444444444444444444444444444444444444444444444444444444444444444444444</text><text x="49.7" y="258">55555555555555555555555555555555555555555555555555555555555555555555555555555555</text><text x="49.7" y="288">66666666666666666666666666666666666666666666666666666666666666666666666666666666</text><text x="49.7" y="318">77777777777777777777777777777777777777777777777777777777777777777777777777777777</text><text x="49.7" y="348">88888888888888888888888888888888888888888888888888888888888888888888888888888888</text><text x="49.7" y="378">99999999999999999999999999999999999999999999999999999999999999999999999999999999</text></g>
+<g font-family="'Courier New', 'Liberation Mono', 'Nimbus Mono PS', Courier, monospace" font-size="4.4" text-anchor="middle" fill="#2e5e4e" opacity="0.7"><text x="52.1" y="116.5">1</text><text x="52.1" y="386.5">1</text><text x="62.5" y="116.5">2</text><text x="62.5" y="386.5">2</text><text x="73" y="116.5">3</text><text x="73" y="386.5">3</text><text x="83.4" y="116.5">4</text><text x="83.4" y="386.5">4</text><text x="93.9" y="116.5">5</text><text x="93.9" y="386.5">5</text><text x="104.3" y="116.5">6</text><text x="104.3" y="386.5">6</text><text x="114.7" y="116.5">7</text><text x="114.7" y="386.5">7</text><text x="125.2" y="116.5">8</text><text x="125.2" y="386.5">8</text><text x="135.6" y="116.5">9</text><text x="135.6" y="386.5">9</text><text x="146.1" y="116.5">10</text><text x="146.1" y="386.5">10</text><text x="156.5" y="116.5">11</text><text x="156.5" y="386.5">11</text><text x="166.9" y="116.5">12</text><text x="166.9" y="386.5">12</text><text x="177.4" y="116.5">13</text><text x="177.4" y="386.5">13</text><text x="187.8" y="116.5">14</text><text x="187.8" y="386.5">14</text><text x="198.3" y="116.5">15</text><text x="198.3" y="386.5">15</text><text x="208.7" y="116.5">16</text><text x="208.7" y="386.5">16</text><text x="219.1" y="116.5">17</text><text x="219.1" y="386.5">17</text><text x="229.6" y="116.5">18</text><text x="229.6" y="386.5">18</text><text x="240" y="116.5">19</text><text x="240" y="386.5">19</text><text x="250.5" y="116.5">20</text><text x="250.5" y="386.5">20</text><text x="260.9" y="116.5">21</text><text x="260.9" y="386.5">21</text><text x="271.3" y="116.5">22</text><text x="271.3" y="386.5">22</text><text x="281.8" y="116.5">23</text><text x="281.8" y="386.5">23</text><text x="292.2" y="116.5">24</text><text x="292.2" y="386.5">24</text><text x="302.7" y="116.5">25</text><text x="302.7" y="386.5">25</text><text x="313.1" y="116.5">26</text><text x="313.1" y="386.5">26</text><text x="323.5" y="116.5">27</text><text x="323.5" y="386.5">27</text><text x="334" y="116.5">28</text><text x="334" y="386.5">28</text><text x="344.4" y="116.5">29</text><text x="344.4" y="386.5">29</text><text x="354.9" y="116.5">30</text><text x="354.9" y="386.5">30</text><text x="365.3" y="116.5">31</text><text x="365.3" y="386.5">31</text><text x="375.7" y="116.5">32</text><text x="375.7" y="386.5">32</text><text x="386.2" y="116.5">33</text><text x="386.2" y="386.5">33</text><text x="396.6" y="116.5">34</text><text x="396.6" y="386.5">34</text><text x="407.1" y="116.5">35</text><text x="407.1" y="386.5">35</text><text x="417.5" y="116.5">36</text><text x="417.5" y="386.5">36</text><text x="427.9" y="116.5">37</text><text x="427.9" y="386.5">37</text><text x="438.4" y="116.5">38</text><text x="438.4" y="386.5">38</text><text x="448.8" y="116.5">39</text><text x="448.8" y="386.5">39</text><text x="459.3" y="116.5">40</text><text x="459.3" y="386.5">40</text><text x="469.7" y="116.5">41</text><text x="469.7" y="386.5">41</text><text x="480.1" y="116.5">42</text><text x="480.1" y="386.5">42</text><text x="490.6" y="116.5">43</text><text x="490.6" y="386.5">43</text><text x="501" y="116.5">44</text><text x="501" y="386.5">44</text><text x="511.5" y="116.5">45</text><text x="511.5" y="386.5">45</text><text x="521.9" y="116.5">46</text><text x="521.9" y="386.5">46</text><text x="532.3" y="116.5">47</text><text x="532.3" y="386.5">47</text><text x="542.8" y="116.5">48</text><text x="542.8" y="386.5">48</text><text x="553.2" y="116.5">49</text><text x="553.2" y="386.5">49</text><text x="563.7" y="116.5">50</text><text x="563.7" y="386.5">50</text><text x="574.1" y="116.5">51</text><text x="574.1" y="386.5">51</text><text x="584.5" y="116.5">52</text><text x="584.5" y="386.5">52</text><text x="595" y="116.5">53</text><text x="595" y="386.5">53</text><text x="605.4" y="116.5">54</text><text x="605.4" y="386.5">54</text><text x="615.9" y="116.5">55</text><text x="615.9" y="386.5">55</text><text x="626.3" y="116.5">56</text><text x="626.3" y="386.5">56</text><text x="636.7" y="116.5">57</text><text x="636.7" y="386.5">57</text><text x="647.2" y="116.5">58</text><text x="647.2" y="386.5">58</text><text x="657.6" y="116.5">59</text><text x="657.6" y="386.5">59</text><text x="668.1" y="116.5">60</text><text x="668.1" y="386.5">60</text><text x="678.5" y="116.5">61</text><text x="678.5" y="386.5">61</text><text x="688.9" y="116.5">62</text><text x="688.9" y="386.5">62</text><text x="699.4" y="116.5">63</text><text x="699.4" y="386.5">63</text><text x="709.8" y="116.5">64</text><text x="709.8" y="386.5">64</text><text x="720.3" y="116.5">65</text><text x="720.3" y="386.5">65</text><text x="730.7" y="116.5">66</text><text x="730.7" y="386.5">66</text><text x="741.1" y="116.5">67</text><text x="741.1" y="386.5">67</text><text x="751.6" y="116.5">68</text><text x="751.6" y="386.5">68</text><text x="762" y="116.5">69</text><text x="762" y="386.5">69</text><text x="772.5" y="116.5">70</text><text x="772.5" y="386.5">70</text><text x="782.9" y="116.5">71</text><text x="782.9" y="386.5">71</text><text x="793.3" y="116.5">72</text><text x="793.3" y="386.5">72</text><text x="803.8" y="116.5">73</text><text x="803.8" y="386.5">73</text><text x="814.2" y="116.5">74</text><text x="814.2" y="386.5">74</text><text x="824.7" y="116.5">75</text><text x="824.7" y="386.5">75</text><text x="835.1" y="116.5">76</text><text x="835.1" y="386.5">76</text><text x="845.5" y="116.5">77</text><text x="845.5" y="386.5">77</text><text x="856" y="116.5">78</text><text x="856" y="386.5">78</text><text x="866.4" y="116.5">79</text><text x="866.4" y="386.5">79</text><text x="876.9" y="116.5">80</text><text x="876.9" y="386.5">80</text></g>
+<path d="M99.1 35V391M109.5 35V391M798.6 35V391" stroke="#2e5e4e" stroke-width="0.8" opacity="0.6"/>
+<g font-family="'Courier New', 'Liberation Mono', 'Nimbus Mono PS', Courier, monospace" font-size="6.5" letter-spacing="1.2" fill="#2e5e4e" opacity="0.85"><text x="73" y="399" text-anchor="middle">STATEMENT</text><text x="104.3" y="399" text-anchor="middle">C</text><text x="454" y="399" text-anchor="middle">FORTRAN STATEMENT</text><text x="840.3" y="399" text-anchor="middle">IDENTIFICATION</text></g>
+<g font-family="'Courier New', 'Liberation Mono', 'Nimbus Mono PS', Courier, monospace" font-size="11" letter-spacing="3.84" fill="#1b1b19">
+<text x="111.4" y="30" data-slot="statement" data-max="66" data-case="upper">PRINT *, 'HELLO, I AM JANE DOE'</text>
+<text x="800.5" y="30" data-slot="sequence" data-max="8" data-case="upper">JD000010</text>
+</g>
+</g>
+</g>
+
+<!-- job ticket -->
+<g transform="rotate(3 1052 214)" filter="url(#pc-lift)">
+<path d="M932 70h232v300h-232Z" fill="#f4f1e6"/>
+<circle cx="1048" cy="92" r="7" fill="#1d2124"/>
+<path d="M1048 92C1040 60 1060 40 1050 10" fill="none" stroke="#b9a98a" stroke-width="1.4"/>
+<g font-family="'Courier New', 'Liberation Mono', 'Nimbus Mono PS', Courier, monospace" fill="#1b1b19">
+<text x="948" y="132" font-size="11" letter-spacing="2" fill="#6d6759">JOB TICKET</text>
+<line x1="948" y1="142" x2="1148" y2="142" stroke="#bdb6a3"/>
+<text x="948" y="166" font-size="10" fill="#6d6759">PROGRAMMER</text>
+<text x="948" y="186" font-size="15" font-weight="700" data-slot="name" data-max="17" data-case="upper">JANE DOE</text>
+<text x="948" y="214" font-size="10" fill="#6d6759">DEPT.</text>
+<text x="948" y="232" font-size="12" data-slot="role" data-max="22" data-case="upper">BACKEND SYSTEMS</text>
+<text x="948" y="260" font-size="10" fill="#6d6759">REMARKS</text>
+<text x="948" y="278" font-size="11" data-slot="remark_one" data-max="24">runs first time, mostly</text>
+<text x="948" y="296" font-size="11" data-slot="remark_two" data-max="24">do not fold or spindle</text>
+<text x="948" y="344" font-size="10" fill="#6d6759">CARDS: 1   PRIORITY: <tspan fill="#b0362c" font-weight="700">RUSH</tspan></text>
+</g>
+</g>
+</svg>

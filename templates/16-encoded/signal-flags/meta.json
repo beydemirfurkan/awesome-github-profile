@@ -1,0 +1,75 @@
+{
+  "slug": "signal-flags",
+  "name": "Signal Flags",
+  "kind": "svg",
+  "difficulty": "Intermediate",
+  "blurb": "Your name, hoisted in international maritime signal flags.",
+  "asset": "assets/encoded/signal-flags.svg",
+  "picture": false,
+  "tags": [
+    "encoded",
+    "maritime",
+    "flags",
+    "nautical",
+    "self-hosted"
+  ],
+  "services": [],
+  "generator": "generators/signal-flags.mjs",
+  "placeholders": [
+    {
+      "token": "name",
+      "where": "markdown",
+      "description": "Display name — also hoisted in flags and written on the signal-book page",
+      "example": "Jane Doe"
+    },
+    {
+      "token": "about",
+      "where": "markdown",
+      "description": "A short paragraph",
+      "example": "Steady hand on the backend; signals early, signals often."
+    },
+    {
+      "token": "project_*_name",
+      "where": "markdown",
+      "description": "Project name, one per bullet (one–three)",
+      "example": "tidy-sql"
+    },
+    {
+      "token": "project_*_desc",
+      "where": "markdown",
+      "description": "One line on what it is",
+      "example": "a formatter people stopped arguing about"
+    },
+    {
+      "token": "website",
+      "where": "markdown",
+      "description": "Domain shown to the reader",
+      "example": "jane.dev"
+    },
+    {
+      "token": "website_url",
+      "where": "markdown",
+      "description": "Site URL with protocol",
+      "example": "https://jane.dev"
+    },
+    {
+      "token": "username",
+      "where": "markdown",
+      "description": "GitHub username",
+      "example": "janedoe"
+    },
+    {
+      "token": "tagline",
+      "where": "asset",
+      "description": "Italic line on the signal-book page",
+      "example": "signalling from the backend"
+    },
+    {
+      "token": "vessel",
+      "where": "asset",
+      "description": "Your vessel — a ship name for your company, team or project",
+      "example": "MV Pull Request"
+    }
+  ],
+  "credits": []
+}

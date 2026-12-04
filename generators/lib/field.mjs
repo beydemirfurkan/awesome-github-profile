@@ -102,3 +102,15 @@ export function cubic(p0, p1, p2, p3, n = 120) {
   }
   return pts
 }
+
+/** FNV-1a: a stable 32-bit seed from a string, so one name always makes one design. */
+export function hashString(s) {
+  let h = 0x811c9dc5
+  for (const ch of String(s)) { h ^= ch.codePointAt(0); h = Math.imul(h, 0x01000193) >>> 0 }
+  return h
+}
+
+/** Upper-case for the locale, then drop accents: "Şükrü" → "SUKRU". For codes that only know A–Z. */
+export function plainUpper(s, locale = 'en-US') {
+  return String(s).toLocaleUpperCase(locale).normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/İ/g, 'I').replace(/İ/g, 'I')
+}

@@ -154,13 +154,25 @@
     "id": "15-ephemera",
     "dir": "ephemera",
     "title": "Ephemera",
-    "tagline": "Things printed, stitched or flipped for a moment and kept for decades: a departures board, a weather chart, a sampler, a playbill, a mission patch, a score.",
+    "tagline": "Things printed, stitched or flipped for a moment and kept for decades: a departures board, a weather chart, a sampler, a playbill, a mission patch.",
     "templates": [
       "split-flap",
       "weather-chart",
       "cross-stitch",
       "playbill",
-      "mission-patch",
+      "mission-patch"
+    ]
+  },
+  {
+    "id": "16-encoded",
+    "dir": "encoded",
+    "title": "Encoded",
+    "tagline": "Your name, run through a code: punched in Hollerith, hoisted in signal flags, embossed in braille, woven into a kilim, set to music. Type a different name and the artwork itself changes.",
+    "templates": [
+      "punch-card",
+      "signal-flags",
+      "braille",
+      "kilim",
       "sheet-music"
     ]
   }

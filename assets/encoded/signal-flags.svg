@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="Signal Flags — a name hoisted in the International Code of Signals">
+<title>Signal Flags</title>
+<desc>A ship's yard over a grey-blue sea with the name hoisted in maritime signal flags, one flag per letter read top to bottom and one hoist per word, each flag captioned with its phonetic name. A signal book page on the left gives the name, the decoded reading and the vessel.</desc>
+<style>
+.fl{transform-origin:0 20px;animation:sf-wave 2.6s ease-in-out infinite alternate}
+@keyframes sf-wave{from{transform:skewY(-5deg) scaleX(0.94)}to{transform:skewY(4deg) scaleX(1)}}
+.f0{animation-delay:-0s}.f1{animation-delay:-0.4s}.f2{animation-delay:-0.7s}.f3{animation-delay:-1.1s}.f4{animation-delay:-1.5s}.f5{animation-delay:-1.9s}.f6{animation-delay:-2.2s}
+@media (prefers-reduced-motion: reduce){.fl{animation:none}}
+</style>
+<defs>
+<clipPath id="sf-rect"><rect width="56" height="40"/></clipPath>
+<clipPath id="sf-swallow"><path d="M0 0H56L42 20L56 40H0Z"/></clipPath>
+<clipPath id="sf-pennant"><path d="M0 0L56 17V23L0 40Z"/></clipPath>
+<linearGradient id="sf-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c9dbe6"/><stop offset="1" stop-color="#eef1ee"/></linearGradient>
+<linearGradient id="sf-sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5d7f96"/><stop offset="1" stop-color="#2f4a5e"/></linearGradient>
+<linearGradient id="sf-spar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9a6a3c"/><stop offset="1" stop-color="#5b3a1f"/></linearGradient>
+</defs>
+
+<rect width="1200" height="420" fill="url(#sf-sky)"/>
+<rect y="336" width="1200" height="84" fill="url(#sf-sea)"/>
+<path d="M0 350q30-5 60 0t60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0M0 372q40-6 80 0t80 0 80 0 80 0 80 0 80 0 80 0 80 0 80 0 80 0 80 0 80 0 80 0 80 0 80 0" fill="none" stroke="#dfe9ef" stroke-width="1" opacity="0.35"/>
+
+<!-- mast, yard and rigging -->
+<path d="M1171 0L420 42M1171 0L760 42M1171 120L1180 420M1171 60L960 336M1171 60L1060 336" stroke="#5b4630" stroke-width="1" opacity="0.45"/>
+<rect x="1164" y="0" width="14" height="420" fill="url(#sf-spar)"/>
+<rect x="420" y="38" width="760" height="9" rx="4.5" fill="url(#sf-spar)"/>
+<path d="M659.4 46V323.3M859.4 46V257.8" stroke="#4a3a2a" stroke-width="1.2"/>
+<g transform="translate(659.4 70) scale(1.092)"><g class="fl f0"><g clip-path="url(#sf-rect)"><rect x="0" y="0" width="56" height="13.3" fill="#0b3d91"/><rect x="0" y="13.3" width="56" height="13.3" fill="#f7f5ef"/><rect x="0" y="26.7" width="56" height="13.3" fill="#0b3d91"/></g><path d="M0 0H56V40H0Z" fill="none" stroke="#00000033" stroke-width="0.8"/></g></g><g transform="translate(659.4 135.5) scale(1.092)"><g class="fl f1"><g clip-path="url(#sf-swallow)"><rect x="0" y="0" width="28" height="40" fill="#f7f5ef"/><rect x="28" y="0" width="28" height="40" fill="#0b3d91"/></g><path d="M0 0H56L42 20L56 40H0Z" fill="none" stroke="#00000033" stroke-width="0.8"/></g></g><g transform="translate(659.4 201) scale(1.092)"><g class="fl f2"><g clip-path="url(#sf-rect)"><rect x="0" y="0" width="14" height="10" fill="#0b3d91"/><rect x="0" y="10" width="14" height="10" fill="#f7f5ef"/><rect x="0" y="20" width="14" height="10" fill="#0b3d91"/><rect x="0" y="30" width="14" height="10" fill="#f7f5ef"/><rect x="14" y="0" width="14" height="10" fill="#f7f5ef"/><rect x="14" y="10" width="14" height="10" fill="#0b3d91"/><rect x="14" y="20" width="14" height="10" fill="#f7f5ef"/><rect x="14" y="30" width="14" height="10" fill="#0b3d91"/><rect x="28" y="0" width="14" height="10" fill="#0b3d91"/><rect x="28" y="10" width="14" height="10" fill="#f7f5ef"/><rect x="28" y="20" width="14" height="10" fill="#0b3d91"/><rect x="28" y="30" width="14" height="10" fill="#f7f5ef"/><rect x="42" y="0" width="14" height="10" fill="#f7f5ef"/><rect x="42" y="10" width="14" height="10" fill="#0b3d91"/><rect x="42" y="20" width="14" height="10" fill="#f7f5ef"/><rect x="42" y="30" width="14" height="10" fill="#0b3d91"/></g><path d="M0 0H56V40H0Z" fill="none" stroke="#00000033" stroke-width="0.8"/></g></g><g transform="translate(659.4 266.5) scale(1.092)"><g class="fl f3"><g clip-path="url(#sf-rect)"><rect x="0" y="0" width="56" height="20" fill="#0b3d91"/><rect x="0" y="20" width="56" height="20" fill="#c8102e"/></g><path d="M0 0H56V40H0Z" fill="none" stroke="#00000033" stroke-width="0.8"/></g></g><g transform="translate(859.4 70) scale(1.092)"><g class="fl f4"><g clip-path="url(#sf-rect)"><rect x="0" y="0" width="56" height="10" fill="#f2c200"/><rect x="0" y="10" width="56" height="20" fill="#0b3d91"/><rect x="0" y="30" width="56" height="10" fill="#f2c200"/></g><path d="M0 0H56V40H0Z" fill="none" stroke="#00000033" stroke-width="0.8"/></g></g><g transform="translate(859.4 135.5) scale(1.092)"><g class="fl f5"><g clip-path="url(#sf-rect)"><path d="M0 0L0 40L56 40Z" fill="#f2c200"/><path d="M0 0L56 0L56 40Z" fill="#c8102e"/></g><path d="M0 0H56V40H0Z" fill="none" stroke="#00000033" stroke-width="0.8"/></g></g><g transform="translate(859.4 201) scale(1.092)"><g class="fl f6"><g clip-path="url(#sf-rect)"><rect x="0" y="0" width="56" height="20" fill="#0b3d91"/><rect x="0" y="20" width="56" height="20" fill="#c8102e"/></g><path d="M0 0H56V40H0Z" fill="none" stroke="#00000033" stroke-width="0.8"/></g></g>
+<g font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="7.5" font-weight="700" letter-spacing="1.4" text-anchor="middle" fill="#3d4a55"><text x="690" y="125.7">JULIETT</text><text x="690" y="191.2">ALFA</text><text x="690" y="256.7">NOVEMBER</text><text x="690" y="322.2">ECHO</text><text x="890" y="125.7">DELTA</text><text x="890" y="191.2">OSCAR</text><text x="890" y="256.7">ECHO</text></g>
+
+<!-- signal book page -->
+<g transform="rotate(-1.5 210 210)">
+<rect x="36" y="40" width="350" height="320" fill="#f6f1e3" stroke="#cfc4a6"/>
+<text x="62" y="78" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="9.5" font-weight="700" letter-spacing="2.6" fill="#8a7d5e">INTERNATIONAL CODE OF SIGNALS</text>
+<line x1="62" y1="92" x2="360" y2="92" stroke="#cfc4a6"/>
+<text x="62" y="140" font-family="Georgia, 'Times New Roman', serif" font-size="34" fill="#1d2a36" data-slot="name" data-max="16">Jane Doe</text>
+<text x="62" y="170" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" letter-spacing="1.5" fill="#0b3d91">J · A · N · E   D · O · E</text>
+<text x="62" y="216" font-family="Georgia, 'Times New Roman', serif" font-size="14" font-style="italic" fill="#3d4a55" data-slot="tagline" data-max="34">signalling from the backend</text>
+<text x="62" y="300" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="9.5" letter-spacing="1.6" fill="#8a7d5e">VESSEL</text>
+<text x="62" y="320" font-family="Georgia, 'Times New Roman', serif" font-size="15" fill="#1d2a36" data-slot="vessel" data-max="22">MV Pull Request</text>
+<text x="62" y="342" font-family="Georgia, 'Times New Roman', serif" font-size="11" font-style="italic" fill="#8a7d5e">read each hoist top to bottom, hoists left to right</text>
+</g>
+</svg>

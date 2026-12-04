@@ -167,7 +167,7 @@ if (globalThis.process?.argv?.[1] && import.meta.url.endsWith(process.argv[1].sp
   const { writeFileSync } = await import('node:fs')
   const args = process.argv.slice(2)
   const name = args.includes('--name') ? args[args.indexOf('--name') + 1] : undefined
-  const out = args.find((a, i) => !a.startsWith('--') && args[i - 1] !== '--name') ?? new URL('../assets/ephemera/sheet-music.svg', import.meta.url)
+  const out = args.find((a, i) => !a.startsWith('--') && args[i - 1] !== '--name') ?? new URL('../assets/encoded/sheet-music.svg', import.meta.url)
   const svg = render(name ? { name } : {})
   writeFileSync(out, svg)
   console.log(String(out), svg.length)

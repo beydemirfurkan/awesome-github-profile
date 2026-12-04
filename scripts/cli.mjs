@@ -137,7 +137,7 @@ async function fill(slug) {
   if (t.generator) {
     const { render } = await import(pathToFileURL(join(ROOT, t.generator)).href)
     const asset = p.files.find((file) => file.svg)
-    asset.svg = render(values)
+    asset.svg = render(values, { locale })
   }
   const errors = []
   const results = []

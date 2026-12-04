@@ -1,0 +1,87 @@
+{
+  "slug": "punch-card",
+  "name": "Punch Card",
+  "kind": "svg",
+  "difficulty": "Intermediate",
+  "blurb": "An 80-column card, really punched with your FORTRAN line.",
+  "asset": "assets/encoded/punch-card.svg",
+  "picture": false,
+  "tags": [
+    "encoded",
+    "punch-card",
+    "fortran",
+    "retro-computing",
+    "self-hosted"
+  ],
+  "services": [],
+  "generator": "generators/punch-card.mjs",
+  "placeholders": [
+    {
+      "token": "statement",
+      "where": "markdown",
+      "description": "The FORTRAN statement punched into columns 7–72 — also the image alt text, upper-cased. Letters, digits and FORTRAN punctuation; accents are punched without them",
+      "example": "PRINT *, 'HELLO, I AM JANE DOE'"
+    },
+    {
+      "token": "about",
+      "where": "markdown",
+      "description": "A short paragraph",
+      "example": "I still number my releases like card decks: in order, and labelled in case I drop them."
+    },
+    {
+      "token": "project_*_name",
+      "where": "markdown",
+      "description": "Project name, one per bullet (one–three)",
+      "example": "tidy-sql"
+    },
+    {
+      "token": "project_*_desc",
+      "where": "markdown",
+      "description": "One line on what it is",
+      "example": "a formatter people stopped arguing about"
+    },
+    {
+      "token": "website",
+      "where": "markdown",
+      "description": "Domain shown to the reader",
+      "example": "jane.dev"
+    },
+    {
+      "token": "website_url",
+      "where": "markdown",
+      "description": "Site URL with protocol",
+      "example": "https://jane.dev"
+    },
+    {
+      "token": "username",
+      "where": "markdown",
+      "description": "GitHub username",
+      "example": "janedoe"
+    },
+    {
+      "token": "sequence",
+      "where": "asset",
+      "description": "Identification field, columns 73–80: initials and a sequence number",
+      "example": "JD000010"
+    },
+    {
+      "token": "name",
+      "where": "asset",
+      "description": "Programmer on the job ticket, upper-cased",
+      "example": "Jane Doe"
+    },
+    {
+      "token": "role",
+      "where": "asset",
+      "description": "Department on the job ticket, upper-cased",
+      "example": "Backend systems"
+    },
+    {
+      "token": "remark_*",
+      "where": "asset",
+      "description": "A remark on the ticket (one–two)",
+      "example": "runs first time, mostly"
+    }
+  ],
+  "credits": []
+}
