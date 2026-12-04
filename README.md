@@ -62,6 +62,10 @@ npx github:beydemirfurkan/awesome-github-profile schema risograph-poster      # 
 npx github:beydemirfurkan/awesome-github-profile fill risograph-poster --data me.json --out ./my-profile
 ```
 
+### Or fill it in, in the browser
+
+Every template in the [gallery](https://beydemirfurkan.github.io/awesome-github-profile/) has a **Personalise** form. Type your GitHub username to pull in your name, links and top repos. Then edit any line and watch the preview redraw. Each field shows how much of its measured space it uses. Download the README and SVG as one `.zip`. It runs entirely in the page on the same fill code as the CLI, and the only network request is the GitHub lookup you ask for.
+
 ### Or do it yourself
 
 1. **Browse the [categories](#categories)** below and pick a template that matches your tone.

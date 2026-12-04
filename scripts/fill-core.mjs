@@ -1,5 +1,5 @@
 // The slot contract, as pure string functions: no fs, no DOM, so the same
-// module runs in the CLI, in the validator and, later, in the gallery page.
+// module runs in the CLI, in the validator and in the gallery page.
 //
 // An SVG marks the text a reader personalises with attributes on a <text> or
 // <tspan> whose content is plain text:
@@ -109,8 +109,10 @@ export function svgFields(svg) {
  * Write `values` into the SVG's slots. Returns `{ svg, errors }`; on any error
  * the caller should not ship the result. A token missing from `values` keeps
  * its sample when `keepMissing` is set, and is an error otherwise.
+ * `drawOverflow` is for previews: a value that is too long is still reported
+ * but drawn anyway, so the reader sees what "too long" looks like.
  */
-export function fillSvg(svg, values, { keepMissing = false, locale = 'en-US' } = {}) {
+export function fillSvg(svg, values, { keepMissing = false, locale = 'en-US', drawOverflow = false } = {}) {
   const errors = []
   const out = svg.replace(SLOT_RE, (whole, tag, attrs, token, content) => {
     if (!Object.hasOwn(values, token)) {
@@ -122,7 +124,7 @@ export function fillSvg(svg, values, { keepMissing = false, locale = 'en-US' } =
     const max = attr(attrs, 'data-max')
     if (max !== undefined && charLength(value) > Number(max)) {
       errors.push(`"${token}" is ${charLength(value)} chars but this layout holds ${max}: "${value}"`)
-      return whole
+      if (!drawOverflow) return whole
     }
     return `<${tag}${attrs}>${escapeXml(value)}</${tag}>`
   })
@@ -153,4 +155,71 @@ export function fillText(text, values, { keepMissing = false } = {}) {
     .replace(/\b(src|srcset)="([^"]*)"/g, (_, name, url) => `${name}="${url.replace(/\{\{([a-zA-Z0-9_]+)\}\}/g, sub(true))}"`)
     .replace(/\{\{([a-zA-Z0-9_]+)\}\}/g, sub(false))
   return { text: out, errors: [...new Set(errors)] }
+}
+
+/**
+ * Does a concrete token satisfy a declared spec? A spec may use `*` anywhere
+ * to stand for a family — the trailing form (`tags_*` covers `tags_one`) and
+ * the infix form (`project_*_name` covers `project_one_name`).
+ */
+export function tokenMatches(spec, token) {
+  if (spec === token) return true
+  if (!spec.includes('*')) return false
+  const pattern = spec.split('*').map((part) => part.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('[a-zA-Z0-9]+')
+  return new RegExp(`^${pattern}$`).test(token)
+}
+
+/** Where a template's SVG lands in the reader's repo, as its Copy block names it. */
+export function assetTarget(sample) {
+  return sample.match(/\.\/(assets\/[\w.-]+\.svg)/)?.[1] ?? null
+}
+
+/**
+ * One entry per concrete token, merged across every file it appears in.
+ * `files` is `[{ path, text }]` for markdown/YAML and `[{ path, svg }]` for
+ * the asset; `placeholders` is the template's meta.json list.
+ */
+export function collectFields(placeholders, files) {
+  const byToken = new Map()
+  const touch = (token, where) => {
+    const spec = (placeholders ?? []).find((s) => tokenMatches(s.token, token))
+    const f = byToken.get(token) ?? {
+      token,
+      description: spec?.description ?? null,
+      example: spec?.example ?? null,
+      family: spec && spec.token !== token ? spec.token : null,
+      in: [],
+      maxChars: null,
+      case: null,
+      sample: null,
+    }
+    if (!f.in.includes(where)) f.in.push(where)
+    byToken.set(token, f)
+    return f
+  }
+  for (const file of files) {
+    if (file.svg) {
+      for (const s of svgFields(file.svg)) {
+        const f = touch(s.token, file.path)
+        f.maxChars = s.maxChars
+        f.case = s.cases.length ? s.cases.join('+') : null
+        f.sample = s.sample
+      }
+    } else {
+      for (const token of tokensIn(file.text)) touch(token, file.path)
+    }
+  }
+  return [...byToken.values()]
+}
+
+/**
+ * A filled-in starting point. An SVG sample is the value as drawn — often
+ * upper-cased by data-case — so a token the README also prints starts from
+ * the natural-case example instead.
+ */
+export function skeletonOf(fields) {
+  return Object.fromEntries(fields.map((f) => [
+    f.token,
+    (f.in.length > 1 || f.sample === null ? f.example ?? f.sample : f.sample ?? f.example) ?? '',
+  ]))
 }

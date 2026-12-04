@@ -27,8 +27,8 @@ README or push.
 - `npm run check` must pass. It is what CI runs.
 - Every personal line in an `svg` template's asset carries `data-slot` / `data-max` / `data-case`.
   Measure `data-max` with `npm run fit -- <slug>`; see CONTRIBUTING.md → *Slots*.
-- `scripts/fill-core.mjs` is pure (no fs, no DOM) on purpose, so the gallery can import it later.
-  Keep it that way.
+- `scripts/fill-core.mjs` and `scripts/zip.mjs` are pure (no fs, no DOM) on purpose: the gallery
+  imports them as ES modules straight from Pages. Keep them that way, and dependency-free.
 - The procedure in `llms.txt` (generated in `scripts/build.mjs`) and
   `plugins/profile-readme/skills/profile-readme/SKILL.md` describe the same flow. Change one,
   change the other.

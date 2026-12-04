@@ -225,6 +225,55 @@
     text-decoration: none; border-radius: 8px; padding: 10px 16px; font: 13px var(--mono);
   }
 
+  .cta[disabled] { opacity: .35; cursor: not-allowed; }
+  button.cta { border: 0; cursor: pointer; }
+
+  /* ----------------------------------------------------------- personalise
+     A form that is also a proof sheet: every line shows how much of its
+     measured width it uses, and the preview above redraws as you type. */
+  details.pz { border: 1px solid var(--rule); border-radius: 8px; background: var(--card); }
+  details.pz > summary {
+    list-style: none; cursor: pointer; padding: 13px 14px;
+    display: flex; align-items: baseline; gap: 10px; font: 13px var(--mono);
+  }
+  details.pz > summary::-webkit-details-marker { display: none; }
+  details.pz > summary::before { content: '+'; color: var(--ink-3); width: 10px; }
+  details.pz[open] > summary::before { content: '−'; }
+  details.pz[open] > summary { border-bottom: 1px solid var(--rule); }
+  details.pz > summary .dot { margin-left: auto; font-size: 11px; }
+  .pz-body { padding: 14px; }
+  .pz-gh { display: flex; flex-wrap: wrap; gap: 8px; }
+  /* The proof stays in view while you type: it sticks under the panel head. */
+  .pz-pv {
+    position: sticky; top: var(--head, 72px); z-index: 1;
+    margin: -14px -14px 14px; padding: 10px 14px;
+    background: color-mix(in srgb, var(--card) 92%, transparent); backdrop-filter: blur(6px);
+    border-bottom: 1px solid var(--rule);
+  }
+  .pz-pv img { border-radius: 4px; }
+  .pz input, .pz select {
+    font: 13px var(--mono); color: var(--ink); background: var(--paper);
+    border: 1px solid var(--rule); border-radius: 6px; padding: 7px 9px; min-width: 0;
+  }
+  .pz input:focus, .pz select:focus { outline: none; border-color: var(--ink); }
+  .pz-gh input { flex: 1 1 180px; }
+  .pz-status { font: 11px var(--mono); color: var(--ink-3); margin: 8px 0 4px; min-height: 16px; }
+  .fld { display: grid; grid-template-columns: 1fr auto; gap: 3px 12px; padding: 11px 0; border-top: 1px solid var(--rule); }
+  .fld:first-child { border-top: 0; }
+  .fld label { font: 12px var(--mono); color: var(--ink); }
+  .fld .d { grid-column: 1 / -1; font-size: 12.5px; color: var(--ink-3); line-height: 1.4; }
+  .fld input { grid-column: 1 / -1; width: 100%; }
+  .fld .n { font: 11px var(--mono); color: var(--ink-3); align-self: end; font-variant-numeric: tabular-nums; }
+  /* The meter: how much of the measured width this line uses. */
+  .fld .m { grid-column: 1 / -1; height: 2px; background: var(--rule); border-radius: 2px; overflow: hidden; }
+  .fld .m i { display: block; height: 100%; width: 0; background: var(--ink-3); transition: width .12s; }
+  .fld[data-over] .n { color: var(--accent); }
+  .fld[data-over] .m i { background: var(--accent); }
+  .fld[data-over] input { border-color: var(--accent); }
+  .pz-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; padding-top: 14px; border-top: 1px solid var(--rule); }
+  .pz-actions .cta { margin: 0; }
+  .pz-actions .pz-status { margin: 0; }
+
   footer { border-top: 2px solid var(--ink); padding: 24px 0 48px; font: 12px var(--mono); color: var(--ink-3); }
   footer a { color: var(--ink-2); }
 
@@ -276,7 +325,12 @@
 <div class="scrim" id="scrim"></div>
 <aside id="panel" aria-hidden="true" tabindex="-1"></aside>
 
-<script>
+<script type="module">
+// The same slot code the CLI runs, so the gallery and an agent can never
+// disagree about what fits.
+import { collectFields, skeletonOf, assetTarget, fillSvg, fillText, charLength, applyCase } from './scripts/fill-core.mjs'
+import { zip } from './scripts/zip.mjs'
+
 const $ = (s, r = document) => r.querySelector(s)
 const el = (t, a = {}, ...kids) => {
   const n = Object.assign(document.createElement(t), a)
@@ -398,7 +452,7 @@ function open(slug) {
       <button class="ghost" id="x" type="button">esc ✕</button>
     </div>
     <div class="panel-body">
-      <img src="${esc(t.asset)}" alt="${esc(t.name)}" style="border:1px solid var(--rule);border-radius:8px;margin:18px 0 0">
+      <img id="pv" src="${esc(t.asset)}" alt="${esc(t.name)}" style="border:1px solid var(--rule);border-radius:8px;margin:18px 0 0">
       <p style="margin-top:16px">${esc(t.pitch)}</p>
       <div class="facts">
         <span class="fact">${esc(DATA.kinds[t.kind] || t.kind)}</span>
@@ -413,7 +467,13 @@ function open(slug) {
         <pre id="agent" style="white-space:pre-wrap;padding-right:64px">${esc(t.agentPrompt)}</pre>
       </div>
 
-      <h4>Or paste this yourself</h4>
+      <h4>Or fill it in here</h4>
+      <details class="pz" id="pz">
+        <summary>Personalise ${esc(t.name)} <span class="dot">${t.kind === 'svg' ? 'live preview · .zip' : '.zip'}</span></summary>
+        <div class="pz-body" id="pz-body"></div>
+      </details>
+
+      <h4>Paste this yourself</h4>
       <div class="copywrap">
         <button class="copy" id="cp" type="button">copy</button>
         <pre id="sample">${esc(t.sample)}</pre>
@@ -432,7 +492,8 @@ function open(slug) {
     </div>`
 
   $('#x').onclick = close
-  wireCopy($('#cp'), $('#sample'), t.sample)
+  wireCopy($('#cp'), $('#sample'), () => $('#sample').textContent)
+  $('#pz').addEventListener('toggle', (e) => { if (e.target.open && !e.target.dataset.ready) personalise(t) })
   wireCopy($('#cp-agent'), $('#agent'), t.agentPrompt)
 
   panel.dataset.open = '1'
@@ -447,10 +508,210 @@ function open(slug) {
   if (location.hash !== '#' + t.slug) history.pushState(null, '', '#' + t.slug)
 }
 
+// ------------------------------------------------------------- personalise
+// Values are remembered across templates, so trying a second design does
+// not mean typing your name again. Nothing leaves the browser except the
+// GitHub lookup the reader asks for.
+const STORE = 'agp-values'
+const saved = (() => { try { return JSON.parse(localStorage.getItem(STORE)) || {} } catch { return {} } })()
+const persist = () => { try { localStorage.setItem(STORE, JSON.stringify(saved)) } catch {} }
+const LOCALES = [['en-US', 'English'], ['tr', 'Türkçe'], ['de', 'Deutsch'], ['fr', 'Français'], ['es', 'Español'], ['pt', 'Português'], ['nl', 'Nederlands'], ['az', 'Azərbaycan']]
+const ORD = ['one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine']
+let previewUrl = null
+
+/** The files a template writes, and the fields they need. Fetched once per template. */
+async function sourcesOf(t) {
+  if (t._src) return t._src
+  const files = [{ path: 'README.md', text: t.sample }]
+  if (t.kind === 'svg') {
+    const r = await fetch(t.asset)
+    if (!r.ok) throw new Error(`could not load ${t.asset}`)
+    files.push({ path: assetTarget(t.sample), svg: await r.text() })
+  }
+  if (t.kind === 'action') {
+    const r = await fetch(`workflows/${t.slug}.yml`)
+    if (r.ok) files.push({ path: `.github/workflows/${t.slug}.yml`, text: await r.text() })
+  }
+  const fields = collectFields(t.placeholders, files)
+  return (t._src = { files, fields, skeleton: skeletonOf(fields) })
+}
+
+/** What a GitHub account can tell us, keyed by the tokens templates use. */
+async function fromGitHub(login) {
+  const api = 'https://api.github.com/users/' + encodeURIComponent(login)
+  const u = await fetch(api)
+  if (u.status === 404) throw new Error(`no GitHub user "${login}"`)
+  if (!u.ok) throw new Error(u.status === 403 ? 'GitHub rate limit hit — try again in a few minutes' : `GitHub answered ${u.status}`)
+  const user = await u.json()
+  const repos = await fetch(api + '/repos?per_page=100&type=owner').then((r) => (r.ok ? r.json() : []))
+  const top = repos
+    .filter((r) => !r.fork && !r.archived && r.name.toLowerCase() !== user.login.toLowerCase())
+    .sort((a, b) => b.stargazers_count - a.stargazers_count || Date.parse(b.pushed_at) - Date.parse(a.pushed_at))
+  const blog = (user.blog || '').trim()
+  const url = blog && !/^https?:\/\//.test(blog) ? 'https://' + blog : blog
+  const found = {
+    username: user.login, github: user.login, handle: user.login.toLowerCase(),
+    name: user.name || user.login, location: user.location, email: user.email,
+    website_url: url, website: url.replace(/^https?:\/\//, '').replace(/\/$/, ''),
+    twitter: user.twitter_username, bio: user.bio, bio_paragraph: user.bio,
+  }
+  top.slice(0, ORD.length).forEach((r, i) => {
+    for (const p of ['project', 'repo', 'case', 'track']) {
+      const k = `${p}_${ORD[i]}`
+      Object.assign(found, {
+        [`${k}_name`]: r.name, [`${k}_desc`]: r.description || '',
+        [`${k}_url`]: r.html_url, [`${k}_stars`]: String(r.stargazers_count),
+      })
+    }
+  })
+  return found
+}
+
+async function personalise(t) {
+  const body = $('#pz-body')
+  $('#pz').dataset.ready = '1'
+  body.innerHTML = '<p class="pz-status">loading…</p>'
+  let src
+  try { src = await sourcesOf(t) } catch (e) { body.innerHTML = `<p class="pz-status">${esc(e.message)}</p>`; return }
+  const { files, fields, skeleton } = src
+  const values = { ...skeleton }
+  for (const f of fields) if (typeof saved[f.token] === 'string') values[f.token] = saved[f.token]
+  const guess = LOCALES.find(([v]) => v !== 'en-US' && (navigator.language || '').toLowerCase().startsWith(v))?.[0]
+  let locale = saved.$locale || guess || 'en-US'
+
+  panel.style.setProperty('--head', `${$('.panel-head').offsetHeight}px`)
+  body.innerHTML = `
+    ${t.kind === 'svg' ? `<div class="pz-pv"><img id="pv2" alt="Live preview of ${esc(t.name)}"></div>` : ''}
+    <div class="pz-gh">
+      <input id="pz-login" placeholder="your GitHub username" autocomplete="off" spellcheck="false" value="${esc(saved.username || '')}" aria-label="GitHub username">
+      <button class="ghost" id="pz-pull" type="button">pull from GitHub</button>
+      <select id="pz-locale" aria-label="Language for upper-casing">
+        ${LOCALES.map(([v, l]) => `<option value="${v}"${v === locale ? ' selected' : ''}>${l}</option>`).join('')}
+      </select>
+    </div>
+    <p class="pz-status" id="pz-msg">Fills your name, links and top repos. Each line shows how much of its space it uses.</p>
+    <div id="pz-fields">${fields.map((f) => `
+      <div class="fld" data-token="${esc(f.token)}">
+        <label for="f-${esc(f.token)}">${esc(f.token)}</label>
+        <span class="n"></span>
+        ${f.description ? `<span class="d">${esc(f.description)}</span>` : ''}
+        <input id="f-${esc(f.token)}" value="${esc(values[f.token] ?? '')}" spellcheck="false" autocomplete="off">
+        ${f.maxChars ? '<span class="m"><i></i></span>' : ''}
+      </div>`).join('')}
+    </div>
+    <div class="pz-actions">
+      <button class="cta" id="pz-zip" type="button">download .zip</button>
+      <button class="ghost" id="pz-reset" type="button">reset to sample</button>
+      <span class="pz-status" id="pz-sum"></span>
+    </div>`
+
+  const byToken = new Map(fields.map((f) => [f.token, f]))
+  const svgFile = files.find((f) => f.svg)
+
+  const update = () => {
+    let over = 0
+    for (const row of body.querySelectorAll('.fld')) {
+      const f = byToken.get(row.dataset.token)
+      const len = charLength(applyCase(values[f.token] ?? '', f.case === 'upper' || f.case === 'lower' ? f.case : null, locale))
+      const isOver = f.maxChars !== null && len > f.maxChars
+      if (isOver) over++
+      row.toggleAttribute('data-over', isOver)
+      row.querySelector('.n').textContent = f.maxChars ? `${len} / ${f.maxChars}` : `${len}`
+      const bar = row.querySelector('.m i')
+      if (bar) bar.style.width = `${Math.min(100, (len / f.maxChars) * 100)}%`
+    }
+    // README and the preview both redraw from the same values the zip uses.
+    $('#sample').textContent = fillText(t.sample, values, { keepMissing: true }).text
+    if (svgFile) {
+      const { svg } = fillSvg(svgFile.svg, values, { keepMissing: true, locale, drawOverflow: true })
+      if (previewUrl) URL.revokeObjectURL(previewUrl)
+      previewUrl = URL.createObjectURL(new Blob([svg], { type: 'image/svg+xml' }))
+      $('#pv').src = previewUrl
+      $('#pv2').src = previewUrl
+    }
+    $('#pz-zip').disabled = over > 0
+    $('#pz-sum').textContent = over ? `${over} line${over > 1 ? 's' : ''} too long for the design` : 'ready'
+  }
+
+  let frame = 0
+  const schedule = () => { cancelAnimationFrame(frame); frame = requestAnimationFrame(update) }
+  body.querySelector('#pz-fields').addEventListener('input', (e) => {
+    const token = e.target.closest('.fld')?.dataset.token
+    if (!token) return
+    values[token] = e.target.value
+    saved[token] = e.target.value
+    persist()
+    schedule()
+  })
+  $('#pz-locale').onchange = (e) => { locale = saved.$locale = e.target.value; persist(); schedule() }
+
+  const apply = (found) => {
+    let n = 0
+    for (const f of fields) {
+      const v = found[f.token]
+      if (typeof v !== 'string' || !v.trim()) continue
+      values[f.token] = saved[f.token] = v.trim().replace(/\s+/g, ' ')
+      body.querySelector(`#f-${CSS.escape(f.token)}`).value = values[f.token]
+      n++
+    }
+    persist()
+    update()
+    return n
+  }
+  const pull = async () => {
+    const login = $('#pz-login').value.trim().replace(/^@/, '')
+    if (!login) return $('#pz-login').focus()
+    const msg = $('#pz-msg')
+    msg.textContent = `asking GitHub about @${login}…`
+    saved.username = login
+    persist()
+    try {
+      const n = apply(await fromGitHub(login))
+      const over = body.querySelectorAll('.fld[data-over]').length
+      msg.textContent = `filled ${n} field${n === 1 ? '' : 's'} from @${login}` + (over ? ` · shorten the ${over} marked in red` : '') + ' · the rest is yours to write'
+    } catch (e) {
+      msg.textContent = e.message
+    }
+  }
+  $('#pz-pull').onclick = pull
+  $('#pz-login').onkeydown = (e) => { if (e.key === 'Enter') pull() }
+
+  $('#pz-reset').onclick = () => {
+    for (const f of fields) {
+      values[f.token] = skeleton[f.token]
+      delete saved[f.token]
+      body.querySelector(`#f-${CSS.escape(f.token)}`).value = skeleton[f.token]
+    }
+    persist()
+    update()
+  }
+
+  $('#pz-zip').onclick = () => {
+    const out = []
+    const errors = []
+    for (const file of files) {
+      const r = file.svg ? fillSvg(file.svg, values, { locale }) : fillText(file.text, values)
+      errors.push(...r.errors)
+      out.push({ path: file.path, text: (file.svg ? r.svg : r.text).trimEnd() + '\n' })
+    }
+    if (errors.length) { $('#pz-sum').textContent = errors[0]; return }
+    // Revoke late: some browsers start reading a blob download only after
+    // the click handler returns, and a revoked URL cancels it.
+    const a = el('a', { href: URL.createObjectURL(new Blob([zip(out)], { type: 'application/zip' })), download: `${t.slug}-profile.zip`, hidden: true })
+    document.body.append(a)
+    a.click()
+    setTimeout(() => { URL.revokeObjectURL(a.href); a.remove() }, 60000)
+    const login = values.username || saved.username
+    $('#pz-sum').textContent = `unzip into your ${login ? login + '/' + login : '<username>/<username>'} repo and push`
+  }
+
+  update()
+}
+
 function wireCopy(btn, pre, text) {
   btn.onclick = async () => {
     try {
-      await navigator.clipboard.writeText(text)
+      await navigator.clipboard.writeText(typeof text === 'function' ? text() : text)
     } catch {
       // Clipboard API needs a secure context; select the block so ctrl+C works.
       const r = document.createRange()

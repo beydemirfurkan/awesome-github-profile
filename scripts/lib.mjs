@@ -176,19 +176,8 @@ export function hostsIn(text) {
   return [...new Set(hosts)].sort()
 }
 
-/**
- * Does a concrete token satisfy a declared spec? A spec may use `*` anywhere
- * to stand for a family — the tables in the wild use both the trailing form
- * (`tags_*` covers `tags_one`) and the infix form (`project_*_name` covers
- * `project_one_name`, `project_two_name`; `project_one_*` covers that
- * project's name, url and desc).
- */
-export function tokenMatches(spec, token) {
-  if (spec === token) return true
-  if (!spec.includes('*')) return false
-  const pattern = spec.split('*').map((part) => part.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('[a-zA-Z0-9]+')
-  return new RegExp(`^${pattern}$`).test(token)
-}
+// Lives with the fill code too, for the same reason as tokensIn.
+export { tokenMatches } from './fill-core.mjs'
 
 export function viewBoxOf(svgPath) {
   const head = read(svgPath).slice(0, 600)

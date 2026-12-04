@@ -18,8 +18,8 @@
 
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { dirname, join, resolve } from 'node:path'
-import { ROOT, read, section, copySample, tokenMatches, loadTemplates } from './lib.mjs'
-import { tokensIn, svgFields, fillSvg, fillText, charLength } from './fill-core.mjs'
+import { ROOT, read, section, copySample, loadTemplates } from './lib.mjs'
+import { collectFields, skeletonOf, assetTarget, fillSvg, fillText, charLength } from './fill-core.mjs'
 
 const GALLERY = 'https://beydemirfurkan.github.io/awesome-github-profile/'
 const REPO = 'https://github.com/beydemirfurkan/awesome-github-profile'
@@ -57,7 +57,7 @@ function plan(t) {
   const files = [{ path: 'README.md', from: 'copy-block', text: sample }]
 
   if (t.kind === 'svg') {
-    const target = sample.match(/\.\/(assets\/[\w.-]+\.svg)/)?.[1]
+    const target = assetTarget(sample)
     if (!target) die(`${t.slug}: Copy block references no ./assets/*.svg`)
     files.push({ path: target, from: t.asset, svg: read(join(ROOT, t.asset)) })
   }
@@ -68,39 +68,7 @@ function plan(t) {
   return { md, sample, files }
 }
 
-/** One entry per concrete token, merged across every file it appears in. */
-function fields(t, p) {
-  const byToken = new Map()
-  const touch = (token, where) => {
-    const spec = (t.placeholders ?? []).find((s) => tokenMatches(s.token, token))
-    const f = byToken.get(token) ?? {
-      token,
-      description: spec?.description ?? null,
-      example: spec?.example ?? null,
-      family: spec && spec.token !== token ? spec.token : null,
-      in: [],
-      maxChars: null,
-      case: null,
-      sample: null,
-    }
-    if (!f.in.includes(where)) f.in.push(where)
-    byToken.set(token, f)
-    return f
-  }
-  for (const file of p.files) {
-    if (file.svg) {
-      for (const s of svgFields(file.svg)) {
-        const f = touch(s.token, file.path)
-        f.maxChars = s.maxChars
-        f.case = s.cases.length ? s.cases.join('+') : null
-        f.sample = s.sample
-      }
-    } else {
-      for (const token of tokensIn(file.text)) touch(token, file.path)
-    }
-  }
-  return [...byToken.values()]
-}
+const fields = (t, p) => collectFields(t.placeholders, p.files)
 
 function list() {
   out(templates.map((t) => ({
@@ -131,12 +99,7 @@ function schema(slug) {
     writes: p.files.map((f) => ({ path: f.path, from: f.from })),
     setup: section(p.md, 'Setup').trim() || null,
     fields: fs,
-    // An SVG sample is the value as drawn — often upper-cased by data-case —
-    // so a token the README also prints starts from the natural-case example.
-    skeleton: Object.fromEntries(fs.map((f) => [
-      f.token,
-      (f.in.length > 1 || f.sample === null ? f.example ?? f.sample : f.sample ?? f.example) ?? '',
-    ])),
+    skeleton: skeletonOf(fs),
     rules: [
       'Every field in "fields" needs a value. An empty string is allowed and renders nothing.',
       'maxChars is a hard limit set by the layout; write to fit rather than truncating mid-word.',
