@@ -1,8 +1,8 @@
 {
   "generated": "scripts/build.mjs — do not edit by hand",
   "counts": {
-    "templates": 32,
-    "categories": 13
+    "templates": 38,
+    "categories": 14
   },
   "categories": [
     {
@@ -81,6 +81,12 @@
       "id": "13-purpose-built",
       "title": "Purpose-Built",
       "tagline": "Templates with a job to do. Less about looking good, more about saving somebody a message.",
+      "showcase": false
+    },
+    {
+      "id": "14-found-objects",
+      "title": "Found Objects",
+      "tagline": "A banknote, a herbarium plate, a transit map, an oscilloscope: formats people already know how to read, re-cut to hold a person.",
       "showcase": false
     }
   ],
@@ -3412,6 +3418,717 @@
       "sample": "<p align=\"center\">\n  <img src=\"./assets/oss-maintainer.svg\" alt=\"{{name}} — maintainer\" width=\"100%\" />\n</p>\n\n### how to contribute\n\n{{contributing_paragraph}}\n\nStart with a [good first issue]({{good_first_url}}). Read [CONTRIBUTING.md]({{contributing_url}}) first — it is short.\n\n### what I maintain\n\n- **{{project_one_name}}** — {{project_one_desc}}\n- **{{project_two_name}}** — {{project_two_desc}}\n- **{{project_three_name}}** — {{project_three_desc}}\n\n— [{{website}}]({{website_url}}) · [@{{twitter}}](https://twitter.com/{{twitter}})",
       "agentPrompt": "Set up the OSS Maintainer template from https://beydemirfurkan.github.io/awesome-github-profile/llms.txt in my GitHub profile repo.",
       "pitch": "A maintainer card that sets expectations before anyone opens an issue: response times, triage day, security policy, and a count of good first issues."
+    },
+    {
+      "slug": "banknote",
+      "name": "Banknote",
+      "category": "14-found-objects",
+      "categoryTitle": "Found Objects",
+      "kind": "svg",
+      "difficulty": "Advanced",
+      "blurb": "Engraved like currency. Guilloche rosettes, a serial, a seal.",
+      "tags": [
+        "found-objects",
+        "banknote",
+        "guilloche",
+        "engraving",
+        "self-hosted"
+      ],
+      "asset": "assets/found-objects/banknote.svg",
+      "href": "templates/14-found-objects/banknote/",
+      "picture": false,
+      "services": [],
+      "placeholders": [
+        {
+          "token": "name",
+          "where": "markdown",
+          "description": "Display name — also engraved across the note, upper-cased",
+          "example": "Jane Doe",
+          "fits": "11 chars"
+        },
+        {
+          "token": "role",
+          "where": "markdown",
+          "description": "Role — also the line under the signature",
+          "example": "Principal Engineer",
+          "fits": "40 chars"
+        },
+        {
+          "token": "city",
+          "where": "markdown",
+          "description": "Where you are — also the \"issued at\" line under the vignette, upper-cased",
+          "example": "Istanbul",
+          "fits": "14 chars"
+        },
+        {
+          "token": "about",
+          "where": "markdown",
+          "description": "A short paragraph under the note",
+          "example": "I build the boring parts that keep everything else up."
+        },
+        {
+          "token": "project_*_name",
+          "where": "markdown",
+          "description": "Project name, one per bullet (one–three)",
+          "example": "tidy-sql"
+        },
+        {
+          "token": "project_*_desc",
+          "where": "markdown",
+          "description": "One line on what it is",
+          "example": "a formatter people stopped arguing about"
+        },
+        {
+          "token": "website",
+          "where": "markdown",
+          "description": "Domain shown to the reader",
+          "example": "jane.dev"
+        },
+        {
+          "token": "website_url",
+          "where": "markdown",
+          "description": "Site URL with protocol",
+          "example": "https://jane.dev"
+        },
+        {
+          "token": "denomination",
+          "where": "asset",
+          "description": "The number in the rosette and the corner: years, releases, anything countable",
+          "example": "10",
+          "fits": "3 chars"
+        },
+        {
+          "token": "denomination_unit",
+          "where": "asset",
+          "description": "What the denomination counts, under the rosette, upper-cased",
+          "example": "years of shipping",
+          "fits": "30 chars"
+        },
+        {
+          "token": "serial",
+          "where": "asset",
+          "description": "Serial number in red, printed twice — initials and digits",
+          "example": "JD 0417 2026",
+          "fits": "12 chars"
+        },
+        {
+          "token": "tagline",
+          "where": "asset",
+          "description": "The line of small caps under the name, upper-cased",
+          "example": "backed by 312 merged pull requests",
+          "fits": "40 chars"
+        },
+        {
+          "token": "signature",
+          "where": "asset",
+          "description": "Name as you would sign it, set in a script face",
+          "example": "Jane Doe",
+          "fits": "16 chars"
+        },
+        {
+          "token": "since",
+          "where": "asset",
+          "description": "Year in the red seal",
+          "example": "2016",
+          "fits": "4 chars"
+        },
+        {
+          "token": "monogram",
+          "where": "asset",
+          "description": "Initials in the oval vignette",
+          "example": "JD",
+          "fits": "2 chars"
+        }
+      ],
+      "credits": [],
+      "sample": "<p align=\"center\">\n  <img src=\"./assets/banknote.svg\" alt=\"{{name}} — {{role}}\" width=\"100%\" />\n</p>\n\n{{about}}\n\n- **{{project_one_name}}** — {{project_one_desc}}\n- **{{project_two_name}}** — {{project_two_desc}}\n- **{{project_three_name}}** — {{project_three_desc}}\n\n[{{website}}]({{website_url}}) · {{city}}",
+      "agentPrompt": "Set up the Banknote template from https://beydemirfurkan.github.io/awesome-github-profile/llms.txt in my GitHub profile repo.",
+      "pitch": "A note in intaglio green: a guilloche rosette carries the denomination, your name is engraved across the middle, and the serial number is yours."
+    },
+    {
+      "slug": "cyanotype",
+      "name": "Cyanotype",
+      "category": "14-found-objects",
+      "categoryTitle": "Found Objects",
+      "kind": "svg",
+      "difficulty": "Advanced",
+      "blurb": "A sun-printed herbarium plate. Plants in white on Prussian blue.",
+      "tags": [
+        "found-objects",
+        "cyanotype",
+        "botanical",
+        "herbarium",
+        "self-hosted"
+      ],
+      "asset": "assets/found-objects/cyanotype.svg",
+      "href": "templates/14-found-objects/cyanotype/",
+      "picture": false,
+      "services": [],
+      "placeholders": [
+        {
+          "token": "name",
+          "where": "markdown",
+          "description": "Display name — also lettered on the plate",
+          "example": "Jane Doe",
+          "fits": "13 chars"
+        },
+        {
+          "token": "binomial",
+          "where": "markdown",
+          "description": "A Latin binomial for you, italicised on the label — genus capitalised, species lower-case",
+          "example": "Codex nocturna",
+          "fits": "22 chars"
+        },
+        {
+          "token": "city",
+          "where": "markdown",
+          "description": "Where you are — also the locality on the label",
+          "example": "Istanbul",
+          "fits": "24 chars"
+        },
+        {
+          "token": "field_notes",
+          "where": "markdown",
+          "description": "A paragraph, as a collector would write it",
+          "example": "Found growing in terminals and code review threads; flowers after midnight."
+        },
+        {
+          "token": "project_*_name",
+          "where": "markdown",
+          "description": "Project name, one per bullet (one–three)",
+          "example": "tidy-sql"
+        },
+        {
+          "token": "project_*_desc",
+          "where": "markdown",
+          "description": "One line on what it is",
+          "example": "a formatter people stopped arguing about"
+        },
+        {
+          "token": "website",
+          "where": "markdown",
+          "description": "Domain shown to the reader",
+          "example": "jane.dev"
+        },
+        {
+          "token": "website_url",
+          "where": "markdown",
+          "description": "Site URL with protocol",
+          "example": "https://jane.dev"
+        },
+        {
+          "token": "tagline",
+          "where": "asset",
+          "description": "Small caps under the name on the plate, upper-cased",
+          "example": "things I have grown, pressed",
+          "fits": "30 chars"
+        },
+        {
+          "token": "accession",
+          "where": "asset",
+          "description": "Accession number at the head of the label",
+          "example": "0417",
+          "fits": "6 chars"
+        },
+        {
+          "token": "year",
+          "where": "asset",
+          "description": "Year at the head of the label",
+          "example": "2026",
+          "fits": "4 chars"
+        },
+        {
+          "token": "family",
+          "where": "asset",
+          "description": "A botanical family for your main stack — end it in -aceae",
+          "example": "Typescriptaceae",
+          "fits": "26 chars"
+        },
+        {
+          "token": "collector",
+          "where": "asset",
+          "description": "Collector, as a herbarium would abbreviate you",
+          "example": "J. Doe",
+          "fits": "24 chars"
+        },
+        {
+          "token": "habitat",
+          "where": "asset",
+          "description": "Where you are found",
+          "example": "late nights, open source",
+          "fits": "28 chars"
+        }
+      ],
+      "credits": [],
+      "sample": "<p align=\"center\">\n  <img src=\"./assets/cyanotype.svg\" alt=\"{{name}} — {{binomial}}, a specimen\" width=\"100%\" />\n</p>\n\n### field notes\n\n{{field_notes}}\n\n### specimens\n\n- **{{project_one_name}}** — {{project_one_desc}}\n- **{{project_two_name}}** — {{project_two_desc}}\n- **{{project_three_name}}** — {{project_three_desc}}\n\n[{{website}}]({{website_url}}) · {{city}}",
+      "agentPrompt": "Set up the Cyanotype template from https://beydemirfurkan.github.io/awesome-github-profile/llms.txt in my GitHub profile repo.",
+      "pitch": "A herbarium plate in the manner of the first photographically illustrated book: plants laid on iron-salt paper, left in the sun, kept as white silhouettes on Prussian blue — with a typed specimen label that is about you."
+    },
+    {
+      "slug": "transit-map",
+      "name": "Transit Map",
+      "category": "14-found-objects",
+      "categoryTitle": "Found Objects",
+      "kind": "svg",
+      "difficulty": "Intermediate",
+      "blurb": "Your career as a night-service network map. One train running.",
+      "tags": [
+        "found-objects",
+        "transit",
+        "map",
+        "timeline",
+        "self-hosted"
+      ],
+      "asset": "assets/found-objects/transit-map.svg",
+      "href": "templates/14-found-objects/transit-map/",
+      "picture": false,
+      "services": [],
+      "placeholders": [
+        {
+          "token": "name",
+          "where": "markdown",
+          "description": "Display name — also the map title",
+          "example": "Jane Doe",
+          "fits": "16 chars"
+        },
+        {
+          "token": "about",
+          "where": "markdown",
+          "description": "A short paragraph under the map",
+          "example": "Ten years, three lines, one change of trains I would make again."
+        },
+        {
+          "token": "now",
+          "where": "markdown",
+          "description": "What you are doing right now",
+          "example": "Staff engineer at Acme, working on the build system"
+        },
+        {
+          "token": "website",
+          "where": "markdown",
+          "description": "Domain shown to the reader",
+          "example": "jane.dev"
+        },
+        {
+          "token": "website_url",
+          "where": "markdown",
+          "description": "Site URL with protocol",
+          "example": "https://jane.dev"
+        },
+        {
+          "token": "username",
+          "where": "markdown",
+          "description": "GitHub username",
+          "example": "janedoe"
+        },
+        {
+          "token": "tagline",
+          "where": "asset",
+          "description": "Line under the title",
+          "example": "Network map, 2016 to now",
+          "fits": "30 chars"
+        },
+        {
+          "token": "line_one",
+          "where": "asset",
+          "description": "Name of the red line (the career trunk)",
+          "example": "Career",
+          "fits": "22 chars"
+        },
+        {
+          "token": "line_two",
+          "where": "asset",
+          "description": "Name of the blue line",
+          "example": "Open source",
+          "fits": "22 chars"
+        },
+        {
+          "token": "line_three",
+          "where": "asset",
+          "description": "Name of the yellow line",
+          "example": "Side projects",
+          "fits": "22 chars"
+        },
+        {
+          "token": "career_*_name",
+          "where": "asset",
+          "description": "Red-line station, oldest first (one–five); the fifth is where you are now",
+          "example": "Fintech",
+          "fits": "14 chars"
+        },
+        {
+          "token": "career_*_year",
+          "where": "asset",
+          "description": "Year under each red-line station (one–five)",
+          "example": "2020",
+          "fits": "9 chars"
+        },
+        {
+          "token": "oss_*_name",
+          "where": "asset",
+          "description": "Blue-line station (one–three)",
+          "example": "maintainer, ui-kit",
+          "fits": "16 chars"
+        },
+        {
+          "token": "side_*_name",
+          "where": "asset",
+          "description": "Yellow-line station (one–three)",
+          "example": "a game jam",
+          "fits": "12 chars"
+        },
+        {
+          "token": "interchange",
+          "where": "asset",
+          "description": "The station where the red and blue lines meet",
+          "example": "Hackathon",
+          "fits": "12 chars"
+        }
+      ],
+      "credits": [],
+      "sample": "<p align=\"center\">\n  <img src=\"./assets/transit-map.svg\" alt=\"{{name}} — career network map\" width=\"100%\" />\n</p>\n\n{{about}}\n\n**Now:** {{now}}\n\n[{{website}}]({{website_url}}) · [GitHub](https://github.com/{{username}})",
+      "agentPrompt": "Set up the Transit Map template from https://beydemirfurkan.github.io/awesome-github-profile/llms.txt in my GitHub profile repo.",
+      "pitch": "A career drawn as a night-service network diagram: three lines, octilinear routes, interchanges where things crossed, and a train still running the main line."
+    },
+    {
+      "slug": "oscilloscope",
+      "name": "Oscilloscope",
+      "category": "14-found-objects",
+      "categoryTitle": "Found Objects",
+      "kind": "svg",
+      "difficulty": "Advanced",
+      "blurb": "An amber trace that morphs from sine to square to pulse.",
+      "tags": [
+        "found-objects",
+        "oscilloscope",
+        "instrument",
+        "phosphor",
+        "self-hosted"
+      ],
+      "asset": "assets/found-objects/oscilloscope.svg",
+      "href": "templates/14-found-objects/oscilloscope/",
+      "picture": false,
+      "services": [],
+      "placeholders": [
+        {
+          "token": "name",
+          "where": "markdown",
+          "description": "Display name — also on channel one and the maker's plate, upper-cased",
+          "example": "Jane Doe",
+          "fits": "18 chars"
+        },
+        {
+          "token": "role",
+          "where": "markdown",
+          "description": "Role, in the image alt text and the first line",
+          "example": "Senior backend engineer"
+        },
+        {
+          "token": "about",
+          "where": "markdown",
+          "description": "A short paragraph",
+          "example": "I measure before I optimise, and I optimise less than you would think."
+        },
+        {
+          "token": "project_*_name",
+          "where": "markdown",
+          "description": "Project name, one per table row (one–three)",
+          "example": "tidy-sql"
+        },
+        {
+          "token": "project_*_desc",
+          "where": "markdown",
+          "description": "One line on what it is",
+          "example": "a formatter people stopped arguing about"
+        },
+        {
+          "token": "website",
+          "where": "markdown",
+          "description": "Domain shown to the reader",
+          "example": "jane.dev"
+        },
+        {
+          "token": "website_url",
+          "where": "markdown",
+          "description": "Site URL with protocol",
+          "example": "https://jane.dev"
+        },
+        {
+          "token": "username",
+          "where": "markdown",
+          "description": "GitHub username",
+          "example": "janedoe"
+        },
+        {
+          "token": "model",
+          "where": "asset",
+          "description": "Model line under the plate — a model number and your role, upper-cased",
+          "example": "Model JD-2026 · senior backend engineer",
+          "fits": "44 chars"
+        },
+        {
+          "token": "readout_one",
+          "where": "asset",
+          "description": "First measurement along the foot of the screen, upper-cased",
+          "example": "shipped 312",
+          "fits": "20 chars"
+        },
+        {
+          "token": "readout_two",
+          "where": "asset",
+          "description": "Second measurement, upper-cased",
+          "example": "uptime 9 yrs",
+          "fits": "20 chars"
+        },
+        {
+          "token": "readout_three",
+          "where": "asset",
+          "description": "Third measurement, right-aligned, upper-cased",
+          "example": "noise low",
+          "fits": "18 chars"
+        },
+        {
+          "token": "skill_*",
+          "where": "asset",
+          "description": "Channel button label, one per button (one–four), upper-cased",
+          "example": "Rust",
+          "fits": "10 chars"
+        },
+        {
+          "token": "tagline",
+          "where": "asset",
+          "description": "One line along the foot of the panel",
+          "example": "calibrated against production, not staging",
+          "fits": "56 chars"
+        }
+      ],
+      "credits": [],
+      "sample": "<p align=\"center\">\n  <img src=\"./assets/oscilloscope.svg\" alt=\"{{name}} — {{role}}\" width=\"100%\" />\n</p>\n\n**{{role}}.** {{about}}\n\n| channel | signal |\n|---|---|\n| **{{project_one_name}}** | {{project_one_desc}} |\n| **{{project_two_name}}** | {{project_two_desc}} |\n| **{{project_three_name}}** | {{project_three_desc}} |\n\n[{{website}}]({{website_url}}) · [GitHub](https://github.com/{{username}})",
+      "agentPrompt": "Set up the Oscilloscope template from https://beydemirfurkan.github.io/awesome-github-profile/llms.txt in my GitHub profile repo.",
+      "pitch": "A bench instrument with an amber phosphor screen. The trace morphs between waveforms while a bright beam sweeps it, and the front panel is about you."
+    },
+    {
+      "slug": "star-atlas",
+      "name": "Star Atlas",
+      "category": "14-found-objects",
+      "categoryTitle": "Found Objects",
+      "kind": "svg",
+      "difficulty": "Intermediate",
+      "blurb": "A celestial chart where your projects form the constellation.",
+      "tags": [
+        "found-objects",
+        "astronomy",
+        "chart",
+        "projects",
+        "self-hosted"
+      ],
+      "asset": "assets/found-objects/star-atlas.svg",
+      "href": "templates/14-found-objects/star-atlas/",
+      "picture": false,
+      "services": [],
+      "placeholders": [
+        {
+          "token": "name",
+          "where": "markdown",
+          "description": "Display name — also in the cartouche, upper-cased",
+          "example": "Jane Doe",
+          "fits": "14 chars"
+        },
+        {
+          "token": "constellation",
+          "where": "markdown",
+          "description": "A Latin name for the constellation — also in the cartouche",
+          "example": "Machina",
+          "fits": "14 chars"
+        },
+        {
+          "token": "about",
+          "where": "markdown",
+          "description": "A short paragraph",
+          "example": "Five things I have built that other people navigate by."
+        },
+        {
+          "token": "star_*_name",
+          "where": "markdown",
+          "description": "Project name for each star, brightest first (one–five; the README lists one–three)",
+          "example": "ui-kit",
+          "fits": "16 chars"
+        },
+        {
+          "token": "project_*_desc",
+          "where": "markdown",
+          "description": "One line on each of the three brightest",
+          "example": "the component library half the company builds on"
+        },
+        {
+          "token": "website",
+          "where": "markdown",
+          "description": "Domain shown to the reader",
+          "example": "jane.dev"
+        },
+        {
+          "token": "website_url",
+          "where": "markdown",
+          "description": "Site URL with protocol",
+          "example": "https://jane.dev"
+        },
+        {
+          "token": "username",
+          "where": "markdown",
+          "description": "GitHub username",
+          "example": "janedoe"
+        },
+        {
+          "token": "star_*_mag",
+          "where": "asset",
+          "description": "Magnitude under each star — its GitHub star count (one–five)",
+          "example": "2.1k",
+          "fits": "6 chars"
+        },
+        {
+          "token": "plate",
+          "where": "asset",
+          "description": "Plate number in Roman numerals, upper-cased",
+          "example": "XII",
+          "fits": "5 chars"
+        },
+        {
+          "token": "constellation_gloss",
+          "where": "asset",
+          "description": "The constellation's name in plain words, upper-cased",
+          "example": "the engine",
+          "fits": "18 chars"
+        },
+        {
+          "token": "tagline",
+          "where": "asset",
+          "description": "Italic line under your name in the cartouche",
+          "example": "from a desk in Istanbul",
+          "fits": "34 chars"
+        },
+        {
+          "token": "epoch",
+          "where": "asset",
+          "description": "Epoch at the foot of the cartouche — the year, with a decimal",
+          "example": "2026.0",
+          "fits": "6 chars"
+        }
+      ],
+      "credits": [],
+      "sample": "<p align=\"center\">\n  <img src=\"./assets/star-atlas.svg\" alt=\"{{name}} — the constellation {{constellation}}\" width=\"100%\" />\n</p>\n\n{{about}}\n\n- **α {{star_one_name}}** — {{project_one_desc}}\n- **β {{star_two_name}}** — {{project_two_desc}}\n- **γ {{star_three_name}}** — {{project_three_desc}}\n\n[{{website}}]({{website_url}}) · [GitHub](https://github.com/{{username}})",
+      "agentPrompt": "Set up the Star Atlas template from https://beydemirfurkan.github.io/awesome-github-profile/llms.txt in my GitHub profile repo.",
+      "pitch": "A gilt-on-black plate from a celestial atlas. Your projects are the stars of one constellation, lettered α to ε in order of magnitude, and a cartouche names it and you."
+    },
+    {
+      "slug": "contour-map",
+      "name": "Contour Map",
+      "category": "14-found-objects",
+      "categoryTitle": "Found Objects",
+      "kind": "svg",
+      "difficulty": "Advanced",
+      "blurb": "A survey sheet. Real contour lines, and a red trail to the summit.",
+      "tags": [
+        "found-objects",
+        "topographic",
+        "map",
+        "generative",
+        "self-hosted"
+      ],
+      "asset": "assets/found-objects/contour-map.svg",
+      "href": "templates/14-found-objects/contour-map/",
+      "picture": false,
+      "services": [],
+      "placeholders": [
+        {
+          "token": "name",
+          "where": "markdown",
+          "description": "Display name — also on the legend panel",
+          "example": "Jane Doe",
+          "fits": "14 chars"
+        },
+        {
+          "token": "summit",
+          "where": "markdown",
+          "description": "The summit's name — what you are working on now",
+          "example": "Mount Refactor",
+          "fits": "16 chars"
+        },
+        {
+          "token": "route_notes",
+          "where": "markdown",
+          "description": "A paragraph about the climb",
+          "example": "Started in the valley with a bootcamp certificate; the steep part was 2019."
+        },
+        {
+          "token": "project_*_name",
+          "where": "markdown",
+          "description": "Project name, one per bullet (one–three)",
+          "example": "tidy-sql"
+        },
+        {
+          "token": "project_*_desc",
+          "where": "markdown",
+          "description": "One line on what it is",
+          "example": "a formatter people stopped arguing about"
+        },
+        {
+          "token": "website",
+          "where": "markdown",
+          "description": "Domain shown to the reader",
+          "example": "jane.dev"
+        },
+        {
+          "token": "website_url",
+          "where": "markdown",
+          "description": "Site URL with protocol",
+          "example": "https://jane.dev"
+        },
+        {
+          "token": "username",
+          "where": "markdown",
+          "description": "GitHub username",
+          "example": "janedoe"
+        },
+        {
+          "token": "summit_elevation",
+          "where": "asset",
+          "description": "The line under the summit — an elevation in your own units",
+          "example": "4,218 commits",
+          "fits": "20 chars"
+        },
+        {
+          "token": "waypoint_*",
+          "where": "asset",
+          "description": "Waypoint label along the trail, lowest first (one–three) — a year and a milestone",
+          "example": "2019 · first team",
+          "fits": "18 chars"
+        },
+        {
+          "token": "sheet",
+          "where": "asset",
+          "description": "Sheet number at the top of the panel, upper-cased",
+          "example": "41-07",
+          "fits": "8 chars"
+        },
+        {
+          "token": "tagline",
+          "where": "asset",
+          "description": "Line under your name on the panel",
+          "example": "surveyed on foot, 2016 to now",
+          "fits": "32 chars"
+        },
+        {
+          "token": "contour_note",
+          "where": "asset",
+          "description": "The note at the foot of the panel, upper-cased",
+          "example": "contour interval 1 sprint",
+          "fits": "34 chars"
+        }
+      ],
+      "credits": [],
+      "sample": "<p align=\"center\">\n  <img src=\"./assets/contour-map.svg\" alt=\"{{name}} — route to {{summit}}\" width=\"100%\" />\n</p>\n\n### route notes\n\n{{route_notes}}\n\n- **{{project_one_name}}** — {{project_one_desc}}\n- **{{project_two_name}}** — {{project_two_desc}}\n- **{{project_three_name}}** — {{project_three_desc}}\n\n[{{website}}]({{website_url}}) · [GitHub](https://github.com/{{username}})",
+      "agentPrompt": "Set up the Contour Map template from https://beydemirfurkan.github.io/awesome-github-profile/llms.txt in my GitHub profile repo.",
+      "pitch": "A topographic survey sheet: contour lines traced from a real height field, a red trail with three waypoints climbing to a summit named after your work, and a walker on the way up."
     }
   ]
 }

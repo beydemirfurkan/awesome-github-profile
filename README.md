@@ -16,8 +16,8 @@
 
 <!-- BEGIN:badges -->
 <p align="center">
-  <a href="#categories"><img src="https://img.shields.io/badge/templates-32-111111?style=for-the-badge&labelColor=f5f3ee" alt="32 templates" /></a>
-  <a href="#categories"><img src="https://img.shields.io/badge/categories-13-111111?style=for-the-badge&labelColor=f5f3ee" alt="13 categories" /></a>
+  <a href="#categories"><img src="https://img.shields.io/badge/templates-38-111111?style=for-the-badge&labelColor=f5f3ee" alt="38 templates" /></a>
+  <a href="#categories"><img src="https://img.shields.io/badge/categories-14-111111?style=for-the-badge&labelColor=f5f3ee" alt="14 categories" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-111111?style=for-the-badge&labelColor=f5f3ee" alt="MIT license" /></a>
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-111111?style=for-the-badge&labelColor=f5f3ee" alt="contributions welcome" /></a>
 </p>
@@ -474,6 +474,67 @@ Templates are not all the same shape, and the gallery says which is which on eve
     </td>
   </tr>
 </table>
+
+### 14 · Found Objects
+
+> A banknote, a herbarium plate, a transit map, an oscilloscope: formats people already know how to read, re-cut to hold a person.
+
+<table border="0">
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="./templates/14-found-objects/banknote/">
+        <img src="./assets/found-objects/banknote.svg" alt="Banknote" width="100%" />
+        <br><strong>Banknote</strong>
+      </a>
+      <br><sub><code>svg</code> · Advanced</sub>
+      <br><sub>Engraved like currency. Guilloche rosettes, a serial, a seal.</sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="./templates/14-found-objects/cyanotype/">
+        <img src="./assets/found-objects/cyanotype.svg" alt="Cyanotype" width="100%" />
+        <br><strong>Cyanotype</strong>
+      </a>
+      <br><sub><code>svg</code> · Advanced</sub>
+      <br><sub>A sun-printed herbarium plate. Plants in white on Prussian blue.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="./templates/14-found-objects/transit-map/">
+        <img src="./assets/found-objects/transit-map.svg" alt="Transit Map" width="100%" />
+        <br><strong>Transit Map</strong>
+      </a>
+      <br><sub><code>svg</code> · Intermediate</sub>
+      <br><sub>Your career as a night-service network map. One train running.</sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="./templates/14-found-objects/oscilloscope/">
+        <img src="./assets/found-objects/oscilloscope.svg" alt="Oscilloscope" width="100%" />
+        <br><strong>Oscilloscope</strong>
+      </a>
+      <br><sub><code>svg</code> · Advanced</sub>
+      <br><sub>An amber trace that morphs from sine to square to pulse.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="./templates/14-found-objects/star-atlas/">
+        <img src="./assets/found-objects/star-atlas.svg" alt="Star Atlas" width="100%" />
+        <br><strong>Star Atlas</strong>
+      </a>
+      <br><sub><code>svg</code> · Intermediate</sub>
+      <br><sub>A celestial chart where your projects form the constellation.</sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="./templates/14-found-objects/contour-map/">
+        <img src="./assets/found-objects/contour-map.svg" alt="Contour Map" width="100%" />
+        <br><strong>Contour Map</strong>
+      </a>
+      <br><sub><code>svg</code> · Advanced</sub>
+      <br><sub>A survey sheet. Real contour lines, and a red trail to the summit.</sub>
+    </td>
+  </tr>
+</table>
 <!-- END:gallery -->
 
 ---
@@ -515,6 +576,12 @@ Templates are not all the same shape, and the gallery says which is which on eve
 | 30 | [Strata Core](./templates/12-generative/strata-core/) | Generative & Data-Art | `svg` | Intermediate | none |
 | 31 | [Open to Work](./templates/13-purpose-built/open-to-work/) | Purpose-Built | `svg` | Basic | none |
 | 32 | [OSS Maintainer](./templates/13-purpose-built/oss-maintainer/) | Purpose-Built | `svg` | Basic | none |
+| 33 | [Banknote](./templates/14-found-objects/banknote/) | Found Objects | `svg` | Advanced | none |
+| 34 | [Cyanotype](./templates/14-found-objects/cyanotype/) | Found Objects | `svg` | Advanced | none |
+| 35 | [Transit Map](./templates/14-found-objects/transit-map/) | Found Objects | `svg` | Intermediate | none |
+| 36 | [Oscilloscope](./templates/14-found-objects/oscilloscope/) | Found Objects | `svg` | Advanced | none |
+| 37 | [Star Atlas](./templates/14-found-objects/star-atlas/) | Found Objects | `svg` | Intermediate | none |
+| 38 | [Contour Map](./templates/14-found-objects/contour-map/) | Found Objects | `svg` | Advanced | none |
 <!-- END:index -->
 
 ---

@@ -1,6 +1,6 @@
 # Awesome GitHub Profile
 
-> 32 design-led GitHub profile README templates across 13 categories. Every template can be filled in by an agent: a zero-dependency CLI writes the files and holds each line of text to what the design can fit.
+> 38 design-led GitHub profile README templates across 14 categories. Every template can be filled in by an agent: a zero-dependency CLI writes the files and holds each line of text to what the design can fit.
 
 Gallery: https://beydemirfurkan.github.io/awesome-github-profile/
 Repository: https://github.com/beydemirfurkan/awesome-github-profile
@@ -91,3 +91,12 @@ You need Node 18+, git and the GitHub CLI (`gh`, signed in) on the user's machin
 
 - [Open to Work](https://beydemirfurkan.github.io/awesome-github-profile/assets/purpose-built/open-to-work.svg): `open-to-work` — svg, basic. Available, what you want, what you don't, and how to reach you.
 - [OSS Maintainer](https://beydemirfurkan.github.io/awesome-github-profile/assets/purpose-built/oss-maintainer.svg): `oss-maintainer` — svg, basic. What you maintain, how fast you answer, where to start.
+
+### Found Objects
+
+- [Banknote](https://beydemirfurkan.github.io/awesome-github-profile/assets/found-objects/banknote.svg): `banknote` — svg, advanced. Engraved like currency. Guilloche rosettes, a serial, a seal.
+- [Cyanotype](https://beydemirfurkan.github.io/awesome-github-profile/assets/found-objects/cyanotype.svg): `cyanotype` — svg, advanced. A sun-printed herbarium plate. Plants in white on Prussian blue.
+- [Transit Map](https://beydemirfurkan.github.io/awesome-github-profile/assets/found-objects/transit-map.svg): `transit-map` — svg, intermediate. Your career as a night-service network map. One train running.
+- [Oscilloscope](https://beydemirfurkan.github.io/awesome-github-profile/assets/found-objects/oscilloscope.svg): `oscilloscope` — svg, advanced. An amber trace that morphs from sine to square to pulse.
+- [Star Atlas](https://beydemirfurkan.github.io/awesome-github-profile/assets/found-objects/star-atlas.svg): `star-atlas` — svg, intermediate. A celestial chart where your projects form the constellation.
+- [Contour Map](https://beydemirfurkan.github.io/awesome-github-profile/assets/found-objects/contour-map.svg): `contour-map` — svg, advanced. A survey sheet. Real contour lines, and a red trail to the summit.

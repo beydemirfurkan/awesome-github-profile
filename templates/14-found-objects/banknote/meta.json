@@ -1,0 +1,110 @@
+{
+  "slug": "banknote",
+  "name": "Banknote",
+  "kind": "svg",
+  "difficulty": "Advanced",
+  "blurb": "Engraved like currency. Guilloche rosettes, a serial, a seal.",
+  "asset": "assets/found-objects/banknote.svg",
+  "picture": false,
+  "tags": [
+    "found-objects",
+    "banknote",
+    "guilloche",
+    "engraving",
+    "self-hosted"
+  ],
+  "services": [],
+  "placeholders": [
+    {
+      "token": "name",
+      "where": "markdown",
+      "description": "Display name — also engraved across the note, upper-cased",
+      "example": "Jane Doe"
+    },
+    {
+      "token": "role",
+      "where": "markdown",
+      "description": "Role — also the line under the signature",
+      "example": "Principal Engineer"
+    },
+    {
+      "token": "city",
+      "where": "markdown",
+      "description": "Where you are — also the \"issued at\" line under the vignette, upper-cased",
+      "example": "Istanbul"
+    },
+    {
+      "token": "about",
+      "where": "markdown",
+      "description": "A short paragraph under the note",
+      "example": "I build the boring parts that keep everything else up."
+    },
+    {
+      "token": "project_*_name",
+      "where": "markdown",
+      "description": "Project name, one per bullet (one–three)",
+      "example": "tidy-sql"
+    },
+    {
+      "token": "project_*_desc",
+      "where": "markdown",
+      "description": "One line on what it is",
+      "example": "a formatter people stopped arguing about"
+    },
+    {
+      "token": "website",
+      "where": "markdown",
+      "description": "Domain shown to the reader",
+      "example": "jane.dev"
+    },
+    {
+      "token": "website_url",
+      "where": "markdown",
+      "description": "Site URL with protocol",
+      "example": "https://jane.dev"
+    },
+    {
+      "token": "denomination",
+      "where": "asset",
+      "description": "The number in the rosette and the corner: years, releases, anything countable",
+      "example": "10"
+    },
+    {
+      "token": "denomination_unit",
+      "where": "asset",
+      "description": "What the denomination counts, under the rosette, upper-cased",
+      "example": "years of shipping"
+    },
+    {
+      "token": "serial",
+      "where": "asset",
+      "description": "Serial number in red, printed twice — initials and digits",
+      "example": "JD 0417 2026"
+    },
+    {
+      "token": "tagline",
+      "where": "asset",
+      "description": "The line of small caps under the name, upper-cased",
+      "example": "backed by 312 merged pull requests"
+    },
+    {
+      "token": "signature",
+      "where": "asset",
+      "description": "Name as you would sign it, set in a script face",
+      "example": "Jane Doe"
+    },
+    {
+      "token": "since",
+      "where": "asset",
+      "description": "Year in the red seal",
+      "example": "2016"
+    },
+    {
+      "token": "monogram",
+      "where": "asset",
+      "description": "Initials in the oval vignette",
+      "example": "JD"
+    }
+  ],
+  "credits": []
+}

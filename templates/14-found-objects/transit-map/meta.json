@@ -1,0 +1,110 @@
+{
+  "slug": "transit-map",
+  "name": "Transit Map",
+  "kind": "svg",
+  "difficulty": "Intermediate",
+  "blurb": "Your career as a night-service network map. One train running.",
+  "asset": "assets/found-objects/transit-map.svg",
+  "picture": false,
+  "tags": [
+    "found-objects",
+    "transit",
+    "map",
+    "timeline",
+    "self-hosted"
+  ],
+  "services": [],
+  "placeholders": [
+    {
+      "token": "name",
+      "where": "markdown",
+      "description": "Display name — also the map title",
+      "example": "Jane Doe"
+    },
+    {
+      "token": "about",
+      "where": "markdown",
+      "description": "A short paragraph under the map",
+      "example": "Ten years, three lines, one change of trains I would make again."
+    },
+    {
+      "token": "now",
+      "where": "markdown",
+      "description": "What you are doing right now",
+      "example": "Staff engineer at Acme, working on the build system"
+    },
+    {
+      "token": "website",
+      "where": "markdown",
+      "description": "Domain shown to the reader",
+      "example": "jane.dev"
+    },
+    {
+      "token": "website_url",
+      "where": "markdown",
+      "description": "Site URL with protocol",
+      "example": "https://jane.dev"
+    },
+    {
+      "token": "username",
+      "where": "markdown",
+      "description": "GitHub username",
+      "example": "janedoe"
+    },
+    {
+      "token": "tagline",
+      "where": "asset",
+      "description": "Line under the title",
+      "example": "Network map, 2016 to now"
+    },
+    {
+      "token": "line_one",
+      "where": "asset",
+      "description": "Name of the red line (the career trunk)",
+      "example": "Career"
+    },
+    {
+      "token": "line_two",
+      "where": "asset",
+      "description": "Name of the blue line",
+      "example": "Open source"
+    },
+    {
+      "token": "line_three",
+      "where": "asset",
+      "description": "Name of the yellow line",
+      "example": "Side projects"
+    },
+    {
+      "token": "career_*_name",
+      "where": "asset",
+      "description": "Red-line station, oldest first (one–five); the fifth is where you are now",
+      "example": "Fintech"
+    },
+    {
+      "token": "career_*_year",
+      "where": "asset",
+      "description": "Year under each red-line station (one–five)",
+      "example": "2020"
+    },
+    {
+      "token": "oss_*_name",
+      "where": "asset",
+      "description": "Blue-line station (one–three)",
+      "example": "maintainer, ui-kit"
+    },
+    {
+      "token": "side_*_name",
+      "where": "asset",
+      "description": "Yellow-line station (one–three)",
+      "example": "a game jam"
+    },
+    {
+      "token": "interchange",
+      "where": "asset",
+      "description": "The station where the red and blue lines meet",
+      "example": "Hackathon"
+    }
+  ],
+  "credits": []
+}

@@ -214,7 +214,7 @@ for (const m of rootReadme.matchAll(/(\d+)\s+templates?\b/gi)) {
   }
 }
 for (const m of rootReadme.matchAll(/(\w+|\d+)\s+categor(?:y|ies)\b/gi)) {
-  const words = { nine: 9, ten: 10, eleven: 11, twelve: 12, thirteen: 13 }
+  const words = { nine: 9, ten: 10, eleven: 11, twelve: 12, thirteen: 13, fourteen: 14, fifteen: 15 }
   const n = words[m[1].toLowerCase()] ?? Number(m[1])
   if (Number.isFinite(n) && n !== categories.length) {
     fail('README.md', `prose says "${m[0]}" but the manifest has ${categories.length}`)

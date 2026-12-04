@@ -135,5 +135,19 @@
       "open-to-work",
       "oss-maintainer"
     ]
+  },
+  {
+    "id": "14-found-objects",
+    "dir": "found-objects",
+    "title": "Found Objects",
+    "tagline": "A banknote, a herbarium plate, a transit map, an oscilloscope: formats people already know how to read, re-cut to hold a person.",
+    "templates": [
+      "banknote",
+      "cyanotype",
+      "transit-map",
+      "oscilloscope",
+      "star-atlas",
+      "contour-map"
+    ]
   }
 ]

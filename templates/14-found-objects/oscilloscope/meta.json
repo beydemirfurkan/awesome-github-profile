@@ -1,0 +1,104 @@
+{
+  "slug": "oscilloscope",
+  "name": "Oscilloscope",
+  "kind": "svg",
+  "difficulty": "Advanced",
+  "blurb": "An amber trace that morphs from sine to square to pulse.",
+  "asset": "assets/found-objects/oscilloscope.svg",
+  "picture": false,
+  "tags": [
+    "found-objects",
+    "oscilloscope",
+    "instrument",
+    "phosphor",
+    "self-hosted"
+  ],
+  "services": [],
+  "placeholders": [
+    {
+      "token": "name",
+      "where": "markdown",
+      "description": "Display name — also on channel one and the maker's plate, upper-cased",
+      "example": "Jane Doe"
+    },
+    {
+      "token": "role",
+      "where": "markdown",
+      "description": "Role, in the image alt text and the first line",
+      "example": "Senior backend engineer"
+    },
+    {
+      "token": "about",
+      "where": "markdown",
+      "description": "A short paragraph",
+      "example": "I measure before I optimise, and I optimise less than you would think."
+    },
+    {
+      "token": "project_*_name",
+      "where": "markdown",
+      "description": "Project name, one per table row (one–three)",
+      "example": "tidy-sql"
+    },
+    {
+      "token": "project_*_desc",
+      "where": "markdown",
+      "description": "One line on what it is",
+      "example": "a formatter people stopped arguing about"
+    },
+    {
+      "token": "website",
+      "where": "markdown",
+      "description": "Domain shown to the reader",
+      "example": "jane.dev"
+    },
+    {
+      "token": "website_url",
+      "where": "markdown",
+      "description": "Site URL with protocol",
+      "example": "https://jane.dev"
+    },
+    {
+      "token": "username",
+      "where": "markdown",
+      "description": "GitHub username",
+      "example": "janedoe"
+    },
+    {
+      "token": "model",
+      "where": "asset",
+      "description": "Model line under the plate — a model number and your role, upper-cased",
+      "example": "Model JD-2026 · senior backend engineer"
+    },
+    {
+      "token": "readout_one",
+      "where": "asset",
+      "description": "First measurement along the foot of the screen, upper-cased",
+      "example": "shipped 312"
+    },
+    {
+      "token": "readout_two",
+      "where": "asset",
+      "description": "Second measurement, upper-cased",
+      "example": "uptime 9 yrs"
+    },
+    {
+      "token": "readout_three",
+      "where": "asset",
+      "description": "Third measurement, right-aligned, upper-cased",
+      "example": "noise low"
+    },
+    {
+      "token": "skill_*",
+      "where": "asset",
+      "description": "Channel button label, one per button (one–four), upper-cased",
+      "example": "Rust"
+    },
+    {
+      "token": "tagline",
+      "where": "asset",
+      "description": "One line along the foot of the panel",
+      "example": "calibrated against production, not staging"
+    }
+  ],
+  "credits": []
+}

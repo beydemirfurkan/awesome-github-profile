@@ -1,0 +1,104 @@
+{
+  "slug": "cyanotype",
+  "name": "Cyanotype",
+  "kind": "svg",
+  "difficulty": "Advanced",
+  "blurb": "A sun-printed herbarium plate. Plants in white on Prussian blue.",
+  "asset": "assets/found-objects/cyanotype.svg",
+  "picture": false,
+  "tags": [
+    "found-objects",
+    "cyanotype",
+    "botanical",
+    "herbarium",
+    "self-hosted"
+  ],
+  "services": [],
+  "placeholders": [
+    {
+      "token": "name",
+      "where": "markdown",
+      "description": "Display name — also lettered on the plate",
+      "example": "Jane Doe"
+    },
+    {
+      "token": "binomial",
+      "where": "markdown",
+      "description": "A Latin binomial for you, italicised on the label — genus capitalised, species lower-case",
+      "example": "Codex nocturna"
+    },
+    {
+      "token": "city",
+      "where": "markdown",
+      "description": "Where you are — also the locality on the label",
+      "example": "Istanbul"
+    },
+    {
+      "token": "field_notes",
+      "where": "markdown",
+      "description": "A paragraph, as a collector would write it",
+      "example": "Found growing in terminals and code review threads; flowers after midnight."
+    },
+    {
+      "token": "project_*_name",
+      "where": "markdown",
+      "description": "Project name, one per bullet (one–three)",
+      "example": "tidy-sql"
+    },
+    {
+      "token": "project_*_desc",
+      "where": "markdown",
+      "description": "One line on what it is",
+      "example": "a formatter people stopped arguing about"
+    },
+    {
+      "token": "website",
+      "where": "markdown",
+      "description": "Domain shown to the reader",
+      "example": "jane.dev"
+    },
+    {
+      "token": "website_url",
+      "where": "markdown",
+      "description": "Site URL with protocol",
+      "example": "https://jane.dev"
+    },
+    {
+      "token": "tagline",
+      "where": "asset",
+      "description": "Small caps under the name on the plate, upper-cased",
+      "example": "things I have grown, pressed"
+    },
+    {
+      "token": "accession",
+      "where": "asset",
+      "description": "Accession number at the head of the label",
+      "example": "0417"
+    },
+    {
+      "token": "year",
+      "where": "asset",
+      "description": "Year at the head of the label",
+      "example": "2026"
+    },
+    {
+      "token": "family",
+      "where": "asset",
+      "description": "A botanical family for your main stack — end it in -aceae",
+      "example": "Typescriptaceae"
+    },
+    {
+      "token": "collector",
+      "where": "asset",
+      "description": "Collector, as a herbarium would abbreviate you",
+      "example": "J. Doe"
+    },
+    {
+      "token": "habitat",
+      "where": "asset",
+      "description": "Where you are found",
+      "example": "late nights, open source"
+    }
+  ],
+  "credits": []
+}

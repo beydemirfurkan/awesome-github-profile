@@ -1,0 +1,98 @@
+{
+  "slug": "star-atlas",
+  "name": "Star Atlas",
+  "kind": "svg",
+  "difficulty": "Intermediate",
+  "blurb": "A celestial chart where your projects form the constellation.",
+  "asset": "assets/found-objects/star-atlas.svg",
+  "picture": false,
+  "tags": [
+    "found-objects",
+    "astronomy",
+    "chart",
+    "projects",
+    "self-hosted"
+  ],
+  "services": [],
+  "placeholders": [
+    {
+      "token": "name",
+      "where": "markdown",
+      "description": "Display name — also in the cartouche, upper-cased",
+      "example": "Jane Doe"
+    },
+    {
+      "token": "constellation",
+      "where": "markdown",
+      "description": "A Latin name for the constellation — also in the cartouche",
+      "example": "Machina"
+    },
+    {
+      "token": "about",
+      "where": "markdown",
+      "description": "A short paragraph",
+      "example": "Five things I have built that other people navigate by."
+    },
+    {
+      "token": "star_*_name",
+      "where": "markdown",
+      "description": "Project name for each star, brightest first (one–five; the README lists one–three)",
+      "example": "ui-kit"
+    },
+    {
+      "token": "project_*_desc",
+      "where": "markdown",
+      "description": "One line on each of the three brightest",
+      "example": "the component library half the company builds on"
+    },
+    {
+      "token": "website",
+      "where": "markdown",
+      "description": "Domain shown to the reader",
+      "example": "jane.dev"
+    },
+    {
+      "token": "website_url",
+      "where": "markdown",
+      "description": "Site URL with protocol",
+      "example": "https://jane.dev"
+    },
+    {
+      "token": "username",
+      "where": "markdown",
+      "description": "GitHub username",
+      "example": "janedoe"
+    },
+    {
+      "token": "star_*_mag",
+      "where": "asset",
+      "description": "Magnitude under each star — its GitHub star count (one–five)",
+      "example": "2.1k"
+    },
+    {
+      "token": "plate",
+      "where": "asset",
+      "description": "Plate number in Roman numerals, upper-cased",
+      "example": "XII"
+    },
+    {
+      "token": "constellation_gloss",
+      "where": "asset",
+      "description": "The constellation's name in plain words, upper-cased",
+      "example": "the engine"
+    },
+    {
+      "token": "tagline",
+      "where": "asset",
+      "description": "Italic line under your name in the cartouche",
+      "example": "from a desk in Istanbul"
+    },
+    {
+      "token": "epoch",
+      "where": "asset",
+      "description": "Epoch at the foot of the cartouche — the year, with a decimal",
+      "example": "2026.0"
+    }
+  ],
+  "credits": []
+}

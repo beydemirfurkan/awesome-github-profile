@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="Transit Map — a career drawn as a night-service network diagram">
+<title>Transit Map</title>
+<desc>A dark network diagram. The red line runs through five career stations, the blue line through open-source work, the yellow line through side projects; interchanges are white capsules, and a train runs the red line.</desc>
+<style>
+.here{transform-origin:1120px 240px;animation:tm-ping 2.4s ease-out infinite}
+@keyframes tm-ping{from{transform:scale(0.6);opacity:0.9}to{transform:scale(2.4);opacity:0}}
+@media (prefers-reduced-motion: reduce){.here{animation:none;opacity:0}.train{display:none}}
+</style>
+<defs>
+<path id="tm-red" d="M40 300H300L360 240H700L760 300H1000L1060 240H1170"/>
+</defs>
+
+<rect width="1200" height="420" fill="#14171c"/>
+<!-- water: one strait, drawn on the same 45° grammar as the lines -->
+<g fill="#3a5272" opacity="0.3">
+<path d="M190 420L330 280V0H400V300L280 420Z"/>
+<path d="M1200 0H1110L1180 70V140L1200 160Z"/>
+</g>
+
+<!-- fare zone: a dashed boundary, the one bit of furniture every network map has -->
+<rect x="500" y="34" width="560" height="356" rx="70" fill="none" stroke="#9aa3b2" stroke-width="1.5" stroke-dasharray="6 6" opacity="0.3"/>
+<text x="1050" y="380" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10" letter-spacing="2" fill="#4c5564">ZONE 1</text>
+<text x="1080" y="380" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10" letter-spacing="2" fill="#4c5564">ZONE 2</text>
+
+<!-- title block -->
+<text x="44" y="70" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#f2f2ee" data-slot="name" data-max="16">Jane Doe</text>
+<text x="44" y="94" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8b93a1" data-slot="tagline" data-max="30">Network map, 2016 to now</text>
+<g font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#f2f2ee">
+<circle cx="53" cy="121" r="9" fill="#e5322d"/><text x="53" y="125" text-anchor="middle" font-size="11" font-weight="700" fill="#14171c">1</text><text x="72" y="125" data-slot="line_one" data-max="22">Career</text>
+<circle cx="53" cy="143" r="9" fill="#2f80d8"/><text x="53" y="147" text-anchor="middle" font-size="11" font-weight="700" fill="#14171c">2</text><text x="72" y="147" data-slot="line_two" data-max="22">Open source</text>
+<circle cx="53" cy="165" r="9" fill="#f5b700"/><text x="53" y="169" text-anchor="middle" font-size="11" font-weight="700" fill="#14171c">3</text><text x="72" y="169" data-slot="line_three" data-max="22">Side projects</text>
+</g>
+
+<!-- lines -->
+<g fill="none" stroke-width="7" stroke-linejoin="round">
+<!-- the blue line in three runs, so no label sits inside one huge bounding box -->
+<g stroke="#2f80d8" stroke-linecap="round"><path d="M430 72H500L560 132"/><path d="M560 132V330"/><path d="M560 330L610 380H700"/></g>
+<path d="M880 300V160L930 110H1080" stroke="#f5b700"/>
+<path d="M40 300H300L360 240H700L760 300H1000L1060 240H1170" stroke="#e5322d"/>
+</g>
+
+<!-- red: career -->
+<path d="M120 300l0 11" stroke="#e5322d" stroke-width="7" stroke-linecap="butt"/>
+<text x="120" y="330" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#f2f2ee" data-slot="career_one_name" data-max="16">Bootcamp</text>
+<text x="120" y="345" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10" letter-spacing="1" fill="#8b93a1" data-slot="career_one_year" data-max="9">2016</text>
+<path d="M410 240l0 -11" stroke="#e5322d" stroke-width="7" stroke-linecap="butt"/>
+<text x="410" y="216" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#f2f2ee" data-slot="career_two_name" data-max="14">Agency</text>
+<text x="410" y="201" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10" letter-spacing="1" fill="#8b93a1" data-slot="career_two_year" data-max="9">2018</text>
+<path d="M660 240l0 -11" stroke="#e5322d" stroke-width="7" stroke-linecap="butt"/>
+<text x="660" y="216" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#f2f2ee" data-slot="career_three_name" data-max="16">Fintech</text>
+<text x="660" y="201" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10" letter-spacing="1" fill="#8b93a1" data-slot="career_three_year" data-max="9">2020</text>
+<text x="880" y="330" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#f2f2ee" data-slot="career_four_name" data-max="16">Scale-up</text>
+<text x="880" y="345" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10" letter-spacing="1" fill="#8b93a1" data-slot="career_four_year" data-max="9">2022</text>
+<text x="1150" y="204" text-anchor="end" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#f2f2ee" data-slot="career_five_name" data-max="16">Staff, Acme</text>
+<text x="1150" y="189" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10" letter-spacing="1" fill="#8b93a1" data-slot="career_five_year" data-max="9">now</text>
+
+<!-- blue: open source -->
+<path d="M430 72l0 -11" stroke="#2f80d8" stroke-width="7" stroke-linecap="butt"/>
+<text x="430" y="50" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#f2f2ee" data-slot="oss_one_name" data-max="16">first PR</text>
+<path d="M560 290l11 0" stroke="#2f80d8" stroke-width="7" stroke-linecap="butt"/>
+<text x="582" y="295" text-anchor="start" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#f2f2ee" data-slot="oss_two_name" data-max="22">maintainer, ui-kit</text>
+<text x="712" y="385" text-anchor="start" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#f2f2ee" data-slot="oss_three_name" data-max="18">core team, vite</text>
+<path d="M700 372v16" stroke="#2f80d8" stroke-width="7"/>
+
+<!-- yellow: side projects -->
+<path d="M880 210l-11 0" stroke="#f5b700" stroke-width="7" stroke-linecap="butt"/>
+<text x="858" y="215" text-anchor="end" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#f2f2ee" data-slot="side_one_name" data-max="16">a game jam</text>
+<path d="M1000 110l0 -11" stroke="#f5b700" stroke-width="7" stroke-linecap="butt"/>
+<text x="1000" y="88" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#f2f2ee" data-slot="side_two_name" data-max="14">a font</text>
+<path d="M1080 102v16" stroke="#f5b700" stroke-width="7"/>
+<text x="1080" y="88" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#f2f2ee" data-slot="side_three_name" data-max="12">this map</text>
+
+<!-- interchanges: white capsules -->
+<rect x="547" y="227" width="26" height="26" rx="13" fill="#f2f2ee" stroke="#14171c" stroke-width="3"/>
+<rect x="867" y="287" width="26" height="26" rx="13" fill="#f2f2ee" stroke="#14171c" stroke-width="3"/>
+<circle cx="560" cy="240" r="7.5" fill="#f2f2ee" stroke="#14171c" stroke-width="3"/><circle cx="880" cy="300" r="7.5" fill="#f2f2ee" stroke="#14171c" stroke-width="3"/>
+<text x="545" y="216" text-anchor="end" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#f2f2ee" data-slot="interchange" data-max="12">Hackathon</text>
+
+<!-- you are here -->
+<circle class="here" cx="1120" cy="240" r="10" fill="none" stroke="#f2f2ee" stroke-width="2"/>
+<circle cx="1120" cy="240" r="9" fill="#f2f2ee" stroke="#e5322d" stroke-width="4"/>
+
+<!-- the train -->
+<g class="train">
+<rect x="-15" y="-6" width="30" height="12" rx="6" fill="#f2f2ee"/>
+<rect x="6" y="-3" width="6" height="6" rx="2" fill="#e5322d"/>
+<animateMotion dur="16s" repeatCount="indefinite" rotate="auto" keyPoints="0;1;1" keyTimes="0;0.85;1" calcMode="linear"><mpath href="#tm-red"/></animateMotion>
+</g>
+</svg>
