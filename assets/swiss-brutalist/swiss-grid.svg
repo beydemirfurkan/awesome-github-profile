@@ -60,6 +60,6 @@
     <!-- Foot rule and colophon -->
     <rect x="72" y="366" width="1056" height="1.5" fill="#0f0f0f"/>
     <text x="72" y="390" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10" fill="#6d6a63" letter-spacing="3">12 COLUMNS · 88 UNIT · 24 GUTTER</text>
-    <text x="1128" y="390" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10" fill="#6d6a63" letter-spacing="3"><tspan data-slot="website" data-max="24" data-max="32" data-case="upper">JANE.DEV</tspan> · @<tspan data-slot="twitter" data-max="15" data-case="upper">JANEDOE</tspan></text>
+    <text x="1128" y="390" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10" fill="#6d6a63" letter-spacing="3"><tspan data-slot="website" data-max="24" data-case="upper">JANE.DEV</tspan> · @<tspan data-slot="twitter" data-max="15" data-case="upper">JANEDOE</tspan></text>
   </g>
 </svg>

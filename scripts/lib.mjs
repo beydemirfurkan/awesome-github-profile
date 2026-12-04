@@ -211,6 +211,16 @@ export function svgProblems(svgPath) {
     problems.push(`unescaped "&" (use &amp;) near: …${near}…`)
   }
 
+  // A repeated attribute is a well-formedness error: browsers refuse to draw
+  // the whole file, and GitHub shows a broken image.
+  for (const m of withoutComments.matchAll(/<([a-zA-Z][\w:.-]*)\b([^>]*)>/g)) {
+    const seen = new Set()
+    for (const a of m[2].matchAll(/([\w:.-]+)\s*=\s*(?:"[^"]*"|'[^']*')/g)) {
+      if (seen.has(a[1])) problems.push(`<${m[1]}> repeats the attribute ${a[1]}, which blanks the whole file`)
+      seen.add(a[1])
+    }
+  }
+
   // Tag balance.
   const stack = []
   for (const m of withoutComments.matchAll(/<(\/?)([a-zA-Z?!][\w:.-]*)([^>]*?)(\/?)>/g)) {
