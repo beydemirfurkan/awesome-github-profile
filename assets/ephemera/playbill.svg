@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="Playbill — a Victorian theatre bill in wood type, starring the reader">
+<title>Playbill</title>
+<desc>A wood-type theatre bill printed in black and red on mustard stock. The venue line sits between stars at the top; the name is set enormous in tall condensed capitals; "in the role of" introduces the role in wide red capitals; three supporting acts follow between ornamental rules, and the small print runs along the foot.</desc>
+<defs>
+<filter id="pb-ink" x="0" y="0" width="100%" height="100%">
+<feTurbulence type="fractalNoise" baseFrequency="0.7" numOctaves="3" seed="12" result="n"/>
+<feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -22 14.6" result="holes"/>
+<feComposite in="SourceGraphic" in2="holes" operator="in"/>
+</filter>
+<filter id="pb-stock" x="0" y="0" width="100%" height="100%">
+<feTurbulence type="fractalNoise" baseFrequency="0.012 0.03" numOctaves="4" seed="3" result="blot"/>
+<feColorMatrix in="blot" type="matrix" values="0 0 0 0 0.55  0 0 0 0 0.36  0 0 0 0 0.1  0 0 0 0.55 -0.2"/>
+</filter>
+<filter id="pb-fibre" x="0" y="0" width="100%" height="100%">
+<feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="6"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.3  0 0 0 0 0.2  0 0 0 0 0.05  0 0 0 0.2 0"/>
+</filter>
+</defs>
+
+<rect width="1200" height="420" fill="#eec65c"/>
+<rect width="1200" height="420" filter="url(#pb-stock)"/>
+<rect width="1200" height="420" filter="url(#pb-fibre)"/>
+
+<!-- black forme -->
+<g filter="url(#pb-ink)">
+<rect x="16" y="16" width="1168" height="388" fill="none" stroke="#1d1712" stroke-width="5"/>
+<rect x="26" y="26" width="1148" height="368" fill="none" stroke="#1d1712" stroke-width="1.2"/>
+<text x="600" y="58" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="700" letter-spacing="7" fill="#1d1712" data-slot="venue" data-max="34" data-case="upper">THEATRE ROYAL, GITHUB</text>
+<text transform="translate(600 178) scale(1 1.22)" text-anchor="middle" font-family="Impact, 'Haettenschweiler', 'Arial Narrow Bold', 'Arial Black', sans-serif" font-size="98" textLength="700" lengthAdjust="spacingAndGlyphs" fill="#1d1712" data-slot="name" data-max="16" data-case="upper">JANE DOE</text>
+<text x="600" y="206" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-style="italic" fill="#1d1712">in the celebrated role of</text>
+<path d="M150 296l8-5 8 5-8 5ZM1050 296l-8-5-8 5 8 5Z" fill="#1d1712"/><rect x="170" y="293.5" width="860" height="3.2" fill="#1d1712"/><rect x="170" y="298.6" width="860" height="0.9" fill="#1d1712"/>
+<text x="600" y="330" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="12" font-weight="700" letter-spacing="5" fill="#1d1712">SUPPORTED BY A COMPANY OF</text>
+<g font-family="Georgia, 'Times New Roman', serif" font-size="24" font-weight="700" letter-spacing="1.5" fill="#1d1712" text-anchor="middle">
+<text x="330" y="364" data-slot="act_one" data-max="16" data-case="upper">TIDY-SQL</text>
+<text x="600" y="364" data-slot="act_two" data-max="16" data-case="upper">VAPOR</text>
+<text x="870" y="364" data-slot="act_three" data-max="16" data-case="upper">UI-KIT</text>
+</g>
+<text x="600" y="388" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11.5" font-style="italic" fill="#1d1712" data-slot="small_print" data-max="80">Curtain at nine sharp. Admission, one star. No refunds on merged pull requests.</text>
+</g>
+
+<!-- red forme, a hair out of register -->
+<g filter="url(#pb-ink)" transform="translate(1.6 -1.1)">
+<path d="M96.0 58.0L99.0 65.9L107.4 66.3L100.8 71.6L103.1 79.7L96.0 75.0L88.9 79.7L91.2 71.6L84.6 66.3L93.0 65.9Z" fill="#c3301d"/><path d="M1104.0 58.0L1107.0 65.9L1115.4 66.3L1108.8 71.6L1111.1 79.7L1104.0 75.0L1096.9 79.7L1099.2 71.6L1092.6 66.3L1101.0 65.9Z" fill="#c3301d"/><path d="M96.0 205.0L98.2 210.9L104.6 211.2L99.6 215.2L101.3 221.3L96.0 217.8L90.7 221.3L92.4 215.2L87.4 211.2L93.8 210.9Z" fill="#c3301d"/><path d="M1104.0 205.0L1106.2 210.9L1112.6 211.2L1107.6 215.2L1109.3 221.3L1104.0 217.8L1098.7 221.3L1100.4 215.2L1095.4 211.2L1101.8 210.9Z" fill="#c3301d"/>
+<path d="M465.0 357.0L466.7 361.6L471.7 361.8L467.8 364.9L469.1 369.7L465.0 366.9L460.9 369.7L462.2 364.9L458.3 361.8L463.3 361.6Z" fill="#c3301d"/><path d="M735.0 357.0L736.7 361.6L741.7 361.8L737.8 364.9L739.1 369.7L735.0 366.9L730.9 369.7L732.2 364.9L728.3 361.8L733.3 361.6Z" fill="#c3301d"/>
+<text x="600" y="270" text-anchor="middle" font-family="'Arial Black', 'Arial Bold', Gadget, Arial, sans-serif" font-size="50" textLength="800" lengthAdjust="spacingAndGlyphs" font-weight="900" fill="#c3301d" data-slot="role" data-max="22" data-case="upper">THE ENGINEER</text>
+<text x="96" y="132" text-anchor="middle" font-family="'Arial Black', 'Arial Bold', Gadget, Arial, sans-serif" font-size="19" font-weight="900" fill="#c3301d" transform="rotate(-8 96 132)">ONE</text>
+<text x="96" y="156" text-anchor="middle" font-family="'Arial Black', 'Arial Bold', Gadget, Arial, sans-serif" font-size="19" font-weight="900" fill="#c3301d" transform="rotate(-8 96 156)">SEASON</text>
+<text x="96" y="180" text-anchor="middle" font-family="'Arial Black', 'Arial Bold', Gadget, Arial, sans-serif" font-size="19" font-weight="900" fill="#c3301d" transform="rotate(-8 96 180)">ONLY</text>
+<text x="1104" y="132" text-anchor="middle" font-family="'Arial Black', 'Arial Bold', Gadget, Arial, sans-serif" font-size="19" font-weight="900" fill="#c3301d" transform="rotate(8 1104 132)">NIGHTLY</text>
+<text x="1104" y="156" text-anchor="middle" font-family="'Arial Black', 'Arial Bold', Gadget, Arial, sans-serif" font-size="19" font-weight="900" fill="#c3301d" transform="rotate(8 1104 156)">AT</text>
+<text x="1104" y="180" text-anchor="middle" font-family="'Arial Black', 'Arial Bold', Gadget, Arial, sans-serif" font-size="19" font-weight="900" fill="#c3301d" transform="rotate(8 1104 180)">NINE</text>
+</g>
+</svg>

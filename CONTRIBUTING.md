@@ -92,9 +92,12 @@ assets/<category-dir>/<template-slug>.svg   # the 1200×420 gallery + hero asset
       "example": "Jane Doe"
     }
   ],
-  "credits": []                        // { name, author, url, license }
+  "credits": [],                       // { name, author, url, license }
+  "generator": "generators/x.mjs"      // optional — see below
 }
 ```
+
+`generator` is for artwork computed from the reader's values, not just labelled with them (Sheet Music's melody spells the name). The module must be pure — no `fs`, no DOM — and export `render(values)` returning the SVG with its slots. `fill` and the gallery call it before filling text, and `npm run check` fails unless the committed asset is exactly `render({})`.
 
 Content tokens are per-template and live here — there is no global list to squeeze into. Reuse the common spellings when they fit (`name`, `tagline`, `username`, `website`, `website_url`, `twitter`, `linkedin`, `email`, `accent`) so readers who switch templates keep their muscle memory.
 

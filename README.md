@@ -16,8 +16,8 @@
 
 <!-- BEGIN:badges -->
 <p align="center">
-  <a href="#categories"><img src="https://img.shields.io/badge/templates-38-111111?style=for-the-badge&labelColor=f5f3ee" alt="38 templates" /></a>
-  <a href="#categories"><img src="https://img.shields.io/badge/categories-14-111111?style=for-the-badge&labelColor=f5f3ee" alt="14 categories" /></a>
+  <a href="#categories"><img src="https://img.shields.io/badge/templates-44-111111?style=for-the-badge&labelColor=f5f3ee" alt="44 templates" /></a>
+  <a href="#categories"><img src="https://img.shields.io/badge/categories-15-111111?style=for-the-badge&labelColor=f5f3ee" alt="15 categories" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-111111?style=for-the-badge&labelColor=f5f3ee" alt="MIT license" /></a>
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-111111?style=for-the-badge&labelColor=f5f3ee" alt="contributions welcome" /></a>
 </p>
@@ -535,6 +535,67 @@ Templates are not all the same shape, and the gallery says which is which on eve
     </td>
   </tr>
 </table>
+
+### 15 · Ephemera
+
+> Things printed, stitched or flipped for a moment and kept for decades: a departures board, a weather chart, a sampler, a playbill, a mission patch, a score.
+
+<table border="0">
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="./templates/15-ephemera/split-flap/">
+        <img src="./assets/ephemera/split-flap.svg" alt="Split-Flap" width="100%" />
+        <br><strong>Split-Flap</strong>
+      </a>
+      <br><sub><code>svg</code> · Intermediate</sub>
+      <br><sub>A departures board. Your career, one flap per character.</sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="./templates/15-ephemera/weather-chart/">
+        <img src="./assets/ephemera/weather-chart.svg" alt="Weather Chart" width="100%" />
+        <br><strong>Weather Chart</strong>
+      </a>
+      <br><sub><code>svg</code> · Advanced</sub>
+      <br><sub>A synoptic chart. Your highs and lows, named.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="./templates/15-ephemera/cross-stitch/">
+        <img src="./assets/ephemera/cross-stitch.svg" alt="Cross-Stitch" width="100%" />
+        <br><strong>Cross-Stitch</strong>
+      </a>
+      <br><sub><code>svg</code> · Intermediate</sub>
+      <br><sub>An embroidered sampler. Your motto, worked in crosses.</sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="./templates/15-ephemera/playbill/">
+        <img src="./assets/ephemera/playbill.svg" alt="Playbill" width="100%" />
+        <br><strong>Playbill</strong>
+      </a>
+      <br><sub><code>svg</code> · Basic</sub>
+      <br><sub>A Victorian wood-type theatre bill, starring you.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="./templates/15-ephemera/mission-patch/">
+        <img src="./assets/ephemera/mission-patch.svg" alt="Mission Patch" width="100%" />
+        <br><strong>Mission Patch</strong>
+      </a>
+      <br><sub><code>svg</code> · Intermediate</sub>
+      <br><sub>An embroidered mission patch, a name tape and your badges.</sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="./templates/15-ephemera/sheet-music/">
+        <img src="./assets/ephemera/sheet-music.svg" alt="Sheet Music" width="100%" />
+        <br><strong>Sheet Music</strong>
+      </a>
+      <br><sub><code>svg</code> · Advanced</sub>
+      <br><sub>An engraved score whose melody spells your name.</sub>
+    </td>
+  </tr>
+</table>
 <!-- END:gallery -->
 
 ---
@@ -582,6 +643,12 @@ Templates are not all the same shape, and the gallery says which is which on eve
 | 36 | [Oscilloscope](./templates/14-found-objects/oscilloscope/) | Found Objects | `svg` | Advanced | none |
 | 37 | [Star Atlas](./templates/14-found-objects/star-atlas/) | Found Objects | `svg` | Intermediate | none |
 | 38 | [Contour Map](./templates/14-found-objects/contour-map/) | Found Objects | `svg` | Advanced | none |
+| 39 | [Split-Flap](./templates/15-ephemera/split-flap/) | Ephemera | `svg` | Intermediate | none |
+| 40 | [Weather Chart](./templates/15-ephemera/weather-chart/) | Ephemera | `svg` | Advanced | none |
+| 41 | [Cross-Stitch](./templates/15-ephemera/cross-stitch/) | Ephemera | `svg` | Intermediate | none |
+| 42 | [Playbill](./templates/15-ephemera/playbill/) | Ephemera | `svg` | Basic | none |
+| 43 | [Mission Patch](./templates/15-ephemera/mission-patch/) | Ephemera | `svg` | Intermediate | none |
+| 44 | [Sheet Music](./templates/15-ephemera/sheet-music/) | Ephemera | `svg` | Advanced | none |
 <!-- END:index -->
 
 ---

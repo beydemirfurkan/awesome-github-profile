@@ -1,0 +1,92 @@
+{
+  "slug": "weather-chart",
+  "name": "Weather Chart",
+  "kind": "svg",
+  "difficulty": "Advanced",
+  "blurb": "A synoptic chart. Your highs and lows, named.",
+  "asset": "assets/ephemera/weather-chart.svg",
+  "picture": false,
+  "tags": [
+    "ephemera",
+    "weather",
+    "map",
+    "generative",
+    "self-hosted"
+  ],
+  "services": [],
+  "placeholders": [
+    {
+      "token": "name",
+      "where": "markdown",
+      "description": "Display name — also on the panel",
+      "example": "Jane Doe"
+    },
+    {
+      "token": "forecast",
+      "where": "markdown",
+      "description": "A paragraph, in the voice of a forecaster",
+      "example": "High pressure over the backend for the rest of the quarter, with fronts of conference season moving in from the west."
+    },
+    {
+      "token": "project_*_name",
+      "where": "markdown",
+      "description": "Project name, one per bullet (one–three)",
+      "example": "tidy-sql"
+    },
+    {
+      "token": "project_*_desc",
+      "where": "markdown",
+      "description": "One line on what it is",
+      "example": "a formatter people stopped arguing about"
+    },
+    {
+      "token": "website",
+      "where": "markdown",
+      "description": "Domain shown to the reader",
+      "example": "jane.dev"
+    },
+    {
+      "token": "website_url",
+      "where": "markdown",
+      "description": "Site URL with protocol",
+      "example": "https://jane.dev"
+    },
+    {
+      "token": "username",
+      "where": "markdown",
+      "description": "GitHub username",
+      "example": "janedoe"
+    },
+    {
+      "token": "high_name",
+      "where": "asset",
+      "description": "What the high-pressure system is called — the thing that is going well",
+      "example": "shipping season"
+    },
+    {
+      "token": "low_name",
+      "where": "asset",
+      "description": "What the low is called — the thing you are weathering",
+      "example": "meeting weather"
+    },
+    {
+      "token": "tagline",
+      "where": "asset",
+      "description": "Line under your name on the panel",
+      "example": "forecasting since 2016"
+    },
+    {
+      "token": "outlook_*",
+      "where": "asset",
+      "description": "Outlook line (one–three), a forecast sentence each",
+      "example": "Scattered refactors by afternoon."
+    },
+    {
+      "token": "chart_note",
+      "where": "asset",
+      "description": "Note at the foot of the panel, upper-cased",
+      "example": "valid until the next release"
+    }
+  ],
+  "credits": []
+}

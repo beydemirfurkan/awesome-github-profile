@@ -1,8 +1,8 @@
 {
   "generated": "scripts/build.mjs — do not edit by hand",
   "counts": {
-    "templates": 38,
-    "categories": 14
+    "templates": 44,
+    "categories": 15
   },
   "categories": [
     {
@@ -88,6 +88,12 @@
       "title": "Found Objects",
       "tagline": "A banknote, a herbarium plate, a transit map, an oscilloscope: formats people already know how to read, re-cut to hold a person.",
       "showcase": false
+    },
+    {
+      "id": "15-ephemera",
+      "title": "Ephemera",
+      "tagline": "Things printed, stitched or flipped for a moment and kept for decades: a departures board, a weather chart, a sampler, a playbill, a mission patch, a score.",
+      "showcase": false
     }
   ],
   "kinds": {
@@ -115,6 +121,7 @@
       "href": "templates/01-minimal/editorial-card/",
       "picture": false,
       "services": [],
+      "generator": null,
       "placeholders": [
         {
           "token": "name",
@@ -199,6 +206,7 @@
           "optional": true
         }
       ],
+      "generator": null,
       "placeholders": [
         {
           "token": "username",
@@ -292,6 +300,7 @@
       "href": "templates/02-animated/neon-pulse-banner/",
       "picture": false,
       "services": [],
+      "generator": null,
       "placeholders": [
         {
           "token": "name",
@@ -368,6 +377,7 @@
       "href": "templates/02-animated/typewriter-intro/",
       "picture": false,
       "services": [],
+      "generator": null,
       "placeholders": [
         {
           "token": "name",
@@ -507,6 +517,7 @@
       "href": "templates/03-3d-immersive/3d-contribution-tower/",
       "picture": true,
       "services": [],
+      "generator": null,
       "placeholders": [
         {
           "token": "username",
@@ -563,6 +574,7 @@
       "href": "templates/03-3d-immersive/tech-sphere/",
       "picture": false,
       "services": [],
+      "generator": null,
       "placeholders": [
         {
           "token": "name",
@@ -681,6 +693,7 @@
           "optional": false
         }
       ],
+      "generator": null,
       "placeholders": [
         {
           "token": "username",
@@ -760,6 +773,7 @@
           "optional": false
         }
       ],
+      "generator": null,
       "placeholders": [
         {
           "token": "username",
@@ -863,6 +877,7 @@
           "optional": true
         }
       ],
+      "generator": null,
       "placeholders": [
         {
           "token": "name",
@@ -1002,6 +1017,7 @@
       "href": "templates/05-dashboard/activity-pulse/",
       "picture": false,
       "services": [],
+      "generator": null,
       "placeholders": [
         {
           "token": "username",
@@ -1082,6 +1098,7 @@
       "href": "templates/06-designer-portfolio/glassmorphism-hero/",
       "picture": false,
       "services": [],
+      "generator": null,
       "placeholders": [
         {
           "token": "name",
@@ -1225,6 +1242,7 @@
       "href": "templates/06-designer-portfolio/editorial-magazine/",
       "picture": false,
       "services": [],
+      "generator": null,
       "placeholders": [
         {
           "token": "volume",
@@ -1334,6 +1352,7 @@
       "href": "templates/07-themed/cyberpunk-neon/",
       "picture": false,
       "services": [],
+      "generator": null,
       "placeholders": [
         {
           "token": "name",
@@ -1436,6 +1455,7 @@
           "optional": true
         }
       ],
+      "generator": null,
       "placeholders": [
         {
           "token": "monogram",
@@ -1576,6 +1596,7 @@
           "optional": true
         }
       ],
+      "generator": null,
       "placeholders": [
         {
           "token": "username",
@@ -1620,6 +1641,7 @@
       "href": "templates/08-markdown-tricks/collapsible-projects/",
       "picture": false,
       "services": [],
+      "generator": null,
       "placeholders": [
         {
           "token": "project_*_name",
@@ -1699,6 +1721,7 @@
       "href": "templates/09-avant-garde/aurora-veil/",
       "picture": false,
       "services": [],
+      "generator": null,
       "placeholders": [
         {
           "token": "name",
@@ -1787,6 +1810,7 @@
       "href": "templates/09-avant-garde/holographic-foil/",
       "picture": false,
       "services": [],
+      "generator": null,
       "placeholders": [
         {
           "token": "name",
@@ -1910,6 +1934,7 @@
       "href": "templates/09-avant-garde/liquid-morph-wordmark/",
       "picture": false,
       "services": [],
+      "generator": null,
       "placeholders": [
         {
           "token": "name_short",
@@ -2024,6 +2049,7 @@
       "href": "templates/09-avant-garde/neural-pulse-lattice/",
       "picture": false,
       "services": [],
+      "generator": null,
       "placeholders": [
         {
           "token": "name",
@@ -2122,6 +2148,7 @@
       "href": "templates/10-print-analog/risograph-poster/",
       "picture": false,
       "services": [],
+      "generator": null,
       "placeholders": [
         {
           "token": "name",
@@ -2212,6 +2239,7 @@
       "href": "templates/10-print-analog/blueprint-schematic/",
       "picture": false,
       "services": [],
+      "generator": null,
       "placeholders": [
         {
           "token": "name",
@@ -2316,6 +2344,7 @@
       "href": "templates/10-print-analog/boarding-pass/",
       "picture": false,
       "services": [],
+      "generator": null,
       "placeholders": [
         {
           "token": "name",
@@ -2448,6 +2477,7 @@
       "href": "templates/10-print-analog/vinyl-sleeve/",
       "picture": false,
       "services": [],
+      "generator": null,
       "placeholders": [
         {
           "token": "name",
@@ -2540,6 +2570,7 @@
       "href": "templates/11-swiss-brutalist/swiss-grid/",
       "picture": false,
       "services": [],
+      "generator": null,
       "placeholders": [
         {
           "token": "name",
@@ -2672,6 +2703,7 @@
       "href": "templates/11-swiss-brutalist/brutalist-slab/",
       "picture": false,
       "services": [],
+      "generator": null,
       "placeholders": [
         {
           "token": "name",
@@ -2805,6 +2837,7 @@
       "href": "templates/11-swiss-brutalist/type-specimen/",
       "picture": false,
       "services": [],
+      "generator": null,
       "placeholders": [
         {
           "token": "name",
@@ -2910,6 +2943,7 @@
       "href": "templates/12-generative/flow-field/",
       "picture": false,
       "services": [],
+      "generator": null,
       "placeholders": [
         {
           "token": "name",
@@ -2994,6 +3028,7 @@
       "href": "templates/12-generative/voronoi-territory/",
       "picture": false,
       "services": [],
+      "generator": null,
       "placeholders": [
         {
           "token": "name",
@@ -3078,6 +3113,7 @@
       "href": "templates/12-generative/strata-core/",
       "picture": false,
       "services": [],
+      "generator": null,
       "placeholders": [
         {
           "token": "name",
@@ -3169,6 +3205,7 @@
       "href": "templates/13-purpose-built/open-to-work/",
       "picture": false,
       "services": [],
+      "generator": null,
       "placeholders": [
         {
           "token": "name",
@@ -3280,6 +3317,7 @@
       "href": "templates/13-purpose-built/oss-maintainer/",
       "picture": false,
       "services": [],
+      "generator": null,
       "placeholders": [
         {
           "token": "name",
@@ -3438,6 +3476,7 @@
       "href": "templates/14-found-objects/banknote/",
       "picture": false,
       "services": [],
+      "generator": null,
       "placeholders": [
         {
           "token": "name",
@@ -3564,6 +3603,7 @@
       "href": "templates/14-found-objects/cyanotype/",
       "picture": false,
       "services": [],
+      "generator": null,
       "placeholders": [
         {
           "token": "name",
@@ -3683,6 +3723,7 @@
       "href": "templates/14-found-objects/transit-map/",
       "picture": false,
       "services": [],
+      "generator": null,
       "placeholders": [
         {
           "token": "name",
@@ -3809,6 +3850,7 @@
       "href": "templates/14-found-objects/oscilloscope/",
       "picture": false,
       "services": [],
+      "generator": null,
       "placeholders": [
         {
           "token": "name",
@@ -3926,6 +3968,7 @@
       "href": "templates/14-found-objects/star-atlas/",
       "picture": false,
       "services": [],
+      "generator": null,
       "placeholders": [
         {
           "token": "name",
@@ -4038,6 +4081,7 @@
       "href": "templates/14-found-objects/contour-map/",
       "picture": false,
       "services": [],
+      "generator": null,
       "placeholders": [
         {
           "token": "name",
@@ -4129,6 +4173,621 @@
       "sample": "<p align=\"center\">\n  <img src=\"./assets/contour-map.svg\" alt=\"{{name}} — route to {{summit}}\" width=\"100%\" />\n</p>\n\n### route notes\n\n{{route_notes}}\n\n- **{{project_one_name}}** — {{project_one_desc}}\n- **{{project_two_name}}** — {{project_two_desc}}\n- **{{project_three_name}}** — {{project_three_desc}}\n\n[{{website}}]({{website_url}}) · [GitHub](https://github.com/{{username}})",
       "agentPrompt": "Set up the Contour Map template from https://beydemirfurkan.github.io/awesome-github-profile/llms.txt in my GitHub profile repo.",
       "pitch": "A topographic survey sheet: contour lines traced from a real height field, a red trail with three waypoints climbing to a summit named after your work, and a walker on the way up."
+    },
+    {
+      "slug": "split-flap",
+      "name": "Split-Flap",
+      "category": "15-ephemera",
+      "categoryTitle": "Ephemera",
+      "kind": "svg",
+      "difficulty": "Intermediate",
+      "blurb": "A departures board. Your career, one flap per character.",
+      "tags": [
+        "ephemera",
+        "split-flap",
+        "departures",
+        "timeline",
+        "self-hosted"
+      ],
+      "asset": "assets/ephemera/split-flap.svg",
+      "href": "templates/15-ephemera/split-flap/",
+      "picture": false,
+      "services": [],
+      "generator": null,
+      "placeholders": [
+        {
+          "token": "name",
+          "where": "markdown",
+          "description": "Display name, in the image alt text",
+          "example": "Jane Doe"
+        },
+        {
+          "token": "about",
+          "where": "markdown",
+          "description": "A short paragraph under the board",
+          "example": "Twelve years of trains caught, one or two missed on purpose."
+        },
+        {
+          "token": "now",
+          "where": "markdown",
+          "description": "What you are working on right now",
+          "example": "Staff engineer at Acme, on the build system"
+        },
+        {
+          "token": "website",
+          "where": "markdown",
+          "description": "Domain shown to the reader",
+          "example": "jane.dev"
+        },
+        {
+          "token": "website_url",
+          "where": "markdown",
+          "description": "Site URL with protocol",
+          "example": "https://jane.dev"
+        },
+        {
+          "token": "username",
+          "where": "markdown",
+          "description": "GitHub username",
+          "example": "janedoe"
+        },
+        {
+          "token": "station",
+          "where": "asset",
+          "description": "Station name in the header — your name plus CENTRAL, TERMINAL, JUNCTION…, upper-cased",
+          "example": "Jane Doe Central",
+          "fits": "22 chars"
+        },
+        {
+          "token": "tagline",
+          "where": "asset",
+          "description": "Small line beside the departures heading",
+          "example": "all services calling at open source",
+          "fits": "40 chars"
+        },
+        {
+          "token": "row_*_time",
+          "where": "asset",
+          "description": "Year in each row, oldest first (one–five), four tiles",
+          "example": "2019",
+          "fits": "4 chars"
+        },
+        {
+          "token": "row_*_dest",
+          "where": "asset",
+          "description": "Destination in each row — a company, a school, a role (one–five), upper-cased",
+          "example": "Acme Payments",
+          "fits": "18 chars"
+        },
+        {
+          "token": "row_*_plat",
+          "where": "asset",
+          "description": "Platform in each row (one–five), three tiles",
+          "example": "B7",
+          "fits": "3 chars"
+        },
+        {
+          "token": "row_*_remark",
+          "where": "asset",
+          "description": "Remark in each row (one–five): rows one–three are greyed as departed, four is the live one in yellow, upper-cased",
+          "example": "Departed",
+          "fits": "14 chars"
+        }
+      ],
+      "credits": [],
+      "sample": "<p align=\"center\">\n  <img src=\"./assets/split-flap.svg\" alt=\"{{name}} — departures\" width=\"100%\" />\n</p>\n\n{{about}}\n\n**Now boarding:** {{now}}\n\n[{{website}}]({{website_url}}) · [GitHub](https://github.com/{{username}})",
+      "agentPrompt": "Set up the Split-Flap template from https://beydemirfurkan.github.io/awesome-github-profile/llms.txt in my GitHub profile repo.",
+      "pitch": "A station departures board where every character sits on its own flap: five rows of years, destinations, platforms and remarks, the current one boarding."
+    },
+    {
+      "slug": "weather-chart",
+      "name": "Weather Chart",
+      "category": "15-ephemera",
+      "categoryTitle": "Ephemera",
+      "kind": "svg",
+      "difficulty": "Advanced",
+      "blurb": "A synoptic chart. Your highs and lows, named.",
+      "tags": [
+        "ephemera",
+        "weather",
+        "map",
+        "generative",
+        "self-hosted"
+      ],
+      "asset": "assets/ephemera/weather-chart.svg",
+      "href": "templates/15-ephemera/weather-chart/",
+      "picture": false,
+      "services": [],
+      "generator": null,
+      "placeholders": [
+        {
+          "token": "name",
+          "where": "markdown",
+          "description": "Display name — also on the panel",
+          "example": "Jane Doe",
+          "fits": "14 chars"
+        },
+        {
+          "token": "forecast",
+          "where": "markdown",
+          "description": "A paragraph, in the voice of a forecaster",
+          "example": "High pressure over the backend for the rest of the quarter, with fronts of conference season moving in from the west."
+        },
+        {
+          "token": "project_*_name",
+          "where": "markdown",
+          "description": "Project name, one per bullet (one–three)",
+          "example": "tidy-sql"
+        },
+        {
+          "token": "project_*_desc",
+          "where": "markdown",
+          "description": "One line on what it is",
+          "example": "a formatter people stopped arguing about"
+        },
+        {
+          "token": "website",
+          "where": "markdown",
+          "description": "Domain shown to the reader",
+          "example": "jane.dev"
+        },
+        {
+          "token": "website_url",
+          "where": "markdown",
+          "description": "Site URL with protocol",
+          "example": "https://jane.dev"
+        },
+        {
+          "token": "username",
+          "where": "markdown",
+          "description": "GitHub username",
+          "example": "janedoe"
+        },
+        {
+          "token": "high_name",
+          "where": "asset",
+          "description": "What the high-pressure system is called — the thing that is going well",
+          "example": "shipping season",
+          "fits": "22 chars"
+        },
+        {
+          "token": "low_name",
+          "where": "asset",
+          "description": "What the low is called — the thing you are weathering",
+          "example": "meeting weather",
+          "fits": "18 chars"
+        },
+        {
+          "token": "tagline",
+          "where": "asset",
+          "description": "Line under your name on the panel",
+          "example": "forecasting since 2016",
+          "fits": "34 chars"
+        },
+        {
+          "token": "outlook_*",
+          "where": "asset",
+          "description": "Outlook line (one–three), a forecast sentence each",
+          "example": "Scattered refactors by afternoon.",
+          "fits": "40 chars"
+        },
+        {
+          "token": "chart_note",
+          "where": "asset",
+          "description": "Note at the foot of the panel, upper-cased",
+          "example": "valid until the next release",
+          "fits": "36 chars"
+        }
+      ],
+      "credits": [],
+      "sample": "<p align=\"center\">\n  <img src=\"./assets/weather-chart.svg\" alt=\"{{name}} — surface analysis\" width=\"100%\" />\n</p>\n\n### forecast\n\n{{forecast}}\n\n- **{{project_one_name}}** — {{project_one_desc}}\n- **{{project_two_name}}** — {{project_two_desc}}\n- **{{project_three_name}}** — {{project_three_desc}}\n\n[{{website}}]({{website_url}}) · [GitHub](https://github.com/{{username}})",
+      "agentPrompt": "Set up the Weather Chart template from https://beydemirfurkan.github.io/awesome-github-profile/llms.txt in my GitHub profile repo.",
+      "pitch": "A surface analysis chart: isobars traced from a pressure field, a cold and a warm front out of a deep low, wind barbs, and an outlook panel — the highs and lows named after your work."
+    },
+    {
+      "slug": "cross-stitch",
+      "name": "Cross-Stitch",
+      "category": "15-ephemera",
+      "categoryTitle": "Ephemera",
+      "kind": "svg",
+      "difficulty": "Intermediate",
+      "blurb": "An embroidered sampler. Your motto, worked in crosses.",
+      "tags": [
+        "ephemera",
+        "embroidery",
+        "sampler",
+        "pixel",
+        "self-hosted"
+      ],
+      "asset": "assets/ephemera/cross-stitch.svg",
+      "href": "templates/15-ephemera/cross-stitch/",
+      "picture": false,
+      "services": [],
+      "generator": null,
+      "placeholders": [
+        {
+          "token": "name",
+          "where": "markdown",
+          "description": "Display name — also stitched along the foot, upper-cased",
+          "example": "Jane Doe",
+          "fits": "16 chars"
+        },
+        {
+          "token": "motto",
+          "where": "markdown",
+          "description": "The motto worked across the middle — short, in capitals, ideally a domestic proverb gone wrong — upper-cased",
+          "example": "Home sweet localhost",
+          "fits": "20 chars"
+        },
+        {
+          "token": "about",
+          "where": "markdown",
+          "description": "A short paragraph",
+          "example": "I make small, durable things and sign them."
+        },
+        {
+          "token": "project_*_name",
+          "where": "markdown",
+          "description": "Project name, one per bullet (one–three)",
+          "example": "tidy-sql"
+        },
+        {
+          "token": "project_*_desc",
+          "where": "markdown",
+          "description": "One line on what it is",
+          "example": "a formatter people stopped arguing about"
+        },
+        {
+          "token": "website",
+          "where": "markdown",
+          "description": "Domain shown to the reader",
+          "example": "jane.dev"
+        },
+        {
+          "token": "website_url",
+          "where": "markdown",
+          "description": "Site URL with protocol",
+          "example": "https://jane.dev"
+        },
+        {
+          "token": "username",
+          "where": "markdown",
+          "description": "GitHub username",
+          "example": "janedoe"
+        },
+        {
+          "token": "year",
+          "where": "asset",
+          "description": "Year stitched after your name",
+          "example": "2026",
+          "fits": "4 chars"
+        }
+      ],
+      "credits": [],
+      "sample": "<p align=\"center\">\n  <img src=\"./assets/cross-stitch.svg\" alt=\"{{name}} — {{motto}}\" width=\"100%\" />\n</p>\n\n{{about}}\n\n- **{{project_one_name}}** — {{project_one_desc}}\n- **{{project_two_name}}** — {{project_two_desc}}\n- **{{project_three_name}}** — {{project_three_desc}}\n\n[{{website}}]({{website_url}}) · [GitHub](https://github.com/{{username}})",
+      "agentPrompt": "Set up the Cross-Stitch template from https://beydemirfurkan.github.io/awesome-github-profile/llms.txt in my GitHub profile repo.",
+      "pitch": "A sampler on linen: a zigzag border, a row of stitched motifs — a house, a laptop, a coffee cup, a cat — your motto worked large in red, and your name stitched along the foot, the needle still threaded."
+    },
+    {
+      "slug": "playbill",
+      "name": "Playbill",
+      "category": "15-ephemera",
+      "categoryTitle": "Ephemera",
+      "kind": "svg",
+      "difficulty": "Basic",
+      "blurb": "A Victorian wood-type theatre bill, starring you.",
+      "tags": [
+        "ephemera",
+        "letterpress",
+        "wood-type",
+        "typography",
+        "self-hosted"
+      ],
+      "asset": "assets/ephemera/playbill.svg",
+      "href": "templates/15-ephemera/playbill/",
+      "picture": false,
+      "services": [],
+      "generator": null,
+      "placeholders": [
+        {
+          "token": "name",
+          "where": "markdown",
+          "description": "Display name — also the headline of the bill, upper-cased",
+          "example": "Jane Doe",
+          "fits": "16 chars"
+        },
+        {
+          "token": "role",
+          "where": "markdown",
+          "description": "Your role — also the red line, upper-cased",
+          "example": "The Engineer",
+          "fits": "22 chars"
+        },
+        {
+          "token": "about",
+          "where": "markdown",
+          "description": "A short paragraph",
+          "example": "Now in its ninth season, with an entirely new second act."
+        },
+        {
+          "token": "project_*_name",
+          "where": "markdown",
+          "description": "Project name, one per bullet (one–three)",
+          "example": "tidy-sql"
+        },
+        {
+          "token": "project_*_desc",
+          "where": "markdown",
+          "description": "One line on what it is",
+          "example": "a formatter people stopped arguing about"
+        },
+        {
+          "token": "website",
+          "where": "markdown",
+          "description": "Domain shown to the reader",
+          "example": "jane.dev"
+        },
+        {
+          "token": "website_url",
+          "where": "markdown",
+          "description": "Site URL with protocol",
+          "example": "https://jane.dev"
+        },
+        {
+          "token": "username",
+          "where": "markdown",
+          "description": "GitHub username",
+          "example": "janedoe"
+        },
+        {
+          "token": "venue",
+          "where": "asset",
+          "description": "The venue at the top — where you perform, upper-cased",
+          "example": "Theatre Royal, GitHub",
+          "fits": "34 chars"
+        },
+        {
+          "token": "act_*",
+          "where": "asset",
+          "description": "A supporting act (one–three): a project, a tool, a collaborator, upper-cased",
+          "example": "tidy-sql",
+          "fits": "16 chars"
+        },
+        {
+          "token": "small_print",
+          "where": "asset",
+          "description": "The line of small print at the foot",
+          "example": "Curtain at nine sharp. Admission, one star. No refunds on merged pull requests.",
+          "fits": "80 chars"
+        }
+      ],
+      "credits": [],
+      "sample": "<p align=\"center\">\n  <img src=\"./assets/playbill.svg\" alt=\"{{name}} in the role of {{role}}\" width=\"100%\" />\n</p>\n\n{{about}}\n\n- **{{project_one_name}}** — {{project_one_desc}}\n- **{{project_two_name}}** — {{project_two_desc}}\n- **{{project_three_name}}** — {{project_three_desc}}\n\n[{{website}}]({{website_url}}) · [GitHub](https://github.com/{{username}})",
+      "agentPrompt": "Set up the Playbill template from https://beydemirfurkan.github.io/awesome-github-profile/llms.txt in my GitHub profile repo.",
+      "pitch": "A theatre bill printed from wood type in black and red on mustard stock: your name enormous, your role in wide red capitals, three supporting acts, and the small print."
+    },
+    {
+      "slug": "mission-patch",
+      "name": "Mission Patch",
+      "category": "15-ephemera",
+      "categoryTitle": "Ephemera",
+      "kind": "svg",
+      "difficulty": "Intermediate",
+      "blurb": "An embroidered mission patch, a name tape and your badges.",
+      "tags": [
+        "ephemera",
+        "embroidery",
+        "space",
+        "badge",
+        "self-hosted"
+      ],
+      "asset": "assets/ephemera/mission-patch.svg",
+      "href": "templates/15-ephemera/mission-patch/",
+      "picture": false,
+      "services": [],
+      "generator": null,
+      "placeholders": [
+        {
+          "token": "name",
+          "where": "markdown",
+          "description": "Display name, in the image alt text",
+          "example": "Jane Doe"
+        },
+        {
+          "token": "brief",
+          "where": "markdown",
+          "description": "A short paragraph: the mission",
+          "example": "Ship the new build system without stopping anyone shipping anything else."
+        },
+        {
+          "token": "project_*_name",
+          "where": "markdown",
+          "description": "Project name, one per bullet (one–three)",
+          "example": "tidy-sql"
+        },
+        {
+          "token": "project_*_desc",
+          "where": "markdown",
+          "description": "One line on what it is",
+          "example": "a formatter people stopped arguing about"
+        },
+        {
+          "token": "website",
+          "where": "markdown",
+          "description": "Domain shown to the reader",
+          "example": "jane.dev"
+        },
+        {
+          "token": "website_url",
+          "where": "markdown",
+          "description": "Site URL with protocol",
+          "example": "https://jane.dev"
+        },
+        {
+          "token": "username",
+          "where": "markdown",
+          "description": "GitHub username",
+          "example": "janedoe"
+        },
+        {
+          "token": "mission",
+          "where": "asset",
+          "description": "Mission name over the top of the rim, upper-cased",
+          "example": "Mission: ship it",
+          "fits": "18 chars"
+        },
+        {
+          "token": "commander",
+          "where": "asset",
+          "description": "Rank and name along the bottom of the rim, upper-cased",
+          "example": "Cdr. Jane Doe",
+          "fits": "18 chars"
+        },
+        {
+          "token": "callsign",
+          "where": "asset",
+          "description": "Callsign in the middle of the patch, upper-cased",
+          "example": "JD-26",
+          "fits": "7 chars"
+        },
+        {
+          "token": "name_tape",
+          "where": "asset",
+          "description": "Name tape — initial and surname, as a flight suit carries it, upper-cased",
+          "example": "J. Doe",
+          "fits": "12 chars"
+        },
+        {
+          "token": "role",
+          "where": "asset",
+          "description": "Your role on the arched rocker, upper-cased",
+          "example": "Flight engineer",
+          "fits": "20 chars"
+        },
+        {
+          "token": "skill_*",
+          "where": "asset",
+          "description": "Badge (one–four): a short code for a language or tool, up to four letters, upper-cased",
+          "example": "TS",
+          "fits": "4 chars"
+        }
+      ],
+      "credits": [],
+      "sample": "<p align=\"center\">\n  <img src=\"./assets/mission-patch.svg\" alt=\"{{name}} — mission patch\" width=\"100%\" />\n</p>\n\n### mission brief\n\n{{brief}}\n\n- **{{project_one_name}}** — {{project_one_desc}}\n- **{{project_two_name}}** — {{project_two_desc}}\n- **{{project_three_name}}** — {{project_three_desc}}\n\n[{{website}}]({{website_url}}) · [GitHub](https://github.com/{{username}})",
+      "agentPrompt": "Set up the Mission Patch template from https://beydemirfurkan.github.io/awesome-github-profile/llms.txt in my GitHub profile repo.",
+      "pitch": "An embroidered mission patch on flight-suit twill, with a hook-and-loop name tape, an arched rocker for your role and four qualification badges for your stack."
+    },
+    {
+      "slug": "sheet-music",
+      "name": "Sheet Music",
+      "category": "15-ephemera",
+      "categoryTitle": "Ephemera",
+      "kind": "svg",
+      "difficulty": "Advanced",
+      "blurb": "An engraved score whose melody spells your name.",
+      "tags": [
+        "ephemera",
+        "music",
+        "notation",
+        "generative",
+        "self-hosted"
+      ],
+      "asset": "assets/ephemera/sheet-music.svg",
+      "href": "templates/15-ephemera/sheet-music/",
+      "picture": false,
+      "services": [],
+      "generator": "generators/sheet-music.mjs",
+      "placeholders": [
+        {
+          "token": "name",
+          "where": "markdown",
+          "description": "Display name — the composer, and the letters the melody spells",
+          "example": "Jane Doe",
+          "fits": "24 chars"
+        },
+        {
+          "token": "title",
+          "where": "markdown",
+          "description": "The work's title — also the heading of the score",
+          "example": "Opus 12 in C major",
+          "fits": "30 chars"
+        },
+        {
+          "token": "programme_notes",
+          "where": "markdown",
+          "description": "A paragraph, as a concert programme would describe the piece",
+          "example": "A short work in four bars, built entirely from its composer's name, and still in development."
+        },
+        {
+          "token": "project_*_name",
+          "where": "markdown",
+          "description": "Project name, one per bullet (one–three)",
+          "example": "tidy-sql"
+        },
+        {
+          "token": "project_*_desc",
+          "where": "markdown",
+          "description": "One line on what it is",
+          "example": "a formatter people stopped arguing about"
+        },
+        {
+          "token": "website",
+          "where": "markdown",
+          "description": "Domain shown to the reader",
+          "example": "jane.dev"
+        },
+        {
+          "token": "website_url",
+          "where": "markdown",
+          "description": "Site URL with protocol",
+          "example": "https://jane.dev"
+        },
+        {
+          "token": "username",
+          "where": "markdown",
+          "description": "GitHub username",
+          "example": "janedoe"
+        },
+        {
+          "token": "dedication",
+          "where": "asset",
+          "description": "Italic dedication at the top left",
+          "example": "for everyone who reviewed my code",
+          "fits": "48 chars"
+        },
+        {
+          "token": "subtitle",
+          "where": "asset",
+          "description": "Line under the title — the instrumentation, upper-cased",
+          "example": "for keyboard and coffee",
+          "fits": "40 chars"
+        },
+        {
+          "token": "tempo",
+          "where": "asset",
+          "description": "Tempo marking above the first bar, in Italian",
+          "example": "Allegro, ma non troppo",
+          "fits": "26 chars"
+        },
+        {
+          "token": "composer_note",
+          "where": "asset",
+          "description": "Italic line under your name",
+          "example": "b. 2016, still writing",
+          "fits": "30 chars"
+        },
+        {
+          "token": "footer",
+          "where": "asset",
+          "description": "Copyright line at the foot",
+          "example": "© 2026 Jane Doe. All rights reserved, all forks welcome.",
+          "fits": "60 chars"
+        }
+      ],
+      "credits": [],
+      "sample": "<p align=\"center\">\n  <img src=\"./assets/sheet-music.svg\" alt=\"{{title}}, by {{name}}\" width=\"100%\" />\n</p>\n\n### programme notes\n\n{{programme_notes}}\n\n- **{{project_one_name}}** — {{project_one_desc}}\n- **{{project_two_name}}** — {{project_two_desc}}\n- **{{project_three_name}}** — {{project_three_desc}}\n\n[{{website}}]({{website_url}}) · [GitHub](https://github.com/{{username}})",
+      "agentPrompt": "Set up the Sheet Music template from https://beydemirfurkan.github.io/awesome-github-profile/llms.txt in my GitHub profile repo.",
+      "pitch": "An engraved page of music whose melody is your name, encoded the way Bach signed B-A-C-H — and re-encoded for whatever name you fill in."
     }
   ]
 }

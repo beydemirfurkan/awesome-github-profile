@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="Sheet Music — an engraved score whose melody spells the composer's name">
+<title>Sheet Music</title>
+<desc>An engraved page of music: a dedication, a title and subtitle, a tempo marking and the composer's name, then a grand staff of four bars. The treble melody is the composer's name in the French musical cryptogram, each note marked with its letter above the staff; a red playhead sweeps the bars and each note lights as it is played.</desc>
+<style>
+.ph{animation:sm-play 9s linear infinite}
+@keyframes sm-play{from{transform:translateX(0)}80%{transform:translateX(970px);opacity:1}81%,100%{opacity:0;transform:translateX(970px)}}
+.n0{animation:sm-hit 9s linear infinite;animation-delay:0.1s}
+.n1{animation:sm-hit 9s linear infinite;animation-delay:0.5s}
+.n2{animation:sm-hit 9s linear infinite;animation-delay:0.9s}
+.n3{animation:sm-hit 9s linear infinite;animation-delay:1.1s}
+.n4{animation:sm-hit 9s linear infinite;animation-delay:1.2s}
+.n5{animation:sm-hit 9s linear infinite;animation-delay:1.4s}
+.n6{animation:sm-hit 9s linear infinite;animation-delay:1.9s}
+.n7{animation:sm-hit 9s linear infinite;animation-delay:2.3s}
+.n8{animation:sm-hit 9s linear infinite;animation-delay:2.7s}
+.n9{animation:sm-hit 9s linear infinite;animation-delay:2.9s}
+.n10{animation:sm-hit 9s linear infinite;animation-delay:3.1s}
+.n11{animation:sm-hit 9s linear infinite;animation-delay:3.3s}
+.n12{animation:sm-hit 9s linear infinite;animation-delay:3.8s}
+.n13{animation:sm-hit 9s linear infinite;animation-delay:4.1s}
+.n14{animation:sm-hit 9s linear infinite;animation-delay:4.5s}
+.n15{animation:sm-hit 9s linear infinite;animation-delay:4.7s}
+.n16{animation:sm-hit 9s linear infinite;animation-delay:4.9s}
+.n17{animation:sm-hit 9s linear infinite;animation-delay:5.1s}
+.n18{animation:sm-hit 9s linear infinite;animation-delay:5.6s}
+.n19{animation:sm-hit 9s linear infinite;animation-delay:6s}
+.n20{animation:sm-hit 9s linear infinite;animation-delay:6.3s}
+.n21{animation:sm-hit 9s linear infinite;animation-delay:6.5s}
+.n22{animation:sm-hit 9s linear infinite;animation-delay:6.7s}
+.n23{animation:sm-hit 9s linear infinite;animation-delay:6.9s}
+@keyframes sm-hit{0%,4%{fill:#b3261e}6%,100%{fill:#191714}}
+@media (prefers-reduced-motion: reduce){.ph{display:none}.n0,.n1,.n2,.n3,.n4,.n5,.n6,.n7,.n8,.n9,.n10,.n11,.n12,.n13,.n14,.n15,.n16,.n17,.n18,.n19,.n20,.n21,.n22,.n23{animation:none}}
+</style>
+<defs>
+<filter id="sm-paper" x="0" y="0" width="100%" height="100%">
+<feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" seed="21"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.35  0 0 0 0 0.3  0 0 0 0 0.22  0 0 0 0.1 0"/>
+</filter>
+</defs>
+<rect width="1200" height="420" fill="#f6f3ea"/>
+<rect width="1200" height="420" filter="url(#sm-paper)"/>
+
+<!-- heading -->
+<text x="60" y="44" font-family="Georgia, 'Times New Roman', serif" font-size="13" font-style="italic" fill="#6f685c" data-slot="dedication" data-max="48">for everyone who reviewed my code</text>
+<text x="600" y="62" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="30" fill="#191714" data-slot="title" data-max="30">Opus 12 in C major</text>
+<text x="600" y="88" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="12" letter-spacing="3.2" fill="#6f685c" data-slot="subtitle" data-max="40" data-case="upper">FOR KEYBOARD AND COFFEE</text>
+<text x="60" y="118" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="700" fill="#191714" data-slot="tempo" data-max="26">Allegro, ma non troppo</text>
+<text x="1150" y="44" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#191714" data-slot="name" data-max="24">Jane Doe</text>
+<text x="1150" y="62" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" font-size="11.5" font-style="italic" fill="#6f685c" data-slot="composer_note" data-max="30">b. 2016, still writing</text>
+
+<!-- staves -->
+<path d="M60 168H1150M60 258H1150M60 178H1150M60 268H1150M60 188H1150M60 278H1150M60 198H1150M60 288H1150M60 208H1150M60 298H1150" stroke="#191714" stroke-width="1"/>
+<path d="M60 168V298M413.5 168V298M659 168V298M904.5 168V298M1144 168V298" stroke="#191714" stroke-width="1.3"/>
+<rect x="1147" y="168" width="4" height="130" fill="#191714"/>
+<path d="M54 168C40 188 58 215 44 233C58 251 40 278 54 298" fill="none" stroke="#191714" stroke-width="3"/>
+<path d="M92 212C85 212 82 203 89 199C97 195 105 202 103 210C100 220 82 222 76 210C70 196 84 184 97 174C108 165 106 147 99 147C92 147 88 158 91 176L97 224C99 235 87 238 83 230" fill="none" stroke="#191714" stroke-width="2.6" stroke-linecap="round" transform="translate(0 -12)"/>
+<circle cx="85" cy="218" r="3.6" fill="#191714"/>
+<path d="M70 268C74 256 96 256 96 271C96 284 84 292 70 298" fill="none" stroke="#191714" stroke-width="3.4" stroke-linecap="round"/>
+<circle cx="72" cy="268" r="4.2" fill="#191714"/><circle cx="104" cy="263" r="2.4" fill="#191714"/><circle cx="104" cy="273" r="2.4" fill="#191714"/>
+<g font-family="Georgia, 'Times New Roman', serif" font-size="25" font-weight="700" fill="#191714" text-anchor="middle">
+<text x="136" y="186">4</text><text x="136" y="206">4</text>
+<text x="136" y="276">4</text><text x="136" y="296">4</text>
+</g>
+
+<!-- the name, spelled out -->
+<g font-family="Georgia, 'Times New Roman', serif" font-size="11" font-style="italic" fill="#b3261e"><text x="198" y="148" text-anchor="middle">J</text><text x="248.4" y="148" text-anchor="middle">A</text><text x="298.8" y="148" text-anchor="middle">N</text><text x="323.9" y="148" text-anchor="middle">E</text><text x="349.1" y="148" text-anchor="middle">D</text><text x="374.3" y="148" text-anchor="middle">O</text><text x="443.5" y="148" text-anchor="middle">E</text><text x="493.9" y="148" text-anchor="middle">J</text><text x="544.3" y="148" text-anchor="middle">A</text><text x="569.4" y="148" text-anchor="middle">N</text><text x="594.6" y="148" text-anchor="middle">E</text><text x="619.8" y="148" text-anchor="middle">D</text><text x="689" y="148" text-anchor="middle">O</text><text x="739.4" y="148" text-anchor="middle">E</text><text x="789.8" y="148" text-anchor="middle">J</text><text x="814.9" y="148" text-anchor="middle">A</text><text x="840.1" y="148" text-anchor="middle">N</text><text x="865.3" y="148" text-anchor="middle">E</text><text x="934.5" y="148" text-anchor="middle">D</text><text x="984.9" y="148" text-anchor="middle">O</text><text x="1035.3" y="148" text-anchor="middle">E</text><text x="1060.4" y="148" text-anchor="middle">J</text><text x="1085.6" y="148" text-anchor="middle">A</text><text x="1110.8" y="148" text-anchor="middle">N</text></g>
+<path d="" stroke="#191714" stroke-width="1.2"/>
+<path d="M192.2 184.5V215M254.2 191.5V161M304.6 196.5V166M329.7 206.5V166M354.9 211.5V161M380.1 191.5V161M449.3 206.5V176M488.1 179.5V210M550.1 186.5V156M575.2 191.5V156M600.4 201.5V171M625.6 206.5V171M683.2 189.5V220M745.2 201.5V171M784 174.5V215M809.1 184.5V215M845.9 186.5V156M871.1 196.5V156M940.3 201.5V171M979.1 184.5V215M1029.5 199.5V230M1054.6 169.5V230M1079.8 179.5V215M1105 184.5V215" stroke="#191714" stroke-width="1.3"/>
+<path d="M304.6 166H329.7v4.5H304.6ZM354.9 161H380.1v4.5H354.9ZM550.1 156H575.2v4.5H550.1ZM600.4 171H625.6v4.5H600.4ZM784 210.5H809.1v4.5H784ZM845.9 156H871.1v4.5H845.9ZM1029.5 225.5H1054.6v4.5H1029.5ZM1079.8 210.5H1105v4.5H1079.8Z" fill="#191714"/>
+<g fill="#191714"><ellipse class="n0" cx="198" cy="183" rx="6.4" ry="4.6" transform="rotate(-22 198 183)"/><ellipse class="n1" cx="248.4" cy="193" rx="6.4" ry="4.6" transform="rotate(-22 248.4 193)"/><ellipse class="n2" cx="298.8" cy="198" rx="6.4" ry="4.6" transform="rotate(-22 298.8 198)"/><ellipse class="n3" cx="323.9" cy="208" rx="6.4" ry="4.6" transform="rotate(-22 323.9 208)"/><ellipse class="n4" cx="349.1" cy="213" rx="6.4" ry="4.6" transform="rotate(-22 349.1 213)"/><ellipse class="n5" cx="374.3" cy="193" rx="6.4" ry="4.6" transform="rotate(-22 374.3 193)"/><ellipse class="n6" cx="443.5" cy="208" rx="6.4" ry="4.6" transform="rotate(-22 443.5 208)"/><ellipse class="n7" cx="493.9" cy="178" rx="6.4" ry="4.6" transform="rotate(-22 493.9 178)"/><ellipse class="n8" cx="544.3" cy="188" rx="6.4" ry="4.6" transform="rotate(-22 544.3 188)"/><ellipse class="n9" cx="569.4" cy="193" rx="6.4" ry="4.6" transform="rotate(-22 569.4 193)"/><ellipse class="n10" cx="594.6" cy="203" rx="6.4" ry="4.6" transform="rotate(-22 594.6 203)"/><ellipse class="n11" cx="619.8" cy="208" rx="6.4" ry="4.6" transform="rotate(-22 619.8 208)"/><ellipse class="n12" cx="689" cy="188" rx="6.4" ry="4.6" transform="rotate(-22 689 188)"/><ellipse class="n13" cx="739.4" cy="203" rx="6.4" ry="4.6" transform="rotate(-22 739.4 203)"/><ellipse class="n14" cx="789.8" cy="173" rx="6.4" ry="4.6" transform="rotate(-22 789.8 173)"/><ellipse class="n15" cx="814.9" cy="183" rx="6.4" ry="4.6" transform="rotate(-22 814.9 183)"/><ellipse class="n16" cx="840.1" cy="188" rx="6.4" ry="4.6" transform="rotate(-22 840.1 188)"/><ellipse class="n17" cx="865.3" cy="198" rx="6.4" ry="4.6" transform="rotate(-22 865.3 198)"/><ellipse class="n18" cx="934.5" cy="203" rx="6.4" ry="4.6" transform="rotate(-22 934.5 203)"/><ellipse class="n19" cx="984.9" cy="183" rx="6.4" ry="4.6" transform="rotate(-22 984.9 183)"/><ellipse class="n20" cx="1035.3" cy="198" rx="6.4" ry="4.6" transform="rotate(-22 1035.3 198)"/><ellipse class="n21" cx="1060.4" cy="168" rx="6.4" ry="4.6" transform="rotate(-22 1060.4 168)"/><ellipse class="n22" cx="1085.6" cy="178" rx="6.4" ry="4.6" transform="rotate(-22 1085.6 178)"/><ellipse class="n23" cx="1110.8" cy="183" rx="6.4" ry="4.6" transform="rotate(-22 1110.8 183)"/></g>
+<ellipse class="" cx="208" cy="283" rx="6.4" ry="4.6" transform="rotate(-22 208 283)" fill="#f6f3ea" stroke="#191714" stroke-width="1.8"/><ellipse class="" cx="208" cy="263" rx="6.4" ry="4.6" transform="rotate(-22 208 263)" fill="#f6f3ea" stroke="#191714" stroke-width="1.8"/><path d="M202.2 284.5V317" stroke="#191714" stroke-width="1.3"/><ellipse class="" cx="330.8" cy="293" rx="6.4" ry="4.6" transform="rotate(-22 330.8 293)" fill="#f6f3ea" stroke="#191714" stroke-width="1.8"/><ellipse class="" cx="330.8" cy="273" rx="6.4" ry="4.6" transform="rotate(-22 330.8 273)" fill="#f6f3ea" stroke="#191714" stroke-width="1.8"/><path d="M325 294.5V327" stroke="#191714" stroke-width="1.3"/><ellipse class="" cx="453.5" cy="278" rx="6.4" ry="4.6" transform="rotate(-22 453.5 278)" fill="#f6f3ea" stroke="#191714" stroke-width="1.8"/><ellipse class="" cx="453.5" cy="258" rx="6.4" ry="4.6" transform="rotate(-22 453.5 258)" fill="#f6f3ea" stroke="#191714" stroke-width="1.8"/><path d="M447.7 279.5V312" stroke="#191714" stroke-width="1.3"/><ellipse class="" cx="576.3" cy="298" rx="6.4" ry="4.6" transform="rotate(-22 576.3 298)" fill="#f6f3ea" stroke="#191714" stroke-width="1.8"/><ellipse class="" cx="576.3" cy="278" rx="6.4" ry="4.6" transform="rotate(-22 576.3 278)" fill="#f6f3ea" stroke="#191714" stroke-width="1.8"/><path d="M570.5 299.5V332" stroke="#191714" stroke-width="1.3"/><ellipse class="" cx="699" cy="283" rx="6.4" ry="4.6" transform="rotate(-22 699 283)" fill="#f6f3ea" stroke="#191714" stroke-width="1.8"/><ellipse class="" cx="699" cy="263" rx="6.4" ry="4.6" transform="rotate(-22 699 263)" fill="#f6f3ea" stroke="#191714" stroke-width="1.8"/><path d="M693.2 284.5V317" stroke="#191714" stroke-width="1.3"/><ellipse class="" cx="821.8" cy="293" rx="6.4" ry="4.6" transform="rotate(-22 821.8 293)" fill="#f6f3ea" stroke="#191714" stroke-width="1.8"/><ellipse class="" cx="821.8" cy="273" rx="6.4" ry="4.6" transform="rotate(-22 821.8 273)" fill="#f6f3ea" stroke="#191714" stroke-width="1.8"/><path d="M816 294.5V327" stroke="#191714" stroke-width="1.3"/><ellipse class="" cx="944.5" cy="303" rx="6.4" ry="4.6" transform="rotate(-22 944.5 303)" fill="#f6f3ea" stroke="#191714" stroke-width="1.8"/><ellipse class="" cx="944.5" cy="283" rx="6.4" ry="4.6" transform="rotate(-22 944.5 283)" fill="#f6f3ea" stroke="#191714" stroke-width="1.8"/><path d="M938.7 304.5V337" stroke="#191714" stroke-width="1.3"/><ellipse class="" cx="1067.3" cy="283" rx="6.4" ry="4.6" transform="rotate(-22 1067.3 283)" fill="#f6f3ea" stroke="#191714" stroke-width="1.8"/><ellipse class="" cx="1067.3" cy="263" rx="6.4" ry="4.6" transform="rotate(-22 1067.3 263)" fill="#f6f3ea" stroke="#191714" stroke-width="1.8"/><path d="M1061.5 284.5V317" stroke="#191714" stroke-width="1.3"/>
+<text x="178" y="239" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="700" font-style="italic" fill="#191714">mf</text>
+<path d="M679 235l120 -7M679 235l120 7" stroke="#191714" stroke-width="1.1" fill="none"/>
+
+<!-- playhead -->
+<g class="ph"><rect x="174" y="160" width="2" height="146" fill="#b3261e" opacity="0.75"/></g>
+
+<!-- foot -->
+<text x="60" y="396" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#6f685c">The melody is the name in the French musical cryptogram.</text>
+<text x="1150" y="396" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#6f685c" data-slot="footer" data-max="60">© 2026 Jane Doe. All rights reserved, all forks welcome.</text>
+</svg>

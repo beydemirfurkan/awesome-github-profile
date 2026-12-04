@@ -1,0 +1,98 @@
+{
+  "slug": "mission-patch",
+  "name": "Mission Patch",
+  "kind": "svg",
+  "difficulty": "Intermediate",
+  "blurb": "An embroidered mission patch, a name tape and your badges.",
+  "asset": "assets/ephemera/mission-patch.svg",
+  "picture": false,
+  "tags": [
+    "ephemera",
+    "embroidery",
+    "space",
+    "badge",
+    "self-hosted"
+  ],
+  "services": [],
+  "placeholders": [
+    {
+      "token": "name",
+      "where": "markdown",
+      "description": "Display name, in the image alt text",
+      "example": "Jane Doe"
+    },
+    {
+      "token": "brief",
+      "where": "markdown",
+      "description": "A short paragraph: the mission",
+      "example": "Ship the new build system without stopping anyone shipping anything else."
+    },
+    {
+      "token": "project_*_name",
+      "where": "markdown",
+      "description": "Project name, one per bullet (one–three)",
+      "example": "tidy-sql"
+    },
+    {
+      "token": "project_*_desc",
+      "where": "markdown",
+      "description": "One line on what it is",
+      "example": "a formatter people stopped arguing about"
+    },
+    {
+      "token": "website",
+      "where": "markdown",
+      "description": "Domain shown to the reader",
+      "example": "jane.dev"
+    },
+    {
+      "token": "website_url",
+      "where": "markdown",
+      "description": "Site URL with protocol",
+      "example": "https://jane.dev"
+    },
+    {
+      "token": "username",
+      "where": "markdown",
+      "description": "GitHub username",
+      "example": "janedoe"
+    },
+    {
+      "token": "mission",
+      "where": "asset",
+      "description": "Mission name over the top of the rim, upper-cased",
+      "example": "Mission: ship it"
+    },
+    {
+      "token": "commander",
+      "where": "asset",
+      "description": "Rank and name along the bottom of the rim, upper-cased",
+      "example": "Cdr. Jane Doe"
+    },
+    {
+      "token": "callsign",
+      "where": "asset",
+      "description": "Callsign in the middle of the patch, upper-cased",
+      "example": "JD-26"
+    },
+    {
+      "token": "name_tape",
+      "where": "asset",
+      "description": "Name tape — initial and surname, as a flight suit carries it, upper-cased",
+      "example": "J. Doe"
+    },
+    {
+      "token": "role",
+      "where": "asset",
+      "description": "Your role on the arched rocker, upper-cased",
+      "example": "Flight engineer"
+    },
+    {
+      "token": "skill_*",
+      "where": "asset",
+      "description": "Badge (one–four): a short code for a language or tool, up to four letters, upper-cased",
+      "example": "TS"
+    }
+  ],
+  "credits": []
+}

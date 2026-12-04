@@ -1,0 +1,92 @@
+{
+  "slug": "split-flap",
+  "name": "Split-Flap",
+  "kind": "svg",
+  "difficulty": "Intermediate",
+  "blurb": "A departures board. Your career, one flap per character.",
+  "asset": "assets/ephemera/split-flap.svg",
+  "picture": false,
+  "tags": [
+    "ephemera",
+    "split-flap",
+    "departures",
+    "timeline",
+    "self-hosted"
+  ],
+  "services": [],
+  "placeholders": [
+    {
+      "token": "name",
+      "where": "markdown",
+      "description": "Display name, in the image alt text",
+      "example": "Jane Doe"
+    },
+    {
+      "token": "about",
+      "where": "markdown",
+      "description": "A short paragraph under the board",
+      "example": "Twelve years of trains caught, one or two missed on purpose."
+    },
+    {
+      "token": "now",
+      "where": "markdown",
+      "description": "What you are working on right now",
+      "example": "Staff engineer at Acme, on the build system"
+    },
+    {
+      "token": "website",
+      "where": "markdown",
+      "description": "Domain shown to the reader",
+      "example": "jane.dev"
+    },
+    {
+      "token": "website_url",
+      "where": "markdown",
+      "description": "Site URL with protocol",
+      "example": "https://jane.dev"
+    },
+    {
+      "token": "username",
+      "where": "markdown",
+      "description": "GitHub username",
+      "example": "janedoe"
+    },
+    {
+      "token": "station",
+      "where": "asset",
+      "description": "Station name in the header — your name plus CENTRAL, TERMINAL, JUNCTION…, upper-cased",
+      "example": "Jane Doe Central"
+    },
+    {
+      "token": "tagline",
+      "where": "asset",
+      "description": "Small line beside the departures heading",
+      "example": "all services calling at open source"
+    },
+    {
+      "token": "row_*_time",
+      "where": "asset",
+      "description": "Year in each row, oldest first (one–five), four tiles",
+      "example": "2019"
+    },
+    {
+      "token": "row_*_dest",
+      "where": "asset",
+      "description": "Destination in each row — a company, a school, a role (one–five), upper-cased",
+      "example": "Acme Payments"
+    },
+    {
+      "token": "row_*_plat",
+      "where": "asset",
+      "description": "Platform in each row (one–five), three tiles",
+      "example": "B7"
+    },
+    {
+      "token": "row_*_remark",
+      "where": "asset",
+      "description": "Remark in each row (one–five): rows one–three are greyed as departed, four is the live one in yellow, upper-cased",
+      "example": "Departed"
+    }
+  ],
+  "credits": []
+}

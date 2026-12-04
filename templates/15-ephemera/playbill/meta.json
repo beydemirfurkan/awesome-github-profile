@@ -1,0 +1,86 @@
+{
+  "slug": "playbill",
+  "name": "Playbill",
+  "kind": "svg",
+  "difficulty": "Basic",
+  "blurb": "A Victorian wood-type theatre bill, starring you.",
+  "asset": "assets/ephemera/playbill.svg",
+  "picture": false,
+  "tags": [
+    "ephemera",
+    "letterpress",
+    "wood-type",
+    "typography",
+    "self-hosted"
+  ],
+  "services": [],
+  "placeholders": [
+    {
+      "token": "name",
+      "where": "markdown",
+      "description": "Display name — also the headline of the bill, upper-cased",
+      "example": "Jane Doe"
+    },
+    {
+      "token": "role",
+      "where": "markdown",
+      "description": "Your role — also the red line, upper-cased",
+      "example": "The Engineer"
+    },
+    {
+      "token": "about",
+      "where": "markdown",
+      "description": "A short paragraph",
+      "example": "Now in its ninth season, with an entirely new second act."
+    },
+    {
+      "token": "project_*_name",
+      "where": "markdown",
+      "description": "Project name, one per bullet (one–three)",
+      "example": "tidy-sql"
+    },
+    {
+      "token": "project_*_desc",
+      "where": "markdown",
+      "description": "One line on what it is",
+      "example": "a formatter people stopped arguing about"
+    },
+    {
+      "token": "website",
+      "where": "markdown",
+      "description": "Domain shown to the reader",
+      "example": "jane.dev"
+    },
+    {
+      "token": "website_url",
+      "where": "markdown",
+      "description": "Site URL with protocol",
+      "example": "https://jane.dev"
+    },
+    {
+      "token": "username",
+      "where": "markdown",
+      "description": "GitHub username",
+      "example": "janedoe"
+    },
+    {
+      "token": "venue",
+      "where": "asset",
+      "description": "The venue at the top — where you perform, upper-cased",
+      "example": "Theatre Royal, GitHub"
+    },
+    {
+      "token": "act_*",
+      "where": "asset",
+      "description": "A supporting act (one–three): a project, a tool, a collaborator, upper-cased",
+      "example": "tidy-sql"
+    },
+    {
+      "token": "small_print",
+      "where": "asset",
+      "description": "The line of small print at the foot",
+      "example": "Curtain at nine sharp. Admission, one star. No refunds on merged pull requests."
+    }
+  ],
+  "credits": []
+}

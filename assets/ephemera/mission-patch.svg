@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="Mission Patch — an embroidered mission patch with a name tape, a rocker and qualification badges">
+<title>Mission Patch</title>
+<desc>On dark twill, a round embroidered patch: a gold satin rim lettered with the mission name over the top and the commander's name along the bottom, a navy field of stars, the curve of the Earth, an orbit and a small craft travelling it. To the right, a hook-and-loop name tape, an arched rocker with the role, and four round qualification badges.</desc>
+<style>
+.tw{animation:mp-tw 3.2s ease-in-out infinite alternate}
+.tw2{animation:mp-tw 4.4s ease-in-out infinite alternate-reverse}
+@keyframes mp-tw{to{opacity:0.35}}
+@media (prefers-reduced-motion: reduce){.tw,.tw2{animation:none}.craft{display:none}}
+</style>
+<defs>
+<pattern id="mp-twill" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(-35)"><rect width="6" height="6" fill="#1a2130"/><rect width="6" height="2" fill="#202839"/></pattern>
+<pattern id="mp-rim" width="2.2" height="2.2" patternUnits="userSpaceOnUse" patternTransform="rotate(62)"><rect width="2.2" height="2.2" fill="#d6a12f"/><rect width="2.2" height="1" fill="#ecc153"/></pattern>
+<pattern id="mp-body" width="2.6" height="2.6" patternUnits="userSpaceOnUse" patternTransform="rotate(-20)"><rect width="2.6" height="2.6" fill="#14295a"/><rect width="2.6" height="1.2" fill="#1a3370"/></pattern>
+<pattern id="mp-sea" width="2.2" height="2.2" patternUnits="userSpaceOnUse" patternTransform="rotate(12)"><rect width="2.2" height="2.2" fill="#2b68b5"/><rect width="2.2" height="1" fill="#3a7cc8"/></pattern>
+<pattern id="mp-land" width="2.2" height="2.2" patternUnits="userSpaceOnUse" patternTransform="rotate(-48)"><rect width="2.2" height="2.2" fill="#3f8a4c"/><rect width="2.2" height="1" fill="#53a160"/></pattern>
+<pattern id="mp-tape" width="2.4" height="2.4" patternUnits="userSpaceOnUse" patternTransform="rotate(90)"><rect width="2.4" height="2.4" fill="#5d6140"/><rect width="2.4" height="1.1" fill="#686c49"/></pattern>
+<pattern id="mp-tan" width="1.8" height="1.8" patternUnits="userSpaceOnUse" patternTransform="rotate(0)"><rect width="1.8" height="1.8" fill="#e4d6a8"/><rect width="1.8" height="0.8" fill="#f3e9c6"/></pattern>
+<pattern id="mp-red" width="2.2" height="2.2" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><rect width="2.2" height="2.2" fill="#c9372b"/><rect width="2.2" height="1" fill="#dd4b3c"/></pattern>
+<pattern id="mp-white" width="1.8" height="1.8" patternUnits="userSpaceOnUse" patternTransform="rotate(-35)"><rect width="1.8" height="1.8" fill="#f1eee4"/><rect width="1.8" height="0.8" fill="#ffffff"/></pattern>
+<clipPath id="mp-field"><circle cx="300" cy="210" r="140"/></clipPath>
+<path id="mp-top" d="M158.3 164A149 149 0 0 1 441.7 164"/>
+<path id="mp-bottom" d="M144 266.8A166 166 0 0 0 456 266.8"/>
+<path id="mp-rockertext" d="M714.8 251.7A209 209 0 0 1 1005.2 251.7"/>
+<path id="mp-orbit" d="M188 228a112 34 -12 1 0 224 0a112 34 -12 1 0-224 0"/>
+<filter id="mp-loop" x="0" y="0" width="100%" height="100%">
+<feTurbulence type="fractalNoise" baseFrequency="1.4" numOctaves="1" seed="5"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.1  0 0 0 0 0.11  0 0 0 0 0.13  0 0 0 0.9 0"/>
+</filter>
+<filter id="mp-raise" x="-5%" y="-5%" width="110%" height="110%">
+<feDropShadow dx="0" dy="2" stdDeviation="2.4" flood-color="#000" flood-opacity="0.55"/>
+</filter>
+</defs>
+
+<rect width="1200" height="420" fill="url(#mp-twill)"/>
+
+<!-- the patch -->
+<g filter="url(#mp-raise)">
+<circle cx="300" cy="210" r="178" fill="url(#mp-rim)"/>
+<circle cx="300" cy="210" r="176" fill="none" stroke="#8d6a1c" stroke-width="2" stroke-dasharray="1.5 2"/>
+<circle cx="300" cy="210" r="140" fill="url(#mp-body)" stroke="#8d6a1c" stroke-width="2"/>
+</g>
+<g clip-path="url(#mp-field)">
+<g fill="url(#mp-white)" class="tw"><path d="M226 107.2L227.2 110.8L230.8 112L227.2 113.2L226 116.8L224.8 113.2L221.2 112L224.8 110.8Z"/><path d="M372 100L373 103L376 104L373 105L372 108L371 105L368 104L371 103Z"/><path d="M404 144.8L405.3 148.7L409.2 150L405.3 151.3L404 155.2L402.7 151.3L398.8 150L402.7 148.7Z"/><path d="M196 156.4L196.9 159.1L199.6 160L196.9 160.9L196 163.6L195.1 160.9L192.4 160L195.1 159.1Z"/><path d="M250 82.8L250.8 85.2L253.2 86L250.8 86.8L250 89.2L249.2 86.8L246.8 86L249.2 85.2Z"/><path d="M338 127.2L338.7 129.3L340.8 130L338.7 130.7L338 132.8L337.3 130.7L335.2 130L337.3 129.3Z"/><path d="M420 208.8L420.8 211.2L423.2 212L420.8 212.8L420 215.2L419.2 212.8L416.8 212L419.2 211.2Z"/><path d="M180 210L181 213L184 214L181 215L180 218L179 215L176 214L179 213Z"/></g>
+<circle cx="300" cy="460" r="190" fill="url(#mp-sea)"/>
+<path d="M150 330C180 300 230 296 262 312S300 300 330 290S410 300 450 330V400H150Z" fill="url(#mp-land)"/>
+<circle cx="300" cy="460" r="190" fill="none" stroke="#9fd0ff" stroke-width="3" opacity="0.7"/>
+<use href="#mp-orbit" fill="none" stroke="#f1eee4" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="300" y="184" text-anchor="middle" font-family="'Arial Black', 'Arial Bold', Gadget, Arial, sans-serif" font-size="40" fill="url(#mp-white)" stroke="#0d1d42" stroke-width="1" data-slot="callsign" data-max="7" data-case="upper">JD-26</text>
+<g class="craft">
+<path d="M-13 -4h16l9 4-9 4h-16l3-4Z" fill="url(#mp-white)"/><path d="M-6 -4l4-7h5l-3 7ZM-6 4l4 7h5l-3-7Z" fill="url(#mp-red)"/><path d="M-13 -3l-9 3 9 3Z" fill="#f4b33c"/>
+<animateMotion dur="11s" repeatCount="indefinite" rotate="auto"><mpath href="#mp-orbit"/></animateMotion>
+</g>
+</g>
+<g font-family="'Arial Black', 'Arial Bold', Gadget, Arial, sans-serif" font-size="21" letter-spacing="2" fill="#14295a">
+<text text-anchor="middle"><textPath href="#mp-top" startOffset="50%"><tspan data-slot="mission" data-max="18" data-case="upper">MISSION: SHIP IT</tspan></textPath></text>
+<text text-anchor="middle"><textPath href="#mp-bottom" startOffset="50%"><tspan data-slot="commander" data-max="18" data-case="upper">CDR. JANE DOE</tspan></textPath></text>
+</g>
+<g fill="url(#mp-red)" stroke="#8d6a1c" stroke-width="0.8">
+<circle cx="458.3" cy="225" r="6"/>
+<circle cx="141.7" cy="225" r="6"/>
+</g>
+
+<!-- name tape on its hook-and-loop -->
+<rect x="590" y="54" width="540" height="104" rx="10" fill="#0e131c" filter="url(#mp-loop)" opacity="0.7"/>
+<g filter="url(#mp-raise)">
+<rect x="602" y="64" width="516" height="84" rx="8" fill="url(#mp-tape)"/>
+<rect x="608" y="70" width="504" height="72" rx="5" fill="none" stroke="#3c3f28" stroke-width="2" stroke-dasharray="3 2.5"/>
+</g>
+<text x="860" y="125" text-anchor="middle" font-family="'Arial Black', 'Arial Bold', Gadget, Arial, sans-serif" font-size="48" letter-spacing="6" fill="url(#mp-tan)" stroke="#3c3f28" stroke-width="0.8" data-slot="name_tape" data-max="12" data-case="upper">J. DOE</text>
+
+<!-- rocker with the role -->
+<g filter="url(#mp-raise)">
+<path d="M696.1 232.2A236 236 0 0 1 1023.9 232.2L996.2 261A196 196 0 0 0 723.8 261Z" fill="url(#mp-tape)"/>
+</g>
+<path d="M696.1 232.2A236 236 0 0 1 1023.9 232.2L996.2 261A196 196 0 0 0 723.8 261Z" fill="none" stroke="#3c3f28" stroke-width="2" stroke-dasharray="3 2.5" transform="translate(0 0)"/>
+<text font-family="'Arial Black', 'Arial Bold', Gadget, Arial, sans-serif" font-size="20" letter-spacing="3" fill="url(#mp-tan)" text-anchor="middle"><textPath href="#mp-rockertext" startOffset="50%"><tspan data-slot="role" data-max="20" data-case="upper">FLIGHT ENGINEER</tspan></textPath></text>
+
+<!-- qualification badges -->
+<g filter="url(#mp-raise)"><circle cx="680" cy="330" r="44" fill="url(#mp-rim)"/><circle cx="680" cy="330" r="34" fill="url(#mp-body)" stroke="#8d6a1c" stroke-width="1.5"/></g>
+<text x="680" y="339" text-anchor="middle" font-family="'Arial Black', 'Arial Bold', Gadget, Arial, sans-serif" font-size="24" fill="url(#mp-white)" data-slot="skill_one" data-max="4" data-case="upper">RS</text>
+<circle cx="680" cy="300" r="2.4" fill="#f1eee4" class="tw"/>
+<g filter="url(#mp-raise)"><circle cx="800" cy="330" r="44" fill="url(#mp-rim)"/><circle cx="800" cy="330" r="34" fill="url(#mp-body)" stroke="#8d6a1c" stroke-width="1.5"/></g>
+<text x="800" y="339" text-anchor="middle" font-family="'Arial Black', 'Arial Bold', Gadget, Arial, sans-serif" font-size="24" fill="url(#mp-white)" data-slot="skill_two" data-max="4" data-case="upper">TS</text>
+<circle cx="800" cy="300" r="2.4" fill="#f1eee4" class="tw2"/>
+<g filter="url(#mp-raise)"><circle cx="920" cy="330" r="44" fill="url(#mp-rim)"/><circle cx="920" cy="330" r="34" fill="url(#mp-body)" stroke="#8d6a1c" stroke-width="1.5"/></g>
+<text x="920" y="339" text-anchor="middle" font-family="'Arial Black', 'Arial Bold', Gadget, Arial, sans-serif" font-size="24" fill="url(#mp-white)" data-slot="skill_three" data-max="4" data-case="upper">SQL</text>
+<circle cx="920" cy="300" r="2.4" fill="#f1eee4" class="tw"/>
+<g filter="url(#mp-raise)"><circle cx="1040" cy="330" r="44" fill="url(#mp-rim)"/><circle cx="1040" cy="330" r="34" fill="url(#mp-body)" stroke="#8d6a1c" stroke-width="1.5"/></g>
+<text x="1040" y="339" text-anchor="middle" font-family="'Arial Black', 'Arial Bold', Gadget, Arial, sans-serif" font-size="24" fill="url(#mp-white)" data-slot="skill_four" data-max="4" data-case="upper">K8S</text>
+<circle cx="1040" cy="300" r="2.4" fill="#f1eee4" class="tw2"/>
+</svg>

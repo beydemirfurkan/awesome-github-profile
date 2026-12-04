@@ -7,6 +7,7 @@
 // grouped by template, so a contributor can fix them in one pass.
 
 import { existsSync } from 'node:fs'
+import { pathToFileURL } from 'node:url'
 import { join } from 'node:path'
 import {
   ROOT, CANONICAL_VIEWBOX, SECTION_ORDER, REQUIRED_SECTIONS, KINDS, DIFFICULTIES,
@@ -152,6 +153,21 @@ for (const t of templates) {
     }
     if (!/\.\/assets\/[\w.-]+\.svg/.test(sample)) {
       fail(where, 'kind "svg" Copy block must reference its asset as ./assets/<file>.svg so fill knows where to write it')
+    }
+  }
+
+  // -- a generator must reproduce the committed asset -----------------------
+  // fill and the gallery re-render the SVG from the reader's values, so the
+  // file in assets/ has to be exactly what render() makes from the defaults.
+  if (t.generator) {
+    const path = join(ROOT, t.generator)
+    if (!existsSync(path)) fail(where, `generator does not exist: ${t.generator}`)
+    else {
+      const mod = await import(pathToFileURL(path).href)
+      if (typeof mod.render !== 'function') fail(where, `${t.generator} does not export render(values)`)
+      else if (t.asset && existsSync(join(ROOT, t.asset)) && mod.render({}) !== read(join(ROOT, t.asset))) {
+        fail(where, `${t.asset} is not what ${t.generator} renders — run \`node ${t.generator}\``)
+      }
     }
   }
 

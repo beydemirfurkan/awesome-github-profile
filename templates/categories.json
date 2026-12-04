@@ -149,5 +149,19 @@
       "star-atlas",
       "contour-map"
     ]
+  },
+  {
+    "id": "15-ephemera",
+    "dir": "ephemera",
+    "title": "Ephemera",
+    "tagline": "Things printed, stitched or flipped for a moment and kept for decades: a departures board, a weather chart, a sampler, a playbill, a mission patch, a score.",
+    "templates": [
+      "split-flap",
+      "weather-chart",
+      "cross-stitch",
+      "playbill",
+      "mission-patch",
+      "sheet-music"
+    ]
   }
 ]

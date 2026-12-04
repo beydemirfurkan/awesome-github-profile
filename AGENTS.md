@@ -27,6 +27,8 @@ README or push.
 - `npm run check` must pass. It is what CI runs.
 - Every personal line in an `svg` template's asset carries `data-slot` / `data-max` / `data-case`.
   Measure `data-max` with `npm run fit -- <slug>`; see CONTRIBUTING.md → *Slots*.
+- A `generator` in meta.json is a pure module exporting `render(values)`; fill and the gallery
+  re-render the SVG with it, and check requires the asset to equal `render({})`.
 - An asset with a script in `generators/` is computed. Change the generator and rerun it, then
   `npm run fit -- <slug>`; never hand-edit its paths.
 - `scripts/fill-core.mjs` and `scripts/zip.mjs` are pure (no fs, no DOM) on purpose: the gallery

@@ -17,6 +17,7 @@
 // edits an SVG and breaks a design they cannot see.
 
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs'
+import { pathToFileURL } from 'node:url'
 import { dirname, join, resolve } from 'node:path'
 import { ROOT, read, section, copySample, loadTemplates } from './lib.mjs'
 import { collectFields, skeletonOf, assetTarget, fillSvg, fillText, charLength } from './fill-core.mjs'
@@ -109,7 +110,7 @@ function schema(slug) {
   })
 }
 
-function fill(slug) {
+async function fill(slug) {
   const t = find(slug)
   const dataArg = option('--data')
   const outDir = option('--out')
@@ -130,6 +131,14 @@ function fill(slug) {
 
   const p = plan(t)
   const known = new Set(fields(t, p).map((f) => f.token))
+  // A template with a generator computes part of its artwork from the
+  // reader's values (the sheet-music melody spells their name), so the SVG is
+  // re-rendered first and its text slots filled after.
+  if (t.generator) {
+    const { render } = await import(pathToFileURL(join(ROOT, t.generator)).href)
+    const asset = p.files.find((file) => file.svg)
+    asset.svg = render(values)
+  }
   const errors = []
   const results = []
   for (const file of p.files) {
@@ -164,5 +173,5 @@ function fill(slug) {
 const [cmd, slug] = args
 if (cmd === 'list') list()
 else if (cmd === 'schema' && slug) schema(slug)
-else if (cmd === 'fill' && slug) fill(slug)
+else if (cmd === 'fill' && slug) await fill(slug)
 else { process.stderr.write(USAGE + '\n'); process.exit(cmd ? 1 : 0) }

@@ -11,6 +11,7 @@
   },
   "files": [
     "scripts/",
+    "generators/",
     "templates/",
     "assets/**/*.svg",
     "workflows/",

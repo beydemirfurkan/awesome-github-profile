@@ -1,6 +1,6 @@
 # Awesome GitHub Profile
 
-> 38 design-led GitHub profile README templates across 14 categories. Every template can be filled in by an agent: a zero-dependency CLI writes the files and holds each line of text to what the design can fit.
+> 44 design-led GitHub profile README templates across 15 categories. Every template can be filled in by an agent: a zero-dependency CLI writes the files and holds each line of text to what the design can fit.
 
 Gallery: https://beydemirfurkan.github.io/awesome-github-profile/
 Repository: https://github.com/beydemirfurkan/awesome-github-profile
@@ -100,3 +100,12 @@ You need Node 18+, git and the GitHub CLI (`gh`, signed in) on the user's machin
 - [Oscilloscope](https://beydemirfurkan.github.io/awesome-github-profile/assets/found-objects/oscilloscope.svg): `oscilloscope` — svg, advanced. An amber trace that morphs from sine to square to pulse.
 - [Star Atlas](https://beydemirfurkan.github.io/awesome-github-profile/assets/found-objects/star-atlas.svg): `star-atlas` — svg, intermediate. A celestial chart where your projects form the constellation.
 - [Contour Map](https://beydemirfurkan.github.io/awesome-github-profile/assets/found-objects/contour-map.svg): `contour-map` — svg, advanced. A survey sheet. Real contour lines, and a red trail to the summit.
+
+### Ephemera
+
+- [Split-Flap](https://beydemirfurkan.github.io/awesome-github-profile/assets/ephemera/split-flap.svg): `split-flap` — svg, intermediate. A departures board. Your career, one flap per character.
+- [Weather Chart](https://beydemirfurkan.github.io/awesome-github-profile/assets/ephemera/weather-chart.svg): `weather-chart` — svg, advanced. A synoptic chart. Your highs and lows, named.
+- [Cross-Stitch](https://beydemirfurkan.github.io/awesome-github-profile/assets/ephemera/cross-stitch.svg): `cross-stitch` — svg, intermediate. An embroidered sampler. Your motto, worked in crosses.
+- [Playbill](https://beydemirfurkan.github.io/awesome-github-profile/assets/ephemera/playbill.svg): `playbill` — svg, basic. A Victorian wood-type theatre bill, starring you.
+- [Mission Patch](https://beydemirfurkan.github.io/awesome-github-profile/assets/ephemera/mission-patch.svg): `mission-patch` — svg, intermediate. An embroidered mission patch, a name tape and your badges.
+- [Sheet Music](https://beydemirfurkan.github.io/awesome-github-profile/assets/ephemera/sheet-music.svg): `sheet-music` — svg, advanced. An engraved score whose melody spells your name.

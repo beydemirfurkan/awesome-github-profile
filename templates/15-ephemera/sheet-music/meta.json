@@ -1,0 +1,99 @@
+{
+  "slug": "sheet-music",
+  "name": "Sheet Music",
+  "kind": "svg",
+  "difficulty": "Advanced",
+  "blurb": "An engraved score whose melody spells your name.",
+  "asset": "assets/ephemera/sheet-music.svg",
+  "picture": false,
+  "tags": [
+    "ephemera",
+    "music",
+    "notation",
+    "generative",
+    "self-hosted"
+  ],
+  "services": [],
+  "generator": "generators/sheet-music.mjs",
+  "placeholders": [
+    {
+      "token": "name",
+      "where": "markdown",
+      "description": "Display name — the composer, and the letters the melody spells",
+      "example": "Jane Doe"
+    },
+    {
+      "token": "title",
+      "where": "markdown",
+      "description": "The work's title — also the heading of the score",
+      "example": "Opus 12 in C major"
+    },
+    {
+      "token": "programme_notes",
+      "where": "markdown",
+      "description": "A paragraph, as a concert programme would describe the piece",
+      "example": "A short work in four bars, built entirely from its composer's name, and still in development."
+    },
+    {
+      "token": "project_*_name",
+      "where": "markdown",
+      "description": "Project name, one per bullet (one–three)",
+      "example": "tidy-sql"
+    },
+    {
+      "token": "project_*_desc",
+      "where": "markdown",
+      "description": "One line on what it is",
+      "example": "a formatter people stopped arguing about"
+    },
+    {
+      "token": "website",
+      "where": "markdown",
+      "description": "Domain shown to the reader",
+      "example": "jane.dev"
+    },
+    {
+      "token": "website_url",
+      "where": "markdown",
+      "description": "Site URL with protocol",
+      "example": "https://jane.dev"
+    },
+    {
+      "token": "username",
+      "where": "markdown",
+      "description": "GitHub username",
+      "example": "janedoe"
+    },
+    {
+      "token": "dedication",
+      "where": "asset",
+      "description": "Italic dedication at the top left",
+      "example": "for everyone who reviewed my code"
+    },
+    {
+      "token": "subtitle",
+      "where": "asset",
+      "description": "Line under the title — the instrumentation, upper-cased",
+      "example": "for keyboard and coffee"
+    },
+    {
+      "token": "tempo",
+      "where": "asset",
+      "description": "Tempo marking above the first bar, in Italian",
+      "example": "Allegro, ma non troppo"
+    },
+    {
+      "token": "composer_note",
+      "where": "asset",
+      "description": "Italic line under your name",
+      "example": "b. 2016, still writing"
+    },
+    {
+      "token": "footer",
+      "where": "asset",
+      "description": "Copyright line at the foot",
+      "example": "© 2026 Jane Doe. All rights reserved, all forks welcome."
+    }
+  ],
+  "credits": []
+}

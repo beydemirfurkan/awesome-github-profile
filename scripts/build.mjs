@@ -254,6 +254,7 @@ const site = {
     href: t.href,
     picture: !!t.picture,
     services: t.services,
+    generator: t.generator ?? null,
     placeholders: (() => {
       const fits = fitsBySpec(t)
       return t.placeholders.map((p) => (fits.has(p.token) ? { ...p, fits: `${fits.get(p.token)} chars` } : p))
