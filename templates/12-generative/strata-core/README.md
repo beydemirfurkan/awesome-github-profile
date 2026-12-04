@@ -39,6 +39,11 @@ Each bed gets its own `feTurbulence` at a different base frequency, so the grain
 
 ## Copy & Customize
 
+<!-- BEGIN:agent -->
+> **Or let an agent fill it in.** Paste into Claude Code, Cursor or Codex: *"Set up the Strata Core template from https://beydemirfurkan.github.io/awesome-github-profile/llms.txt in my GitHub profile repo."*  
+> By hand: `npx github:beydemirfurkan/awesome-github-profile schema strata-core` lists the fields; `npx github:beydemirfurkan/awesome-github-profile fill strata-core --data me.json --out .` writes the files, holding every line to what the layout fits.
+<!-- END:agent -->
+
 ```markdown
 <p align="center">
   <img src="./assets/strata-core.svg" alt="{{name}} — six years, by thickness" width="100%" />
@@ -59,16 +64,18 @@ Each bed gets its own `feTurbulence` at a different base frequency, so the grain
 ## Placeholders
 
 <!-- BEGIN:placeholders -->
-| Token | Replace it | Description | Example |
-|-------|------------|-------------|---------|
-| `{{name}}` | in the block below | Display name — also set in the SVG | `Jane Doe` |
-| `{{year_*}}` | inside the SVG | The six year labels and their commit counts | `2026 · 1,842 commits` |
-| `{{log_paragraph}}` | in the block below | What the years actually contained | `Two quiet years, then a design system.` |
-| `{{project_*_name}}` | in the block below | Project name, one per bullet | `acme design system` |
-| `{{project_*_desc}}` | in the block below | One line on what it is | `tokens shipped to 14 teams` |
-| `{{website}}` | in the block below | Domain shown to the reader | `jane.dev` |
-| `{{website_url}}` | in the block below | Site URL with protocol | `https://jane.dev` |
-| `{{twitter}}` | in the block below | Twitter/X handle, no @ | `janedoe` |
+| Token | Replace it | Description | Example | Fits |
+|-------|------------|-------------|---------|------|
+| `{{name}}` | in the block below | Display name — also in the SVG caption (set in caps) | `Jane Doe` | 40 chars |
+| `{{year_*}}` | inside the SVG | Year label of each bed, newest first (year_one … year_six). Labels only: bed thickness is drawn from the sample data and is NOT recomputed | `2026` | 9 chars |
+| `{{year_*_commits}}` | inside the SVG | Commit count printed under each year label, as you want it shown | `1,842` | 9 chars |
+| `{{commit_total}}` | inside the SVG | Total commits, top right before "TOTAL" (text only — the beds are not rescaled) | `6,722` | 9 chars |
+| `{{log_paragraph}}` | in the block below | What the years actually contained | `Two quiet years, then a design system.` | — |
+| `{{project_*_name}}` | in the block below | Project name, one per bullet | `acme design system` | — |
+| `{{project_*_desc}}` | in the block below | One line on what it is | `tokens shipped to 14 teams` | — |
+| `{{website}}` | in the block below | Domain shown to the reader — also bottom right of the SVG | `jane.dev` | 24 chars |
+| `{{website_url}}` | in the block below | Site URL with protocol | `https://jane.dev` | — |
+| `{{twitter}}` | in the block below | Twitter/X handle, no @ | `janedoe` | — |
 <!-- END:placeholders -->
 
 ## Customization Tips

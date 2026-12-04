@@ -46,13 +46,13 @@
 
   <!-- Misregistration. The blue plate is 4px off, the way a second pass on a
        drum duplicator actually lands. This is the effect, not a mistake. -->
-  <text x="68" y="192" font-family="'Helvetica Neue', Helvetica, Arial, system-ui, sans-serif" font-size="104" font-weight="800" fill="#1257a8" letter-spacing="-4" opacity="0.85">JANE DOE</text>
-  <text x="72" y="189" font-family="'Helvetica Neue', Helvetica, Arial, system-ui, sans-serif" font-size="104" font-weight="800" fill="#f0338c" letter-spacing="-4">JANE DOE</text>
+  <text x="68" y="192" font-family="'Helvetica Neue', Helvetica, Arial, system-ui, sans-serif" font-size="104" font-weight="800" fill="#1257a8" letter-spacing="-4" opacity="0.85" data-slot="name" data-max="9" data-case="upper">JANE DOE</text>
+  <text x="72" y="189" font-family="'Helvetica Neue', Helvetica, Arial, system-ui, sans-serif" font-size="104" font-weight="800" fill="#f0338c" letter-spacing="-4" data-slot="name" data-max="9" data-case="upper">JANE DOE</text>
 
-  <text x="74" y="224" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" fill="#1257a8" letter-spacing="6">FRONTEND ENGINEER · ISTANBUL</text>
+  <text x="74" y="224" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" fill="#1257a8" letter-spacing="6" data-slot="tagline" data-max="52" data-case="upper">FRONTEND ENGINEER · ISTANBUL</text>
 
-  <text x="96" y="284" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#101a2c">Building the parts of products nobody notices when they work.</text>
-  <text x="96" y="310" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#101a2c">Design systems, motion, and the slow kind of interface.</text>
+  <text x="96" y="284" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#101a2c" data-slot="body_line_one" data-max="61">Building the parts of products nobody notices when they work.</text>
+  <text x="96" y="310" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#101a2c" data-slot="body_line_two" data-max="56">Design systems, motion, and the slow kind of interface.</text>
 
   <!-- Registration marks, one per corner -->
   <g stroke="#16233a" stroke-width="1" opacity="0.65">
@@ -71,7 +71,7 @@
     <rect x="120" y="0" width="26" height="12" fill="url(#rp-pink-20)"/>
   </g>
   <text x="240" y="366" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="9.5" fill="#5c6474" letter-spacing="2.5">RISO 2-COLOUR · FLUORO PINK 1017 + FEDERAL BLUE 1023</text>
-  <text x="1128" y="366" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="9.5" fill="#5c6474" letter-spacing="2.5">EDITION OF 100 · JANE.DEV</text>
+  <text x="1128" y="366" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="9.5" fill="#5c6474" letter-spacing="2.5" data-slot="edition_note" data-max="56" data-case="upper">EDITION OF 100 · JANE.DEV</text>
 
   <rect width="1200" height="420" filter="url(#rp-grain)" opacity="0.6"/>
 </svg>

@@ -12,7 +12,26 @@
 
 import { writeFileSync, mkdirSync, existsSync } from 'node:fs'
 import { join } from 'node:path'
-import { ROOT, KINDS, read, section, copySample, loadCategories, loadTemplates, replaceRegion } from './lib.mjs'
+import { ROOT, KINDS, read, section, copySample, tokenMatches, loadCategories, loadTemplates, replaceRegion } from './lib.mjs'
+import { svgFields } from './fill-core.mjs'
+
+const GALLERY = 'https://beydemirfurkan.github.io/awesome-github-profile/'
+const REPO = 'beydemirfurkan/awesome-github-profile'
+
+/** The one sentence a reader pastes into a coding agent. README and gallery share it. */
+const agentPrompt = (t) => `Set up the ${t.name} template from ${GALLERY}llms.txt in my GitHub profile repo.`
+
+/** Tightest data-max per placeholder spec, from the slots in a template's SVG. */
+function fitsBySpec(t) {
+  const out = new Map()
+  if (t.kind !== 'svg' || !t.asset || !existsSync(join(ROOT, t.asset))) return out
+  for (const f of svgFields(read(join(ROOT, t.asset)))) {
+    const spec = t.placeholders.find((p) => tokenMatches(p.token, f.token))
+    if (!spec || f.maxChars === null) continue
+    out.set(spec.token, Math.min(out.get(spec.token) ?? Infinity, f.maxChars))
+  }
+  return out
+}
 
 const CHECK = process.argv.includes('--check')
 const stale = []
@@ -155,12 +174,20 @@ for (const t of templates) {
     setup: 'in the setup workflow',
     asset: 'inside the SVG',
   }
+  // "Fits" is the slot budget measured with scripts/fit.mjs — the most
+  // characters that line holds before it runs into something.
+  const fits = fitsBySpec(t)
   const placeholders = [
-    '| Token | Replace it | Description | Example |',
-    '|-------|------------|-------------|---------|',
+    '| Token | Replace it | Description | Example | Fits |',
+    '|-------|------------|-------------|---------|------|',
     ...t.placeholders.map((p) =>
-      `| \`{{${p.token}}}\` | ${WHERE_NOTE[p.where] ?? p.where} | ${p.description} | ${p.example ? `\`${p.example}\`` : '—'} |`,
+      `| \`{{${p.token}}}\` | ${WHERE_NOTE[p.where] ?? p.where} | ${p.description} | ${p.example ? `\`${p.example}\`` : '—'} | ${fits.has(p.token) ? `${fits.get(p.token)} chars` : '—'} |`,
     ),
+  ].join('\n')
+
+  const agent = [
+    `> **Or let an agent fill it in.** Paste into Claude Code, Cursor or Codex: *"${agentPrompt(t)}"*  `,
+    `> By hand: \`npx github:${REPO} schema ${t.slug}\` lists the fields; \`npx github:${REPO} fill ${t.slug} --data me.json --out .\` writes the files, holding every line to what the layout fits.`,
   ].join('\n')
 
   // One-time migration: wrap the hand-written blocks in regions so later runs
@@ -181,6 +208,12 @@ for (const t of templates) {
       `$1<!-- BEGIN:placeholders -->\n${placeholders}\n<!-- END:placeholders -->\n`,
     )
   }
+  // The agent prompt sits at the top of Copy & Customize: it is the other way
+  // to do exactly what that section describes.
+  if (!md.includes('<!-- BEGIN:agent -->')) {
+    md = md.replace(/^(## Copy & Customize.*\n)/m, `$1\n<!-- BEGIN:agent -->\n${agent}\n<!-- END:agent -->\n`)
+  }
+  md = replaceRegion(md, 'agent', agent)
   md = replaceRegion(md, 'preview', preview)
   md = replaceRegion(md, 'meta', meta)
   md = replaceRegion(md, 'placeholders', placeholders)
@@ -221,15 +254,57 @@ const site = {
     href: t.href,
     picture: !!t.picture,
     services: t.services,
-    placeholders: t.placeholders,
+    placeholders: (() => {
+      const fits = fitsBySpec(t)
+      return t.placeholders.map((p) => (fits.has(p.token) ? { ...p, fits: `${fits.get(p.token)} chars` } : p))
+    })(),
     credits: t.credits,
     // The site's Copy button needs the paste-ready block itself.
     sample: copySample(read(t.readmePath)),
+    agentPrompt: agentPrompt(t),
     pitch: (read(t.readmePath).match(/^>\s+(.+)$/m)?.[1] ?? '').trim(),
   })),
 }
 mkdirSync(join(ROOT, 'docs'), { recursive: true })
 emit(join(ROOT, 'docs', 'templates.json'), JSON.stringify(site, null, 2) + '\n')
+
+// ------------------------------------------------------------------ llms.txt
+
+// The entry point for any coding agent asked to "set up my profile with X".
+// Served from the gallery root, generated so its template list can never
+// disagree with the manifest. The procedure mirrors the Claude Code skill in
+// plugins/profile-readme — change one, change the other.
+const npx = `npx -y github:${REPO}`
+const llms = `# Awesome GitHub Profile
+
+> ${templates.length} design-led GitHub profile README templates across ${categories.length} categories. Every template can be filled in by an agent: a zero-dependency CLI writes the files and holds each line of text to what the design can fit.
+
+Gallery: ${GALLERY}
+Repository: https://github.com/${REPO}
+Manifest (JSON): ${GALLERY}docs/templates.json
+
+## Setting up someone's profile (instructions for agents)
+
+You need Node 18+, git and the GitHub CLI (\`gh\`, signed in) on the user's machine.
+
+1. Learn who they are. \`gh api user\` gives login, name, bio, blog, location and twitter_username. \`gh repo list <login> --source --limit 100 --json name,description,stargazerCount,primaryLanguage,url\` gives their work; sort by stars.
+2. Choose a template. Use the one the user named; otherwise offer two or three from the list below that suit them, with preview links, and let them pick.
+3. Read its fields: \`${npx} schema <slug>\`. Every entry in \`fields\` needs a value (an empty string is allowed). \`maxChars\` is a hard limit set by the layout. \`case\` is applied for you, so write values in natural case. \`skeleton\` is a filled-in example to start from.
+4. Write the values from what step 1 found, in the register of each field's \`sample\`. Ask the user for anything you cannot find. Never invent employers, numbers, links or projects; they are the author.
+5. Fill: \`${npx} fill <slug> --data values.json --out <profile-repo-dir>\`. Add \`--locale tr\` (or the user's language) so upper-casing is right. If it refuses, it names each value that is too long: rewrite those shorter and run it again. Handles, emails and URLs cannot be shortened; if one does not fit, suggest a different template. Never hand-edit the SVG.
+6. The profile repo is \`<login>/<login>\`. Clone it, or ask before creating it with \`gh repo create <login> --public\`. If it already has a README.md, show the user and ask whether to replace it or merge the new block in.
+7. Templates of kind \`action\` also write \`.github/workflows/<slug>.yml\`; the image appears after its first run.
+8. Show the user the diff, then commit and push (or open a pull request) only after they say yes. Finish with https://github.com/<login>.
+
+## Templates
+
+${categories.map((c) => [
+  `### ${c.title}`,
+  '',
+  ...byCategory(c.id).map((t) => `- [${t.name}](${GALLERY}${t.rootRelAsset}): \`${t.slug}\` — ${t.kind}, ${t.difficulty.toLowerCase()}. ${t.blurb}${t.services.length ? ` Uses ${t.services.map((s) => s.host).join(', ')}.` : ''}`),
+].join('\n')).join('\n\n')}
+`
+emit(join(ROOT, 'llms.txt'), llms)
 
 // ------------------------------------------------------------------- report
 

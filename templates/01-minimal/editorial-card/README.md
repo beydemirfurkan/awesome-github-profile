@@ -21,6 +21,11 @@ Works identically in light and dark themes because it relies on GitHub's default
 
 ## Copy & Customize
 
+<!-- BEGIN:agent -->
+> **Or let an agent fill it in.** Paste into Claude Code, Cursor or Codex: *"Set up the Editorial Card template from https://beydemirfurkan.github.io/awesome-github-profile/llms.txt in my GitHub profile repo."*  
+> By hand: `npx github:beydemirfurkan/awesome-github-profile schema editorial-card` lists the fields; `npx github:beydemirfurkan/awesome-github-profile fill editorial-card --data me.json --out .` writes the files, holding every line to what the layout fits.
+<!-- END:agent -->
+
 ```markdown
 # {{name}}
 
@@ -47,17 +52,17 @@ Works identically in light and dark themes because it relies on GitHub's default
 ## Placeholders
 
 <!-- BEGIN:placeholders -->
-| Token | Replace it | Description | Example |
-|-------|------------|-------------|---------|
-| `{{name}}` | in the block below | Display name | `Jane Doe` |
-| `{{tagline}}` | in the block below | One-liner under the name (italic) | `Frontend engineer who writes essays in code` |
-| `{{currently_line}}` | in the block below | What you're working on right now | `Building the design system at Acme.` |
-| `{{website}}` | in the block below | Site domain shown to the reader | `jane.dev` |
-| `{{website_url}}` | in the block below | Site URL with protocol | `https://jane.dev` |
-| `{{twitter}}` | in the block below | Twitter/X handle, no @ | `janedoe` |
-| `{{linkedin}}` | in the block below | LinkedIn slug | `janedoe` |
-| `{{project_*_name}}` | in the block below | nth project name | `acme design system` |
-| `{{project_*_desc}}` | in the block below | n-sentence description | `A token-driven UI kit shipped to 14 teams.` |
+| Token | Replace it | Description | Example | Fits |
+|-------|------------|-------------|---------|------|
+| `{{name}}` | in the block below | Display name | `Jane Doe` | — |
+| `{{tagline}}` | in the block below | One-liner under the name (italic) | `Frontend engineer who writes essays in code` | — |
+| `{{currently_line}}` | in the block below | What you're working on right now | `Building the design system at Acme.` | — |
+| `{{website}}` | in the block below | Site domain shown to the reader | `jane.dev` | — |
+| `{{website_url}}` | in the block below | Site URL with protocol | `https://jane.dev` | — |
+| `{{twitter}}` | in the block below | Twitter/X handle, no @ | `janedoe` | — |
+| `{{linkedin}}` | in the block below | LinkedIn slug | `janedoe` | — |
+| `{{project_*_name}}` | in the block below | nth project name | `acme design system` | — |
+| `{{project_*_desc}}` | in the block below | n-sentence description | `A token-driven UI kit shipped to 14 teams.` | — |
 <!-- END:placeholders -->
 
 ## Customization Tips

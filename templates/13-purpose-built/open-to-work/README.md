@@ -41,6 +41,11 @@ The status pill pulses. It is the one animated element, because it is the one pi
 
 ## Copy & Customize
 
+<!-- BEGIN:agent -->
+> **Or let an agent fill it in.** Paste into Claude Code, Cursor or Codex: *"Set up the Open to Work template from https://beydemirfurkan.github.io/awesome-github-profile/llms.txt in my GitHub profile repo."*  
+> By hand: `npx github:beydemirfurkan/awesome-github-profile schema open-to-work` lists the fields; `npx github:beydemirfurkan/awesome-github-profile fill open-to-work --data me.json --out .` writes the files, holding every line to what the layout fits.
+<!-- END:agent -->
+
 ```markdown
 <p align="center">
   <img src="./assets/open-to-work.svg" alt="{{name}} — open to work" width="100%" />
@@ -62,20 +67,21 @@ The status pill pulses. It is the one animated element, because it is the one pi
 ## Placeholders
 
 <!-- BEGIN:placeholders -->
-| Token | Replace it | Description | Example |
-|-------|------------|-------------|---------|
-| `{{name}}` | in the block below | Display name — also set on the card | `Jane Doe` |
-| `{{role_line}}` | inside the SVG | Role and specialisms under your name | `Senior frontend engineer` |
-| `{{looking_for_*}}` | inside the SVG | The three things you want | `Product teams that own a surface` |
-| `{{not_looking_for_*}}` | inside the SVG | The three things you do not | `Relocation, or on-site five days` |
-| `{{fact_*}}` | inside the SVG | Availability, timezone, type, notice | `UTC+3` |
-| `{{recent_paragraph}}` | in the block below | What you have been working on | `Two years on one design system.` |
-| `{{email}}` | in the block below | Contact address | `hello@jane.dev` |
-| `{{project_*_name}}` | in the block below | Project name, one per bullet | `acme design system` |
-| `{{project_*_desc}}` | in the block below | One line on what it is | `tokens shipped to 14 teams` |
-| `{{website}}` | in the block below | Domain shown to the reader | `jane.dev` |
-| `{{website_url}}` | in the block below | Site URL with protocol | `https://jane.dev` |
-| `{{twitter}}` | in the block below | Twitter/X handle, no @ | `janedoe` |
+| Token | Replace it | Description | Example | Fits |
+|-------|------------|-------------|---------|------|
+| `{{name}}` | in the block below | Display name — also set on the card | `Jane Doe` | 37 chars |
+| `{{role_line}}` | inside the SVG | Role and specialisms under your name | `Senior frontend engineer` | 108 chars |
+| `{{looking_for_*}}` | inside the SVG | The three things you want (looking_for_one … looking_for_three) | `Product teams that own a surface` | 66 chars |
+| `{{not_looking_for_*}}` | inside the SVG | The three things you do not (not_looking_for_one … not_looking_for_three) | `Relocation, or on-site five days` | 54 chars |
+| `{{fact_*}}` | inside the SVG | The facts strip: fact_available, fact_timezone, fact_type, fact_notice | `UTC+3` | 16 chars |
+| `{{updated}}` | inside the SVG | Month the card was last updated, top right (set in caps) | `September 2026` | 24 chars |
+| `{{recent_paragraph}}` | in the block below | What you have been working on | `Two years on one design system.` | — |
+| `{{email}}` | in the block below | Contact address — also on the card's button | `hello@jane.dev` | 24 chars |
+| `{{project_*_name}}` | in the block below | Project name, one per bullet | `acme design system` | — |
+| `{{project_*_desc}}` | in the block below | One line on what it is | `tokens shipped to 14 teams` | — |
+| `{{website}}` | in the block below | Domain shown to the reader | `jane.dev` | — |
+| `{{website_url}}` | in the block below | Site URL with protocol | `https://jane.dev` | — |
+| `{{twitter}}` | in the block below | Twitter/X handle, no @ | `janedoe` | — |
 <!-- END:placeholders -->
 
 ## Customization Tips

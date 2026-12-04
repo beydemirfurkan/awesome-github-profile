@@ -37,6 +37,11 @@ Two rules:
 
 ## Copy & Customize
 
+<!-- BEGIN:agent -->
+> **Or let an agent fill it in.** Paste into Claude Code, Cursor or Codex: *"Set up the Collapsible Projects template from https://beydemirfurkan.github.io/awesome-github-profile/llms.txt in my GitHub profile repo."*  
+> By hand: `npx github:beydemirfurkan/awesome-github-profile schema collapsible-projects` lists the fields; `npx github:beydemirfurkan/awesome-github-profile fill collapsible-projects --data me.json --out .` writes the files, holding every line to what the layout fits.
+<!-- END:agent -->
+
 ```markdown
 ## Projects
 
@@ -83,17 +88,17 @@ Two rules:
 ## Placeholders
 
 <!-- BEGIN:placeholders -->
-| Token | Replace it | Description | Example |
-|-------|------------|-------------|---------|
-| `{{project_*_name}}` | in the block below | Project title | `acme design system` |
-| `{{project_*_tags}}` | in the block below | Short tag string | `typescript · react` |
-| `{{project_*_description}}` | in the block below | 1–2 sentences | `A token-driven UI kit shipped to 14 teams.` |
-| `{{project_*_stack}}` | in the block below | Detailed stack | `TypeScript, React, Vanilla Extract, Storybook` |
-| `{{project_*_repo_short}}` | in the block below | Repo display label | `jane/acme-ds` |
-| `{{project_*_repo_url}}` | in the block below | Repo URL | `https://github.com/jane/acme-ds` |
-| `{{archive_*_name}}` | in the block below | Archive entry title | `the type observatory` |
-| `{{archive_*_url}}` | in the block below | URL | `https://typeobservatory.dev` |
-| `{{archive_*_desc}}` | in the block below | Description | `webgl variable-font experiments, 2023` |
+| Token | Replace it | Description | Example | Fits |
+|-------|------------|-------------|---------|------|
+| `{{project_*_name}}` | in the block below | Project title | `acme design system` | — |
+| `{{project_*_tags}}` | in the block below | Short tag string | `typescript · react` | — |
+| `{{project_*_description}}` | in the block below | 1–2 sentences | `A token-driven UI kit shipped to 14 teams.` | — |
+| `{{project_*_stack}}` | in the block below | Detailed stack | `TypeScript, React, Vanilla Extract, Storybook` | — |
+| `{{project_*_repo_short}}` | in the block below | Repo display label | `jane/acme-ds` | — |
+| `{{project_*_repo_url}}` | in the block below | Repo URL | `https://github.com/jane/acme-ds` | — |
+| `{{archive_*_name}}` | in the block below | Archive entry title | `the type observatory` | — |
+| `{{archive_*_url}}` | in the block below | URL | `https://typeobservatory.dev` | — |
+| `{{archive_*_desc}}` | in the block below | Description | `webgl variable-font experiments, 2023` | — |
 <!-- END:placeholders -->
 
 ## Customization Tips

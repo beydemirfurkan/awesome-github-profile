@@ -18,20 +18,20 @@
     {
       "token": "name",
       "where": "markdown",
-      "description": "Display name",
-      "example": "JANE DOE"
+      "description": "Display name — also set, upper-cased, in both headline layers of the SVG",
+      "example": "Jane Doe"
     },
     {
       "token": "tagline",
       "where": "markdown",
-      "description": "Role line",
-      "example": "FRONTEND · MOTION · WEBGL"
+      "description": "Role line — also set, upper-cased, under the SVG headline",
+      "example": "Frontend · Motion · WebGL"
     },
     {
       "token": "tags_*",
       "where": "asset",
-      "description": "Four chip labels",
-      "example": "react, typescript, webgl, motion"
+      "description": "Chip labels, one per chip: tags_one … tags_four",
+      "example": "react"
     },
     {
       "token": "bio_paragraph",

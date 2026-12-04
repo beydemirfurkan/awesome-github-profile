@@ -98,6 +98,22 @@ assets/<category-dir>/<template-slug>.svg   # the 1200×420 gallery + hero asset
 
 Content tokens are per-template and live here — there is no global list to squeeze into. Reuse the common spellings when they fit (`name`, `tagline`, `username`, `website`, `website_url`, `twitter`, `linkedin`, `email`, `accent`) so readers who switch templates keep their muscle memory.
 
+## Slots: making an `svg` template fillable
+
+A reader can edit an SVG by hand. An agent, or `scripts/cli.mjs fill`, can only fill what is marked. So every line of personal text in a shipped SVG carries a slot:
+
+```svg
+<text x="72" y="189" … data-slot="name" data-max="9" data-case="upper">JANE DOE</text>
+```
+
+- **`data-slot`** names a token declared in `meta.json` `placeholders`. Reuse the README's own token (`name`, `tagline`, …) so one value fills both. For text that appears only in the SVG, declare it with `"where": "asset"`. Several elements may share a token, for example a headline drawn in two layers.
+- **`data-max`** is the most characters the layout holds. **Measure it, don't guess it:** `npm run fit -- <slug>` renders the SVG in headless Chrome or Edge. It lengthens each slot's own sample until the text leaves the canvas, hits text or a shape it was clear of, or escapes a box that contained it. Use about 90% of that. Lower it by hand for what the tool can't see: clip-path reveals, `textPath` lengths, marquee loop distances.
+- **`data-case`** (`upper` / `lower`) is applied at fill time. The sample must already be in that case.
+- A slot sits on a `<text>` or `<tspan>` that holds **only text**. When a line mixes personal and fixed words, wrap just the personal part in a bare `<tspan data-slot=…>`.
+- Leave design chrome unslotted: print specs, colophons, terminal furniture.
+
+`npm run check` enforces all of this. The "Fits" column in each template's Placeholders table is generated from `data-max`.
+
 ## Template README schema
 
 Sections must appear in this order. Bold ones are required; the rest are optional but cannot move.

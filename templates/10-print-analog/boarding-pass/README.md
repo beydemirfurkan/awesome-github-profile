@@ -39,6 +39,11 @@ The perforation is drawn as a real one: a dashed line with a punched notch at ea
 
 ## Copy & Customize
 
+<!-- BEGIN:agent -->
+> **Or let an agent fill it in.** Paste into Claude Code, Cursor or Codex: *"Set up the Boarding Pass template from https://beydemirfurkan.github.io/awesome-github-profile/llms.txt in my GitHub profile repo."*  
+> By hand: `npx github:beydemirfurkan/awesome-github-profile schema boarding-pass` lists the fields; `npx github:beydemirfurkan/awesome-github-profile fill boarding-pass --data me.json --out .` writes the files, holding every line to what the layout fits.
+<!-- END:agent -->
+
 ```markdown
 <p align="center">
   <img src="./assets/boarding-pass.svg" alt="{{name}} — boarding pass" width="100%" />
@@ -60,18 +65,24 @@ The perforation is drawn as a real one: a dashed line with a punched notch at ea
 ## Placeholders
 
 <!-- BEGIN:placeholders -->
-| Token | Replace it | Description | Example |
-|-------|------------|-------------|---------|
-| `{{name}}` | in the block below | Display name — also set as the passenger | `Jane Doe` |
-| `{{origin_code}}` | inside the SVG | Three-letter origin | `IST` |
-| `{{destination_code}}` | inside the SVG | Three-letter destination | `PRD` |
-| `{{field_*}}` | inside the SVG | The five foot fields: flight, gate, seat, boards, status | `GATE 47` |
-| `{{itinerary_paragraph}}` | in the block below | Where you are headed, in a sentence or two | `Design systems, then motion.` |
-| `{{project_*_name}}` | in the block below | Project name, one per bullet | `acme design system` |
-| `{{project_*_desc}}` | in the block below | One line on what it is | `tokens shipped to 14 teams` |
-| `{{website}}` | in the block below | Domain shown to the reader | `jane.dev` |
-| `{{website_url}}` | in the block below | Site URL with protocol | `https://jane.dev` |
-| `{{twitter}}` | in the block below | Twitter/X handle, no @ | `janedoe` |
+| Token | Replace it | Description | Example | Fits |
+|-------|------------|-------------|---------|------|
+| `{{name}}` | in the block below | Display name (the ticket prints its own passenger field) | `Jane Doe` | — |
+| `{{passenger}}` | inside the SVG | Name as an airline prints it, SURNAME / GIVEN — set on the coupon and the stub, upper-cased | `Doe / Jane` | 25 chars |
+| `{{monogram}}` | inside the SVG | Two-letter mark in the header band, like an airline code | `JD` | 2 chars |
+| `{{discipline}}` | inside the SVG | Ticket class, after CLASS · in the header — upper-cased | `Engineering` | 43 chars |
+| `{{origin_code}}` | inside the SVG | Three-letter origin — also on the stub route line | `IST` | 3 chars |
+| `{{destination_code}}` | inside the SVG | Three-letter destination — also on the stub route line | `PRD` | 3 chars |
+| `{{origin_caption}}` | inside the SVG | Small line under the origin code | `design systems` | 47 chars |
+| `{{destination_caption}}` | inside the SVG | Small line under the destination code | `shipped, not staged` | 68 chars |
+| `{{field_*}}` | inside the SVG | The five foot fields: field_flight, field_gate, field_seat, field_boards, field_status (seat also prints on the stub) | `47` | 8 chars |
+| `{{github}}` | inside the SVG | GitHub username on the stub, upper-cased | `janedoe` | 15 chars |
+| `{{itinerary_paragraph}}` | in the block below | Where you are headed, in a sentence or two | `Design systems, then motion.` | — |
+| `{{project_*_name}}` | in the block below | Project name, one per bullet | `acme design system` | — |
+| `{{project_*_desc}}` | in the block below | One line on what it is | `tokens shipped to 14 teams` | — |
+| `{{website}}` | in the block below | Domain shown to the reader — also on the stub, upper-cased | `jane.dev` | 18 chars |
+| `{{website_url}}` | in the block below | Site URL with protocol | `https://jane.dev` | — |
+| `{{twitter}}` | in the block below | Twitter/X handle, no @ | `janedoe` | — |
 <!-- END:placeholders -->
 
 ## Customization Tips

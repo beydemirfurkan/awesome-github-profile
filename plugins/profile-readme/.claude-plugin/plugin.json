@@ -1,0 +1,13 @@
+{
+  "name": "profile-readme",
+  "version": "1.0.0",
+  "description": "Sets up your GitHub profile README from a design-led template: reads your GitHub, writes the copy, fills the SVG to fit, and opens the change for your review.",
+  "author": {
+    "name": "beydemirfurkan",
+    "url": "https://github.com/beydemirfurkan"
+  },
+  "homepage": "https://beydemirfurkan.github.io/awesome-github-profile/",
+  "repository": "https://github.com/beydemirfurkan/awesome-github-profile",
+  "license": "MIT",
+  "keywords": ["github", "profile", "readme", "svg", "portfolio"]
+}

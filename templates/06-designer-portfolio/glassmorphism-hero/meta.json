@@ -17,7 +17,7 @@
     {
       "token": "name",
       "where": "markdown",
-      "description": "Display name",
+      "description": "Display name — also set in the SVG headline",
       "example": "Jane Doe"
     },
     {
@@ -29,8 +29,44 @@
     {
       "token": "availability",
       "where": "asset",
-      "description": "Optional availability slot",
+      "description": "Capacity note ending the \"Open to …\" line",
       "example": "2 slots / Q3"
+    },
+    {
+      "token": "currently",
+      "where": "asset",
+      "description": "What follows \"Currently\" in the SVG",
+      "example": "shaping the design system at Acme."
+    },
+    {
+      "token": "writing",
+      "where": "asset",
+      "description": "What follows \"Writing about\" in the SVG",
+      "example": "typography & motion at jane.dev/log."
+    },
+    {
+      "token": "open_to",
+      "where": "asset",
+      "description": "What follows \"Open to\" in the SVG",
+      "example": "select projects"
+    },
+    {
+      "token": "website",
+      "where": "asset",
+      "description": "Domain under ELSEWHERE",
+      "example": "jane.dev"
+    },
+    {
+      "token": "twitter",
+      "where": "asset",
+      "description": "Twitter/X handle without @",
+      "example": "janedoe"
+    },
+    {
+      "token": "linkedin",
+      "where": "asset",
+      "description": "LinkedIn handle — the part after in/",
+      "example": "janedoe"
     },
     {
       "token": "approach_paragraph",
@@ -71,7 +107,7 @@
     {
       "token": "case_*_name",
       "where": "markdown",
-      "description": "Case study name",
+      "description": "Case study name — also listed under SELECTED in the SVG",
       "example": "acme design system"
     },
     {

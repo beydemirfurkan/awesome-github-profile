@@ -19,6 +19,11 @@ Renders as a fenced code block, so GitHub's monospace + the dark code surface do
 
 ## Copy & Customize
 
+<!-- BEGIN:agent -->
+> **Or let an agent fill it in.** Paste into Claude Code, Cursor or Codex: *"Set up the Monospace CV template from https://beydemirfurkan.github.io/awesome-github-profile/llms.txt in my GitHub profile repo."*  
+> By hand: `npx github:beydemirfurkan/awesome-github-profile schema monospace-cv` lists the fields; `npx github:beydemirfurkan/awesome-github-profile fill monospace-cv --data me.json --out .` writes the files, holding every line to what the layout fits.
+<!-- END:agent -->
+
 ````markdown
 ```bash
 $ whoami
@@ -42,18 +47,18 @@ $ contact --all
 ## Placeholders
 
 <!-- BEGIN:placeholders -->
-| Token | Replace it | Description | Example |
-|-------|------------|-------------|---------|
-| `{{username}}` | in the block below | GitHub-style handle (lowercase + dot OK) | `jane.doe` |
-| `{{role}}` | in the block below | Short role title | `frontend.eng` |
-| `{{skills_csv}}` | in the block below | Comma-separated skills | `typescript · react · node · figma` |
-| `{{uptime_line}}` | in the block below | Years of experience as a sentence | `8 yrs shipping production interfaces.` |
-| `{{website}}` | in the block below | Domain only | `jane.dev` |
-| `{{website_url}}` | in the block below | Full URL | `https://jane.dev` |
-| `{{twitter}}` | in the block below | Twitter handle, no @ | `janedoe` |
-| `{{linkedin}}` | in the block below | LinkedIn slug | `janedoe` |
-| `{{accent}}` | in the block below | Hex color, no #, used for the typing cursor | `7ee787` |
-| `{{typing_line_*}}` | in the block below | nth rotating status | `currently shipping design tokens` |
+| Token | Replace it | Description | Example | Fits |
+|-------|------------|-------------|---------|------|
+| `{{username}}` | in the block below | GitHub-style handle (lowercase + dot OK) | `jane.doe` | — |
+| `{{role}}` | in the block below | Short role title | `frontend.eng` | — |
+| `{{skills_csv}}` | in the block below | Comma-separated skills | `typescript · react · node · figma` | — |
+| `{{uptime_line}}` | in the block below | Years of experience as a sentence | `8 yrs shipping production interfaces.` | — |
+| `{{website}}` | in the block below | Domain only | `jane.dev` | — |
+| `{{website_url}}` | in the block below | Full URL | `https://jane.dev` | — |
+| `{{twitter}}` | in the block below | Twitter handle, no @ | `janedoe` | — |
+| `{{linkedin}}` | in the block below | LinkedIn slug | `janedoe` | — |
+| `{{accent}}` | in the block below | Hex color, no #, used for the typing cursor | `7ee787` | — |
+| `{{typing_line_*}}` | in the block below | nth rotating status | `currently shipping design tokens` | — |
 <!-- END:placeholders -->
 
 ## Customization Tips

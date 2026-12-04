@@ -22,15 +22,27 @@
       "example": "Jane Doe"
     },
     {
-      "token": "ladder_*",
+      "token": "tagline",
       "where": "asset",
-      "description": "The four smaller settings, each adding detail",
-      "example": "Jane Doe — frontend engineer"
+      "description": "Role, as the size ladder sets it after your name (30, 19 and 13px lines) — the sample is lowercase",
+      "example": "frontend engineer"
+    },
+    {
+      "token": "location",
+      "where": "asset",
+      "description": "City, on the 19 and 13px ladder lines",
+      "example": "Istanbul"
+    },
+    {
+      "token": "focus",
+      "where": "asset",
+      "description": "What you work on, closing the 13px ladder line",
+      "example": "design systems, motion, typography"
     },
     {
       "token": "glyph_row",
       "where": "asset",
-      "description": "The alphabet and figures row",
+      "description": "The alphabet and figures row — swap in your own character set (e.g. ÇĞİÖŞÜ) if you like",
       "example": "ABCDEFGHIJKLM… 0123456789"
     },
     {

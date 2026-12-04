@@ -40,6 +40,11 @@ Run times are the detail people notice. A project with a length feels like somet
 
 ## Copy & Customize
 
+<!-- BEGIN:agent -->
+> **Or let an agent fill it in.** Paste into Claude Code, Cursor or Codex: *"Set up the Vinyl Sleeve template from https://beydemirfurkan.github.io/awesome-github-profile/llms.txt in my GitHub profile repo."*  
+> By hand: `npx github:beydemirfurkan/awesome-github-profile schema vinyl-sleeve` lists the fields; `npx github:beydemirfurkan/awesome-github-profile fill vinyl-sleeve --data me.json --out .` writes the files, holding every line to what the layout fits.
+<!-- END:agent -->
+
 ```markdown
 <p align="center">
   <img src="./assets/vinyl-sleeve.svg" alt="{{name}} — selected works" width="100%" />
@@ -61,17 +66,18 @@ Run times are the detail people notice. A project with a length feels like somet
 ## Placeholders
 
 <!-- BEGIN:placeholders -->
-| Token | Replace it | Description | Example |
-|-------|------------|-------------|---------|
-| `{{name}}` | in the block below | Display name — also set on the sleeve | `Jane Doe` |
-| `{{monogram}}` | inside the SVG | Two letters on the record label | `JD` |
-| `{{tracklist_*}}` | inside the SVG | The five tracklist rows | `A1 · acme design system · 4:12` |
-| `{{liner_notes}}` | in the block below | A paragraph about the record, so to speak | `Five years of interface work, in order.` |
-| `{{track_*_name}}` | in the block below | Project name, one per bullet | `acme design system` |
-| `{{track_*_desc}}` | in the block below | One line on what it is | `tokens shipped to 14 teams` |
-| `{{website}}` | in the block below | Domain shown to the reader | `jane.dev` |
-| `{{website_url}}` | in the block below | Site URL with protocol | `https://jane.dev` |
-| `{{twitter}}` | in the block below | Twitter/X handle, no @ | `janedoe` |
+| Token | Replace it | Description | Example | Fits |
+|-------|------------|-------------|---------|------|
+| `{{name}}` | in the block below | Display name — also set on the sleeve | `Jane Doe` | 13 chars |
+| `{{monogram}}` | inside the SVG | Two letters on the record label | `JD` | 3 chars |
+| `{{track_*_time}}` | inside the SVG | Run time at the end of each tracklist row (one–five) | `4:12` | 7 chars |
+| `{{liner_notes}}` | in the block below | A paragraph about the record, so to speak | `Five years of interface work, in order.` | — |
+| `{{track_*_name}}` | in the block below | Project name, one per bullet (one–three) — also the tracklist titles in the SVG (one–five) | `acme design system` | 24 chars |
+| `{{track_*_desc}}` | in the block below | One line on what it is | `tokens shipped to 14 teams` | — |
+| `{{website}}` | in the block below | Domain shown to the reader — also on the sleeve, upper-cased | `jane.dev` | 21 chars |
+| `{{website_url}}` | in the block below | Site URL with protocol | `https://jane.dev` | — |
+| `{{twitter}}` | in the block below | Twitter/X handle, no @ | `janedoe` | — |
+| `{{sleeve_credit}}` | inside the SVG | Tiny credit line at the foot of the sleeve — an @handle, initials, or anything up to ten characters | `@janedoe` | 10 chars |
 <!-- END:placeholders -->
 
 ## Customization Tips

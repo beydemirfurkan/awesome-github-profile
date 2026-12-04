@@ -112,14 +112,14 @@
   <!-- Inner content (left column) -->
   <g transform="translate(120,118)" font-family="'Inter', 'Manrope', system-ui, sans-serif">
     <text font-size="14" font-family="'JetBrains Mono', monospace" fill="#fcd34d" letter-spacing="4">— STUDIO. PORTRAIT.</text>
-    <text y="58" font-size="62" font-weight="700" fill="#fef3c7" letter-spacing="-2">Jane Doe</text>
-    <text y="92" font-size="18" font-weight="400" fill="#e8d5ff" font-style="italic">Designer-engineer · interface, motion, type</text>
+    <text y="58" font-size="62" font-weight="700" fill="#fef3c7" letter-spacing="-2" data-slot="name" data-max="9">Jane Doe</text>
+    <text y="92" font-size="18" font-weight="400" fill="#e8d5ff" font-style="italic" data-slot="tagline" data-max="43">Designer-engineer · interface, motion, type</text>
 
     <line x1="0" y1="120" x2="60" y2="120" stroke="#fcd34d" stroke-width="2"/>
 
-    <text y="158" font-size="14" fill="#e8d5ff">Currently shaping the design system at Acme.</text>
-    <text y="180" font-size="14" fill="#e8d5ff">Writing about typography &amp; motion at jane.dev/log.</text>
-    <text y="202" font-size="14" fill="#cbd5e1" opacity="0.75">Open to select projects · 2 slots / Q3.</text>
+    <text y="158" font-size="14" fill="#e8d5ff">Currently <tspan data-slot="currently" data-max="38">shaping the design system at Acme.</tspan></text>
+    <text y="180" font-size="14" fill="#e8d5ff">Writing about <tspan data-slot="writing" data-max="36">typography &amp; motion at jane.dev/log.</tspan></text>
+    <text y="202" font-size="14" fill="#cbd5e1" opacity="0.75">Open to <tspan data-slot="open_to" data-max="24">select projects</tspan> · <tspan data-slot="availability" data-max="16">2 slots / Q3</tspan>.</text>
   </g>
 
   <!-- Right column — card sub-panel inside glass -->
@@ -127,15 +127,15 @@
     <rect width="320" height="200" rx="20" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.18" stroke-width="0.6"/>
     <text x="20" y="32" font-family="'JetBrains Mono', monospace" font-size="10" fill="#fcd34d" letter-spacing="3">— SELECTED</text>
     <g font-family="'Inter', sans-serif" font-size="13" fill="#fef3c7">
-      <text x="20" y="60">01 · acme design system</text>
-      <text x="20" y="84">02 · the type observatory</text>
-      <text x="20" y="108">03 · runtime essays</text>
+      <text x="20" y="60">01 · <tspan data-slot="case_one_name" data-max="36">acme design system</tspan></text>
+      <text x="20" y="84">02 · <tspan data-slot="case_two_name" data-max="36">the type observatory</tspan></text>
+      <text x="20" y="108">03 · <tspan data-slot="case_three_name" data-max="36">runtime essays</tspan></text>
     </g>
     <line x1="20" y1="124" x2="300" y2="124" stroke="#ffffff" stroke-opacity="0.15"/>
     <text x="20" y="148" font-family="'JetBrains Mono', monospace" font-size="10" fill="#fcd34d" letter-spacing="3">— ELSEWHERE</text>
     <g font-family="'JetBrains Mono', monospace" font-size="11" fill="#e8d5ff">
-      <text x="20" y="172">jane.dev</text>
-      <text x="20" y="190">@janedoe · in/janedoe</text>
+      <text x="20" y="172" data-slot="website" data-max="44">jane.dev</text>
+      <text x="20" y="190">@<tspan data-slot="twitter" data-max="15">janedoe</tspan> · in/<tspan data-slot="linkedin" data-max="22">janedoe</tspan></text>
     </g>
   </g>
 

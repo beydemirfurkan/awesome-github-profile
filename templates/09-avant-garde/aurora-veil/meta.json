@@ -17,14 +17,20 @@
     {
       "token": "name",
       "where": "markdown",
-      "description": "Name (edited inside the SVG <text>)",
+      "description": "Display name — also set large in the SVG",
       "example": "Jane Doe"
     },
     {
       "token": "tagline",
       "where": "markdown",
-      "description": "Role line",
-      "example": "DESIGNER · ENGINEER · OBSERVER"
+      "description": "Role line — also set in the SVG, upper-cased",
+      "example": "Designer · Engineer · Observer"
+    },
+    {
+      "token": "coordinates",
+      "where": "asset",
+      "description": "Coordinates (or any place line) set bottom-right in the SVG",
+      "example": "59°54′N · 10°44′E"
     },
     {
       "token": "currently_paragraph",

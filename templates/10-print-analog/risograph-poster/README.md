@@ -39,6 +39,11 @@ The headline is printed twice — blue first, four pixels off, then pink over it
 
 ## Copy & Customize
 
+<!-- BEGIN:agent -->
+> **Or let an agent fill it in.** Paste into Claude Code, Cursor or Codex: *"Set up the Risograph Poster template from https://beydemirfurkan.github.io/awesome-github-profile/llms.txt in my GitHub profile repo."*  
+> By hand: `npx github:beydemirfurkan/awesome-github-profile schema risograph-poster` lists the fields; `npx github:beydemirfurkan/awesome-github-profile fill risograph-poster --data me.json --out .` writes the files, holding every line to what the layout fits.
+<!-- END:agent -->
+
 ```markdown
 <p align="center">
   <img src="./assets/risograph-poster.svg" alt="{{name}} — {{tagline}}" width="100%" />
@@ -60,18 +65,18 @@ The headline is printed twice — blue first, four pixels off, then pink over it
 ## Placeholders
 
 <!-- BEGIN:placeholders -->
-| Token | Replace it | Description | Example |
-|-------|------------|-------------|---------|
-| `{{name}}` | in the block below | Display name — also set in both headline layers | `Jane Doe` |
-| `{{tagline}}` | in the block below | Role line — also set in the SVG | `Frontend engineer` |
-| `{{body_line_*}}` | inside the SVG | Two lines of poster body copy | `Building the parts nobody notices.` |
-| `{{edition_note}}` | inside the SVG | The footer edition line | `EDITION OF 100` |
-| `{{currently_paragraph}}` | in the block below | One or two sentences on what you are doing now | `Shaping the design system at Acme.` |
-| `{{project_*_name}}` | in the block below | Project name, one per bullet | `acme design system` |
-| `{{project_*_desc}}` | in the block below | One line on what it is | `tokens shipped to 14 teams` |
-| `{{website}}` | in the block below | Domain shown to the reader | `jane.dev` |
-| `{{website_url}}` | in the block below | Site URL with protocol | `https://jane.dev` |
-| `{{twitter}}` | in the block below | Twitter/X handle, no @ | `janedoe` |
+| Token | Replace it | Description | Example | Fits |
+|-------|------------|-------------|---------|------|
+| `{{name}}` | in the block below | Display name — also set in both headline layers | `Jane Doe` | 9 chars |
+| `{{tagline}}` | in the block below | Role line — also set in the SVG | `Frontend engineer` | 52 chars |
+| `{{body_line_*}}` | inside the SVG | Two lines of poster body copy | `Building the parts nobody notices.` | 56 chars |
+| `{{edition_note}}` | inside the SVG | The footer edition line | `EDITION OF 100` | 56 chars |
+| `{{currently_paragraph}}` | in the block below | One or two sentences on what you are doing now | `Shaping the design system at Acme.` | — |
+| `{{project_*_name}}` | in the block below | Project name, one per bullet | `acme design system` | — |
+| `{{project_*_desc}}` | in the block below | One line on what it is | `tokens shipped to 14 teams` | — |
+| `{{website}}` | in the block below | Domain shown to the reader | `jane.dev` | — |
+| `{{website_url}}` | in the block below | Site URL with protocol | `https://jane.dev` | — |
+| `{{twitter}}` | in the block below | Twitter/X handle, no @ | `janedoe` | — |
 <!-- END:placeholders -->
 
 ## Customization Tips

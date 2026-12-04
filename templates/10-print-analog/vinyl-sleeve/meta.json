@@ -28,10 +28,10 @@
       "example": "JD"
     },
     {
-      "token": "tracklist_*",
+      "token": "track_*_time",
       "where": "asset",
-      "description": "The five tracklist rows",
-      "example": "A1 · acme design system · 4:12"
+      "description": "Run time at the end of each tracklist row (one–five)",
+      "example": "4:12"
     },
     {
       "token": "liner_notes",
@@ -42,7 +42,7 @@
     {
       "token": "track_*_name",
       "where": "markdown",
-      "description": "Project name, one per bullet",
+      "description": "Project name, one per bullet (one–three) — also the tracklist titles in the SVG (one–five)",
       "example": "acme design system"
     },
     {
@@ -54,7 +54,7 @@
     {
       "token": "website",
       "where": "markdown",
-      "description": "Domain shown to the reader",
+      "description": "Domain shown to the reader — also on the sleeve, upper-cased",
       "example": "jane.dev"
     },
     {
@@ -68,6 +68,12 @@
       "where": "markdown",
       "description": "Twitter/X handle, no @",
       "example": "janedoe"
+    },
+    {
+      "token": "sleeve_credit",
+      "where": "asset",
+      "description": "Tiny credit line at the foot of the sleeve — an @handle, initials, or anything up to ten characters",
+      "example": "@janedoe"
     }
   ],
   "credits": []

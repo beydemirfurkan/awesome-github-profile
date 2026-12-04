@@ -17,25 +17,25 @@
     {
       "token": "name",
       "where": "markdown",
-      "description": "Display name",
-      "example": "JANE DOE"
+      "description": "Display name — set upper-cased in the card header",
+      "example": "Jane Doe"
     },
     {
       "token": "role",
       "where": "markdown",
-      "description": "Role",
-      "example": "FRONTEND ENGINEER"
+      "description": "Role — set upper-cased in the card header",
+      "example": "Frontend engineer"
     },
     {
       "token": "level",
       "where": "markdown",
-      "description": "Years of experience as a \"level\"",
+      "description": "Years of experience as a \"level\" — shown as LV.n in the card header",
       "example": "7"
     },
     {
       "token": "hp",
       "where": "asset",
-      "description": "A number that means something (commits, days streak)",
+      "description": "A number that means something (commits, days streak), shown as the card's HP",
       "example": "2,184"
     },
     {
@@ -87,10 +87,22 @@
       "example": "the design system at Acme"
     },
     {
-      "token": "ability_*_*",
+      "token": "ability_*_label",
       "where": "asset",
-      "description": "Ability label, score, sublabel",
-      "example": "⚡ Type System Mastery / 86 / strict.tsconfig…"
+      "description": "Ability name, one per row (one–three); the row glyph (◆ ◈ ✦) stays",
+      "example": "Type System Mastery"
+    },
+    {
+      "token": "ability_*_score",
+      "where": "asset",
+      "description": "Score at the right of each ability row — a label only, nothing is drawn from it",
+      "example": "86"
+    },
+    {
+      "token": "ability_*_detail",
+      "where": "asset",
+      "description": "Sub-line under each ability",
+      "example": "strict.tsconfig · generic.inference · brand.types"
     }
   ],
   "credits": []

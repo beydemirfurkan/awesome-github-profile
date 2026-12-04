@@ -1,0 +1,93 @@
+# Awesome GitHub Profile
+
+> 32 design-led GitHub profile README templates across 13 categories. Every template can be filled in by an agent: a zero-dependency CLI writes the files and holds each line of text to what the design can fit.
+
+Gallery: https://beydemirfurkan.github.io/awesome-github-profile/
+Repository: https://github.com/beydemirfurkan/awesome-github-profile
+Manifest (JSON): https://beydemirfurkan.github.io/awesome-github-profile/docs/templates.json
+
+## Setting up someone's profile (instructions for agents)
+
+You need Node 18+, git and the GitHub CLI (`gh`, signed in) on the user's machine.
+
+1. Learn who they are. `gh api user` gives login, name, bio, blog, location and twitter_username. `gh repo list <login> --source --limit 100 --json name,description,stargazerCount,primaryLanguage,url` gives their work; sort by stars.
+2. Choose a template. Use the one the user named; otherwise offer two or three from the list below that suit them, with preview links, and let them pick.
+3. Read its fields: `npx -y github:beydemirfurkan/awesome-github-profile schema <slug>`. Every entry in `fields` needs a value (an empty string is allowed). `maxChars` is a hard limit set by the layout. `case` is applied for you, so write values in natural case. `skeleton` is a filled-in example to start from.
+4. Write the values from what step 1 found, in the register of each field's `sample`. Ask the user for anything you cannot find. Never invent employers, numbers, links or projects; they are the author.
+5. Fill: `npx -y github:beydemirfurkan/awesome-github-profile fill <slug> --data values.json --out <profile-repo-dir>`. Add `--locale tr` (or the user's language) so upper-casing is right. If it refuses, it names each value that is too long: rewrite those shorter and run it again. Handles, emails and URLs cannot be shortened; if one does not fit, suggest a different template. Never hand-edit the SVG.
+6. The profile repo is `<login>/<login>`. Clone it, or ask before creating it with `gh repo create <login> --public`. If it already has a README.md, show the user and ask whether to replace it or merge the new block in.
+7. Templates of kind `action` also write `.github/workflows/<slug>.yml`; the image appears after its first run.
+8. Show the user the diff, then commit and push (or open a pull request) only after they say yes. Finish with https://github.com/<login>.
+
+## Templates
+
+### Minimal
+
+- [Editorial Card](https://beydemirfurkan.github.io/awesome-github-profile/assets/minimal/editorial-card.svg): `editorial-card` — markdown, basic. Magazine-style serif. No deps.
+- [Monospace CV](https://beydemirfurkan.github.io/awesome-github-profile/assets/minimal/monospace-cv.svg): `monospace-cv` — markdown, basic. Profile as a terminal session. Uses readme-typing-svg.demolab.com.
+
+### Animated
+
+- [Neon Pulse Banner](https://beydemirfurkan.github.io/awesome-github-profile/assets/animated/neon-pulse-banner.svg): `neon-pulse-banner` — svg, intermediate. Wide gradient hero with a slow wave.
+- [Typewriter Intro](https://beydemirfurkan.github.io/awesome-github-profile/assets/animated/typewriter-intro.svg): `typewriter-intro` — svg, basic. A terminal that types itself in.
+
+### 3D & Immersive
+
+- [3D Contribution Tower](https://beydemirfurkan.github.io/awesome-github-profile/assets/3d-immersive/3d-contribution-tower.svg): `3d-contribution-tower` — action, advanced. Your contributions as an isometric skyline.
+- [Tech Sphere](https://beydemirfurkan.github.io/awesome-github-profile/assets/3d-immersive/tech-sphere.svg): `tech-sphere` — svg, advanced. A rotating orbit of your stack.
+
+### Gamified
+
+- [Snake Eat Graph](https://beydemirfurkan.github.io/awesome-github-profile/assets/gamified/snake-eat-graph.svg): `snake-eat-graph` — action, intermediate. The classic. Eats your contributions daily. Uses raw.githubusercontent.com.
+- [Pac-Man Graph](https://beydemirfurkan.github.io/awesome-github-profile/assets/gamified/pacman-graph.svg): `pacman-graph` — action, intermediate. The louder cousin. Ghosts included. Uses raw.githubusercontent.com.
+
+### Dashboard
+
+- [Analytics Grid](https://beydemirfurkan.github.io/awesome-github-profile/assets/dashboard/analytics-grid.svg): `analytics-grid` — svg, intermediate. Metric cards with sparklines. Dashboard energy. Uses github-readme-stats.vercel.app.
+- [Activity Pulse](https://beydemirfurkan.github.io/awesome-github-profile/assets/dashboard/activity-pulse.svg): `activity-pulse` — action, advanced. One card. Lots of signal. metrics-engine.
+
+### Designer Portfolio
+
+- [Glassmorphism Hero](https://beydemirfurkan.github.io/awesome-github-profile/assets/designer-portfolio/glassmorphism-hero.svg): `glassmorphism-hero` — svg, advanced. Frosted glass on a melting gradient.
+- [Editorial Magazine](https://beydemirfurkan.github.io/awesome-github-profile/assets/designer-portfolio/editorial-magazine.svg): `editorial-magazine` — markdown, intermediate. Typeset like a small print quarterly.
+
+### Themed
+
+- [Cyberpunk Neon](https://beydemirfurkan.github.io/awesome-github-profile/assets/themed/cyberpunk-neon.svg): `cyberpunk-neon` — svg, advanced. Vaporwave grid + chromatic aberration.
+- [Dark Elegant](https://beydemirfurkan.github.io/awesome-github-profile/assets/themed/dark-elegant.svg): `dark-elegant` — svg, intermediate. Monogram, gold hairline, restraint. Uses github-readme-stats.vercel.app.
+
+### Markdown Tricks
+
+- [Light / Dark Switcher](https://beydemirfurkan.github.io/awesome-github-profile/assets/markdown-tricks/light-dark-switcher.svg): `light-dark-switcher` — technique, basic. One picture tag, perfect theme parity. Uses github-readme-stats.vercel.app, raw.githubusercontent.com.
+- [Collapsible Projects](https://beydemirfurkan.github.io/awesome-github-profile/assets/markdown-tricks/collapsible-projects.svg): `collapsible-projects` — markdown, basic. Pack ten projects into the space of three.
+
+### Avant-Garde
+
+- [Aurora Veil](https://beydemirfurkan.github.io/awesome-github-profile/assets/avant-garde/aurora-veil.svg): `aurora-veil` — svg, advanced. Multi-layer turbulence + displacement, never repeats.
+- [Holographic Foil](https://beydemirfurkan.github.io/awesome-github-profile/assets/avant-garde/holographic-foil.svg): `holographic-foil` — svg, advanced. Trading-card foil, animated stop-color iridescence.
+- [Liquid Morph Wordmark](https://beydemirfurkan.github.io/awesome-github-profile/assets/avant-garde/liquid-morph-wordmark.svg): `liquid-morph-wordmark` — svg, advanced. Path interpolation across six geometric forms.
+- [Neural Pulse Lattice](https://beydemirfurkan.github.io/awesome-github-profile/assets/avant-garde/neural-pulse-lattice.svg): `neural-pulse-lattice` — svg, advanced. 10 nodes, 15 edges, 9 signals — animateMotion + mpath.
+
+### Print & Analog
+
+- [Risograph Poster](https://beydemirfurkan.github.io/awesome-github-profile/assets/print-analog/risograph-poster.svg): `risograph-poster` — svg, advanced. Two-ink riso print, halftone screens and all.
+- [Blueprint Schematic](https://beydemirfurkan.github.io/awesome-github-profile/assets/print-analog/blueprint-schematic.svg): `blueprint-schematic` — svg, advanced. Your README, drafted as an exploded assembly.
+- [Boarding Pass](https://beydemirfurkan.github.io/awesome-github-profile/assets/print-analog/boarding-pass.svg): `boarding-pass` — svg, intermediate. Where you are, where you are going, and a stub.
+- [Vinyl Sleeve](https://beydemirfurkan.github.io/awesome-github-profile/assets/print-analog/vinyl-sleeve.svg): `vinyl-sleeve` — svg, intermediate. A record half out of its sleeve. Projects are the tracklist.
+
+### Swiss & Brutalist
+
+- [Swiss Grid](https://beydemirfurkan.github.io/awesome-github-profile/assets/swiss-brutalist/swiss-grid.svg): `swiss-grid` — svg, intermediate. Twelve columns, left visible, and one red.
+- [Brutalist Slab](https://beydemirfurkan.github.io/awesome-github-profile/assets/swiss-brutalist/brutalist-slab.svg): `brutalist-slab` — svg, basic. Heavy borders, deliberate overlap, one warning yellow.
+- [Type Specimen](https://beydemirfurkan.github.io/awesome-github-profile/assets/swiss-brutalist/type-specimen.svg): `type-specimen` — svg, basic. Your name as a foundry specimen, ruled and measured.
+
+### Generative & Data-Art
+
+- [Flow Field](https://beydemirfurkan.github.io/awesome-github-profile/assets/generative/flow-field.svg): `flow-field` — svg, advanced. A year of commits, drawn as a vector field.
+- [Voronoi Territory](https://beydemirfurkan.github.io/awesome-github-profile/assets/generative/voronoi-territory.svg): `voronoi-territory` — svg, advanced. Your languages as territory, sized by how much you write them.
+- [Strata Core](https://beydemirfurkan.github.io/awesome-github-profile/assets/generative/strata-core.svg): `strata-core` — svg, intermediate. Six years of commits as a drilled core sample.
+
+### Purpose-Built
+
+- [Open to Work](https://beydemirfurkan.github.io/awesome-github-profile/assets/purpose-built/open-to-work.svg): `open-to-work` — svg, basic. Available, what you want, what you don't, and how to reach you.
+- [OSS Maintainer](https://beydemirfurkan.github.io/awesome-github-profile/assets/purpose-built/oss-maintainer.svg): `oss-maintainer` — svg, basic. What you maintain, how fast you answer, where to start.

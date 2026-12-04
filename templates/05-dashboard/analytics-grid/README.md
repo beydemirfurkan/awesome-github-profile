@@ -42,6 +42,11 @@ You can still drop live stat cards underneath for real numbers — the hero stan
 
 ## Copy & Customize (paste into README.md)
 
+<!-- BEGIN:agent -->
+> **Or let an agent fill it in.** Paste into Claude Code, Cursor or Codex: *"Set up the Analytics Grid template from https://beydemirfurkan.github.io/awesome-github-profile/llms.txt in my GitHub profile repo."*  
+> By hand: `npx github:beydemirfurkan/awesome-github-profile schema analytics-grid` lists the fields; `npx github:beydemirfurkan/awesome-github-profile fill analytics-grid --data me.json --out .` writes the files, holding every line to what the layout fits.
+<!-- END:agent -->
+
 ```markdown
 <p align="center">
   <img src="./assets/analytics-grid.svg" alt="{{name}} — today, in numbers" width="100%" />
@@ -66,17 +71,24 @@ You can still drop live stat cards underneath for real numbers — the hero stan
 ## Placeholders
 
 <!-- BEGIN:placeholders -->
-| Token | Replace it | Description | Example |
-|-------|------------|-------------|---------|
-| `{{name}}` | in the block below | Display name (edited inside SVG header) | `JANE DOE` |
-| `{{kpi_*}}` | inside the SVG | Four KPI numbers | `1,842 / 47d / 86 / tue→thu` |
-| `{{commit_reason}}` | in the block below | One sentence narrative | `the design system shipped milestone 3` |
-| `{{streak_reason}}` | in the block below | One sentence narrative | `i blocked 30 minutes every morning` |
-| `{{cadence_reason}}` | in the block below | One sentence narrative | `i protect mondays and fridays for deep work` |
-| `{{username}}` | in the block below | GitHub username (for optional live card) | `janedoe` |
-| `{{website}}` | in the block below | Domain | `jane.dev` |
-| `{{website_url}}` | in the block below | URL | `https://jane.dev` |
-| `{{twitter}}` | in the block below | Twitter without @ | `janedoe` |
+| Token | Replace it | Description | Example | Fits |
+|-------|------------|-------------|---------|------|
+| `{{name}}` | in the block below | Display name — also set, upper-cased, in the SVG subheader | `Jane Doe` | 85 chars |
+| `{{kpi_*}}` | inside the SVG | Headline number per card: kpi_commits (commits, 30 days), kpi_streak (current streak in days, number only — the "d" is drawn), kpi_merges (PRs merged, 30 days), kpi_cadence (busiest days) | `1,842` | 11 chars |
+| `{{commits_delta}}` | inside the SVG | Commit change vs the previous 30 days. The sparkline is not redrawn | `18%` | 23 chars |
+| `{{streak_longest}}` | inside the SVG | Longest streak | `132d` | 19 chars |
+| `{{streak_longest_year}}` | inside the SVG | Year of the longest streak | `2024` | 4 chars |
+| `{{merges_delta}}` | inside the SVG | PR change vs the previous 30 days. The sparkline is not redrawn | `4%` | 6 chars |
+| `{{review_median}}` | inside the SVG | Median PR review time | `1.2d` | 10 chars |
+| `{{cadence_note}}` | inside the SVG | Line under the cadence KPI. The weekday dots are not recomputed | `deep-work bias · 78%` | 34 chars |
+| `{{velocity_peak}}` | inside the SVG | Number labelling the live dot on the 90-day chart. The chart line is not redrawn | `47` | 6 chars |
+| `{{commit_reason}}` | in the block below | One sentence narrative | `the design system shipped milestone 3` | — |
+| `{{streak_reason}}` | in the block below | One sentence narrative | `i blocked 30 minutes every morning` | — |
+| `{{cadence_reason}}` | in the block below | One sentence narrative | `i protect mondays and fridays for deep work` | — |
+| `{{username}}` | in the block below | GitHub username (for optional live card) | `janedoe` | — |
+| `{{website}}` | in the block below | Domain — also set, upper-cased, in the SVG footer | `jane.dev` | 45 chars |
+| `{{website_url}}` | in the block below | URL | `https://jane.dev` | — |
+| `{{twitter}}` | in the block below | Twitter without @ — also set, upper-cased, in the SVG footer | `janedoe` | 40 chars |
 <!-- END:placeholders -->
 
 ## Customization Tips

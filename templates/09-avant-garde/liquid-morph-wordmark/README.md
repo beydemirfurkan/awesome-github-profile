@@ -39,6 +39,11 @@ The cherry on top: a dashed outline path morphs in parallel + slowly rotates 360
 
 ## Copy & Customize (paste into README.md)
 
+<!-- BEGIN:agent -->
+> **Or let an agent fill it in.** Paste into Claude Code, Cursor or Codex: *"Set up the Liquid Morph Wordmark template from https://beydemirfurkan.github.io/awesome-github-profile/llms.txt in my GitHub profile repo."*  
+> By hand: `npx github:beydemirfurkan/awesome-github-profile schema liquid-morph-wordmark` lists the fields; `npx github:beydemirfurkan/awesome-github-profile fill liquid-morph-wordmark --data me.json --out .` writes the files, holding every line to what the layout fits.
+<!-- END:agent -->
+
 ```markdown
 <p align="center">
   <img src="./assets/liquid-morph-wordmark.svg" alt="{{name_short}} — {{tagline}}" width="100%" />
@@ -81,19 +86,22 @@ The cherry on top: a dashed outline path morphs in parallel + slowly rotates 360
 ## Placeholders
 
 <!-- BEGIN:placeholders -->
-| Token | Replace it | Description | Example |
-|-------|------------|-------------|---------|
-| `{{name_short}}` | in the block below | Wordmark text | `JANE` |
-| `{{tagline}}` | in the block below | One-liner for accessibility alt | `studio of one` |
-| `{{what_paragraph}}` | in the block below | 1–2 sentences positioning | `An independent practice...` |
-| `{{now_paragraph}}` | in the block below | 1–2 sentences current work | `Designing the system at...` |
-| `{{writing_paragraph}}` | in the block below | 1–2 sentences writing/output | `Notes on motion...` |
-| `{{work_*_name}}` | in the block below | nth selected work | `acme design system` |
-| `{{work_*_url}}` | in the block below | URL | `https://github.com/...` |
-| `{{website}}` | in the block below | Domain | `jane.dev` |
-| `{{website_url}}` | in the block below | URL | `https://jane.dev` |
-| `{{twitter}}` | in the block below | Twitter without @ | `janedoe` |
-| `{{email}}` | in the block below | Email | `hello@jane.dev` |
+| Token | Replace it | Description | Example | Fits |
+|-------|------------|-------------|---------|------|
+| `{{name_short}}` | in the block below | Wordmark text, set very large and upper-cased in the SVG — four letters is the sweet spot | `JANE` | 4 chars |
+| `{{established_year}}` | inside the SVG | Year in the top strip (EST. …) | `2017` | 9 chars |
+| `{{location}}` | inside the SVG | City in the top strip, upper-cased | `Istanbul` | 40 chars |
+| `{{disciplines}}` | inside the SVG | The bottom strip: what you do, separated by  /  — upper-cased | `Interface  /  Type  /  Motion  /  Runtime essays` | 80 chars |
+| `{{tagline}}` | in the block below | One-liner for accessibility alt | `studio of one` | — |
+| `{{what_paragraph}}` | in the block below | 1–2 sentences positioning | `An independent practice...` | — |
+| `{{now_paragraph}}` | in the block below | 1–2 sentences current work | `Designing the system at...` | — |
+| `{{writing_paragraph}}` | in the block below | 1–2 sentences writing/output | `Notes on motion...` | — |
+| `{{work_*_name}}` | in the block below | nth selected work | `acme design system` | — |
+| `{{work_*_url}}` | in the block below | URL | `https://github.com/...` | — |
+| `{{website}}` | in the block below | Domain — also set in the SVG bottom strip, upper-cased | `jane.dev` | 28 chars |
+| `{{website_url}}` | in the block below | URL | `https://jane.dev` | — |
+| `{{twitter}}` | in the block below | Twitter without @ | `janedoe` | — |
+| `{{email}}` | in the block below | Email | `hello@jane.dev` | — |
 <!-- END:placeholders -->
 
 ## Customization Tips

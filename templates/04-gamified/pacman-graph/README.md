@@ -63,6 +63,11 @@ Trigger once manually from the **Actions** tab to seed the `output` branch.
 
 ## Copy & Customize (paste into README.md)
 
+<!-- BEGIN:agent -->
+> **Or let an agent fill it in.** Paste into Claude Code, Cursor or Codex: *"Set up the Pac-Man Graph template from https://beydemirfurkan.github.io/awesome-github-profile/llms.txt in my GitHub profile repo."*  
+> By hand: `npx github:beydemirfurkan/awesome-github-profile schema pacman-graph` lists the fields; `npx github:beydemirfurkan/awesome-github-profile fill pacman-graph --data me.json --out .` writes the files, holding every line to what the layout fits.
+<!-- END:agent -->
+
 ```markdown
 <p align="center">
   <img src="https://raw.githubusercontent.com/{{username}}/{{username}}/output/pacman-contribution-graph.svg" alt="pacman contribution graph" width="100%" />
@@ -90,18 +95,18 @@ Trigger once manually from the **Actions** tab to seed the `output` branch.
 ## Placeholders
 
 <!-- BEGIN:placeholders -->
-| Token | Replace it | Description | Example |
-|-------|------------|-------------|---------|
-| `{{username}}` | in the block below | GitHub username (also profile repo name) | `janedoe` |
-| `{{name}}` | in the block below | Display name | `Jane Doe` |
-| `{{tagline}}` | in the block below | One-liner | `arcade-grade frontend` |
-| `{{commit_count}}` | in the block below | Optional flair — your commit total this year | `1842` |
-| `{{streak_days}}` | in the block below | Optional — current contribution streak | `47` |
-| `{{current_stage}}` | in the block below | Optional — what you're working on, framed as game | `senior eng @ acme` |
-| `{{currently_paragraph}}` | in the block below | 1–2 sentences | `Building...` |
-| `{{website}}` | in the block below | Domain only | `jane.dev` |
-| `{{website_url}}` | in the block below | Full URL | `https://jane.dev` |
-| `{{twitter}}` | in the block below | Twitter handle without @ | `janedoe` |
+| Token | Replace it | Description | Example | Fits |
+|-------|------------|-------------|---------|------|
+| `{{username}}` | in the block below | GitHub username (also profile repo name) | `janedoe` | — |
+| `{{name}}` | in the block below | Display name | `Jane Doe` | — |
+| `{{tagline}}` | in the block below | One-liner | `arcade-grade frontend` | — |
+| `{{commit_count}}` | in the block below | Optional flair — your commit total this year | `1842` | — |
+| `{{streak_days}}` | in the block below | Optional — current contribution streak | `47` | — |
+| `{{current_stage}}` | in the block below | Optional — what you're working on, framed as game | `senior eng @ acme` | — |
+| `{{currently_paragraph}}` | in the block below | 1–2 sentences | `Building...` | — |
+| `{{website}}` | in the block below | Domain only | `jane.dev` | — |
+| `{{website_url}}` | in the block below | Full URL | `https://jane.dev` | — |
+| `{{twitter}}` | in the block below | Twitter handle without @ | `janedoe` | — |
 <!-- END:placeholders -->
 
 ## Customization Tips

@@ -24,8 +24,14 @@
     {
       "token": "caption",
       "where": "asset",
-      "description": "The mono caption under your name",
-      "example": "A YEAR, AS A VECTOR FIELD"
+      "description": "The mono caption after your role, under your name (set in caps)",
+      "example": "A year, as a vector field"
+    },
+    {
+      "token": "tagline",
+      "where": "asset",
+      "description": "Role, opening the caption line under your name (set in caps). The field itself is seeded art and is not regenerated",
+      "example": "Frontend engineer"
     },
     {
       "token": "year_paragraph",
@@ -48,7 +54,7 @@
     {
       "token": "website",
       "where": "markdown",
-      "description": "Domain shown to the reader",
+      "description": "Domain shown to the reader — also bottom right of the SVG",
       "example": "jane.dev"
     },
     {

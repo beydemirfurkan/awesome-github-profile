@@ -39,6 +39,11 @@ Which means the numbers printed on the map are measured off the map. There is no
 
 ## Copy & Customize
 
+<!-- BEGIN:agent -->
+> **Or let an agent fill it in.** Paste into Claude Code, Cursor or Codex: *"Set up the Voronoi Territory template from https://beydemirfurkan.github.io/awesome-github-profile/llms.txt in my GitHub profile repo."*  
+> By hand: `npx github:beydemirfurkan/awesome-github-profile schema voronoi-territory` lists the fields; `npx github:beydemirfurkan/awesome-github-profile fill voronoi-territory --data me.json --out .` writes the files, holding every line to what the layout fits.
+<!-- END:agent -->
+
 ```markdown
 <p align="center">
   <img src="./assets/voronoi-territory.svg" alt="{{name}} — languages by area" width="100%" />
@@ -59,16 +64,17 @@ Which means the numbers printed on the map are measured off the map. There is no
 ## Placeholders
 
 <!-- BEGIN:placeholders -->
-| Token | Replace it | Description | Example |
-|-------|------------|-------------|---------|
-| `{{name}}` | in the block below | Display name — also set in the SVG | `Jane Doe` |
-| `{{language_*}}` | inside the SVG | The nine language names and shares | `TypeScript · 31.0%` |
-| `{{territory_paragraph}}` | in the block below | What the split says about your work | `One language, and eight it talks to.` |
-| `{{project_*_name}}` | in the block below | Project name, one per bullet | `acme design system` |
-| `{{project_*_desc}}` | in the block below | One line on what it is | `tokens shipped to 14 teams` |
-| `{{website}}` | in the block below | Domain shown to the reader | `jane.dev` |
-| `{{website_url}}` | in the block below | Site URL with protocol | `https://jane.dev` |
-| `{{twitter}}` | in the block below | Twitter/X handle, no @ | `janedoe` |
+| Token | Replace it | Description | Example | Fits |
+|-------|------------|-------------|---------|------|
+| `{{name}}` | in the block below | Display name — also in the SVG caption (set in caps) | `Jane Doe` | 40 chars |
+| `{{language_*_name}}` | inside the SVG | Language name by rank, language_one_name (largest) … language_nine_name. The top six also label their cells; the cell areas are a solved diagram and are NOT recomputed — keep your ranking in the same order, or regenerate the art | `TypeScript` | 13 chars |
+| `{{language_*_share}}` | inside the SVG | Share for the same rank, as printed (legend and cell). Text only: the cell areas do not change | `31.0%` | 6 chars |
+| `{{territory_paragraph}}` | in the block below | What the split says about your work | `One language, and eight it talks to.` | — |
+| `{{project_*_name}}` | in the block below | Project name, one per bullet | `acme design system` | — |
+| `{{project_*_desc}}` | in the block below | One line on what it is | `tokens shipped to 14 teams` | — |
+| `{{website}}` | in the block below | Domain shown to the reader — also bottom right of the SVG | `jane.dev` | 24 chars |
+| `{{website_url}}` | in the block below | Site URL with protocol | `https://jane.dev` | — |
+| `{{twitter}}` | in the block below | Twitter/X handle, no @ | `janedoe` | — |
 <!-- END:placeholders -->
 
 ## Customization Tips

@@ -153,23 +153,23 @@
     <text x="840" y="80" font-size="10" letter-spacing="4" fill="#4fbcff">NEURAL/PULSE/LATTICE</text>
     <text x="840" y="98" font-size="10" letter-spacing="4" fill="#a5b4cf">v.2026.05 · ONLINE</text>
 
-    <text x="840" y="148" font-family="'Space Grotesk', system-ui, sans-serif" font-size="34" font-weight="700" fill="#fef3c7" letter-spacing="-0.5">Jane Doe</text>
-    <text x="840" y="170" font-size="11" letter-spacing="3" fill="#4fbcff">FRONTEND · INTERFACE · MOTION</text>
+    <text x="840" y="148" font-family="'Space Grotesk', system-ui, sans-serif" font-size="34" font-weight="700" fill="#fef3c7" letter-spacing="-0.5" data-slot="name" data-max="16">Jane Doe</text>
+    <text x="840" y="170" font-size="11" letter-spacing="3" fill="#4fbcff" data-slot="role" data-max="31" data-case="upper">FRONTEND · INTERFACE · MOTION</text>
 
     <line x1="840" y1="190" x2="1140" y2="190" stroke="#1a2a4a" stroke-width="0.6"/>
 
     <g transform="translate(840,214)" font-size="11" fill="#a5b4cf">
-      <text x="0" y="0">nodes</text>     <text x="160" y="0" fill="#fef3c7">10</text>
-      <text x="0" y="20">edges</text>     <text x="160" y="20" fill="#fef3c7">15</text>
-      <text x="0" y="40">signals/sec</text><text x="160" y="40" fill="#fef3c7">9</text>
-      <text x="0" y="60">commits/yr</text> <text x="160" y="60" fill="#fef3c7">1,842</text>
-      <text x="0" y="80">prs merged</text> <text x="160" y="80" fill="#fef3c7">86</text>
+      <text x="0" y="0" data-slot="stat_one_label" data-max="20">nodes</text>     <text x="160" y="0" fill="#fef3c7" data-slot="stat_one_value" data-max="20">10</text>
+      <text x="0" y="20" data-slot="stat_two_label" data-max="20">edges</text>     <text x="160" y="20" fill="#fef3c7" data-slot="stat_two_value" data-max="20">15</text>
+      <text x="0" y="40" data-slot="stat_three_label" data-max="20">signals/sec</text><text x="160" y="40" fill="#fef3c7" data-slot="stat_three_value" data-max="20">9</text>
+      <text x="0" y="60" data-slot="stat_four_label" data-max="20">commits/yr</text> <text x="160" y="60" fill="#fef3c7" data-slot="stat_four_value" data-max="20">1,842</text>
+      <text x="0" y="80" data-slot="stat_five_label" data-max="20">prs merged</text> <text x="160" y="80" fill="#fef3c7" data-slot="stat_five_value" data-max="20">86</text>
     </g>
 
     <line x1="840" y1="320" x2="1140" y2="320" stroke="#1a2a4a" stroke-width="0.6"/>
 
     <text x="840" y="344" font-size="10" letter-spacing="3" fill="#4fbcff">→ TRANSMIT</text>
-    <text x="840" y="362" font-size="11" fill="#a5b4cf">jane.dev   @janedoe</text>
+    <text x="840" y="362" font-size="11" fill="#a5b4cf"><tspan data-slot="website" data-max="26">jane.dev</tspan>   @<tspan data-slot="twitter" data-max="15">janedoe</tspan></text>
   </g>
 
   <!-- Status pill -->

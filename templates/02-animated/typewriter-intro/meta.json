@@ -17,14 +17,74 @@
     {
       "token": "name",
       "where": "markdown",
-      "description": "Display name",
+      "description": "Display name — also set on the whoami line of the SVG",
       "example": "Jane Doe"
     },
     {
-      "token": "prompt_outputs_*",
+      "token": "handle",
       "where": "asset",
-      "description": "prompts' content",
-      "example": "Jane Doe — frontend.engineer..."
+      "description": "Short username — the home directory in the window title (~/jane)",
+      "example": "jane"
+    },
+    {
+      "token": "prompt_host",
+      "where": "asset",
+      "description": "Prompt identity as user@machine, repeated on all four prompts",
+      "example": "jane@studio"
+    },
+    {
+      "token": "role",
+      "where": "asset",
+      "description": "What follows your name on the whoami line",
+      "example": "frontend.engineer · motion · type"
+    },
+    {
+      "token": "since_year",
+      "where": "asset",
+      "description": "Year you started, after \"est.\"",
+      "example": "2017"
+    },
+    {
+      "token": "location",
+      "where": "asset",
+      "description": "City on the whoami detail line",
+      "example": "istanbul"
+    },
+    {
+      "token": "availability",
+      "where": "asset",
+      "description": "Availability phrase ending the whoami detail line",
+      "example": "open to select projects"
+    },
+    {
+      "token": "currently_*",
+      "where": "asset",
+      "description": "Bullets under ## currently: currently_one … currently_three",
+      "example": "shaping the design system at acme"
+    },
+    {
+      "token": "website",
+      "where": "asset",
+      "description": "Domain on the contact line",
+      "example": "jane.dev"
+    },
+    {
+      "token": "twitter",
+      "where": "asset",
+      "description": "Twitter/X handle without @",
+      "example": "janedoe"
+    },
+    {
+      "token": "linkedin",
+      "where": "asset",
+      "description": "LinkedIn handle — the part after in/",
+      "example": "janedoe"
+    },
+    {
+      "token": "email",
+      "where": "asset",
+      "description": "Email on the contact line",
+      "example": "hello@jane.dev"
     },
     {
       "token": "essay_*_title",

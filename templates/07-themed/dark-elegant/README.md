@@ -41,6 +41,11 @@ The shimmer is the texture — gold dim, to bright cream, back to gold dim, trav
 
 ## Copy & Customize (paste into README.md)
 
+<!-- BEGIN:agent -->
+> **Or let an agent fill it in.** Paste into Claude Code, Cursor or Codex: *"Set up the Dark Elegant template from https://beydemirfurkan.github.io/awesome-github-profile/llms.txt in my GitHub profile repo."*  
+> By hand: `npx github:beydemirfurkan/awesome-github-profile schema dark-elegant` lists the fields; `npx github:beydemirfurkan/awesome-github-profile fill dark-elegant --data me.json --out .` writes the files, holding every line to what the layout fits.
+<!-- END:agent -->
+
 ```markdown
 <p align="center">
   <img src="./assets/dark-elegant-hero.svg" alt="{{name}} — atelier" width="100%" />
@@ -75,21 +80,23 @@ The shimmer is the texture — gold dim, to bright cream, back to gold dim, trav
 ## Placeholders
 
 <!-- BEGIN:placeholders -->
-| Token | Replace it | Description | Example |
-|-------|------------|-------------|---------|
-| `{{monogram}}` | inside the SVG | Two-letter italic mark | `JD` |
-| `{{name}}` | in the block below | Full name in serif caps | `Jane Doe` |
-| `{{tagline}}` | inside the SVG | Tagline between em-dashes | `— DEVELOPER · DESIGNER —` |
-| `{{epigraph}}` | inside the SVG | Italic quote | `"the slowest type of software..."` |
-| `{{location_stamps}}` | inside the SVG | Top register marks | `EST. MMXVII / ATELIER · ISTANBUL · OSLO` |
-| `{{approach_paragraph}}` | in the block below | 2 sentences | `Quiet practice. Long timelines.` |
-| `{{currently_paragraph}}` | in the block below | 2 sentences | `Shaping the design system at Acme...` |
-| `{{project_*_name}}` | in the block below | Project name | `acme design system` |
-| `{{project_*_desc}}` | in the block below | One-liner | `tokens shipped to 14 teams` |
-| `{{username}}` | in the block below | GitHub username | `janedoe` |
-| `{{website}}` | in the block below | Domain | `jane.dev` |
-| `{{twitter}}` | in the block below | Twitter without @ | `janedoe` |
-| `{{email}}` | in the block below | Email | `hello@jane.dev` |
+| Token | Replace it | Description | Example | Fits |
+|-------|------------|-------------|---------|------|
+| `{{monogram}}` | inside the SVG | Your initials, two or three letters — set in all three monogram layers | `JD` | 3 chars |
+| `{{name}}` | in the block below | Full name — also set in the SVG under the monogram | `Jane Doe` | 57 chars |
+| `{{tagline}}` | inside the SVG | Role line between the em-dashes (drawn upper-case) | `Developer · Designer` | 80 chars |
+| `{{epigraph}}` | inside the SVG | One-line italic quote — the quote marks are drawn | `the slowest type of software is the kind that lasts.` | 126 chars |
+| `{{est_year}}` | inside the SVG | Year founded, after "EST.", in Roman numerals | `MMXVII` | 12 chars |
+| `{{locations}}` | inside the SVG | Cities after "ATELIER ·" in the top register (drawn upper-case) | `Istanbul · Oslo` | 78 chars |
+| `{{linkedin}}` | inside the SVG | LinkedIn handle after IN/ in the bottom register (drawn upper-case) | `janedoe` | 20 chars |
+| `{{approach_paragraph}}` | in the block below | 2 sentences | `Quiet practice. Long timelines.` | — |
+| `{{currently_paragraph}}` | in the block below | 2 sentences | `Shaping the design system at Acme...` | — |
+| `{{project_*_name}}` | in the block below | Project name | `acme design system` | — |
+| `{{project_*_desc}}` | in the block below | One-liner | `tokens shipped to 14 teams` | — |
+| `{{username}}` | in the block below | GitHub username | `janedoe` | — |
+| `{{website}}` | in the block below | Domain — also set, upper-cased, in the SVG bottom register | `jane.dev` | 30 chars |
+| `{{twitter}}` | in the block below | Twitter without @ | `janedoe` | — |
+| `{{email}}` | in the block below | Email — also set, upper-cased, in the SVG bottom register | `hello@jane.dev` | 32 chars |
 <!-- END:placeholders -->
 
 ## Customization Tips

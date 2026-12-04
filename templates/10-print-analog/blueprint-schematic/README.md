@@ -39,6 +39,11 @@ The filter is on the linework group only. Displacing text turns it to mush.
 
 ## Copy & Customize
 
+<!-- BEGIN:agent -->
+> **Or let an agent fill it in.** Paste into Claude Code, Cursor or Codex: *"Set up the Blueprint Schematic template from https://beydemirfurkan.github.io/awesome-github-profile/llms.txt in my GitHub profile repo."*  
+> By hand: `npx github:beydemirfurkan/awesome-github-profile schema blueprint-schematic` lists the fields; `npx github:beydemirfurkan/awesome-github-profile fill blueprint-schematic --data me.json --out .` writes the files, holding every line to what the layout fits.
+<!-- END:agent -->
+
 ```markdown
 <p align="center">
   <img src="./assets/blueprint-schematic.svg" alt="{{name}} — profile assembly" width="100%" />
@@ -65,19 +70,20 @@ The filter is on the linework group only. Displacing text turns it to mush.
 ## Placeholders
 
 <!-- BEGIN:placeholders -->
-| Token | Replace it | Description | Example |
-|-------|------------|-------------|---------|
-| `{{name}}` | in the block below | Display name — also set in the title block | `Jane Doe` |
-| `{{callout_*}}` | inside the SVG | The four numbered callout labels | `HERO — self-hosted SVG` |
-| `{{drawn_by}}` | inside the SVG | Title-block author field | `janedoe` |
-| `{{revision}}` | inside the SVG | Title-block revision letter | `C` |
-| `{{section_one_note}}` | in the block below | A line about your hero section | `One self-hosted SVG, no services.` |
-| `{{section_two_note}}` | in the block below | A line about what you are doing now | `Shaping the design system at Acme.` |
-| `{{project_*_name}}` | in the block below | Project name, one per bullet | `acme design system` |
-| `{{project_*_desc}}` | in the block below | One line on what it is | `tokens shipped to 14 teams` |
-| `{{website}}` | in the block below | Domain shown to the reader | `jane.dev` |
-| `{{website_url}}` | in the block below | Site URL with protocol | `https://jane.dev` |
-| `{{twitter}}` | in the block below | Twitter/X handle, no @ | `janedoe` |
+| Token | Replace it | Description | Example | Fits |
+|-------|------------|-------------|---------|------|
+| `{{name}}` | in the block below | Display name — also set in the title block | `Jane Doe` | 20 chars |
+| `{{callout_*}}` | inside the SVG | The four numbered callout labels | `HERO — self-hosted SVG` | 31 chars |
+| `{{drawn_by}}` | inside the SVG | Title-block author field | `janedoe` | 18 chars |
+| `{{revision}}` | inside the SVG | Title-block revision letter | `C` | 12 chars |
+| `{{drawn_date}}` | inside the SVG | Title-block DATE field | `2026-09` | 12 chars |
+| `{{section_one_note}}` | in the block below | A line about your hero section | `One self-hosted SVG, no services.` | — |
+| `{{section_two_note}}` | in the block below | A line about what you are doing now | `Shaping the design system at Acme.` | — |
+| `{{project_*_name}}` | in the block below | Project name, one per bullet | `acme design system` | — |
+| `{{project_*_desc}}` | in the block below | One line on what it is | `tokens shipped to 14 teams` | — |
+| `{{website}}` | in the block below | Domain shown to the reader — also in the title block | `jane.dev` | 14 chars |
+| `{{website_url}}` | in the block below | Site URL with protocol | `https://jane.dev` | — |
+| `{{twitter}}` | in the block below | Twitter/X handle, no @ | `janedoe` | — |
 <!-- END:placeholders -->
 
 ## Customization Tips

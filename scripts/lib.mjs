@@ -157,10 +157,9 @@ export function copySample(md) {
   return out.join('\n')
 }
 
-/** `{{token}}` names in source order, de-duplicated. */
-export function tokensIn(text) {
-  return [...new Set([...text.matchAll(/\{\{([a-zA-Z0-9_]+)\}\}/g)].map((m) => m[1]))]
-}
+// `{{token}}` names in source order, de-duplicated. Lives with the fill code
+// so the CLI, the validator and the gallery agree on what a token is.
+export { tokensIn } from './fill-core.mjs'
 
 /**
  * Distinct external hosts the pasted sample would actually fetch from.

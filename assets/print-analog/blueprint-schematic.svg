@@ -62,13 +62,13 @@
   </g>
   <g font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" fill="#eaf7ff">
     <circle cx="678" cy="91" r="11" fill="none" stroke="#bfe4f7" stroke-width="1"/><text x="678" y="95" text-anchor="middle" font-size="10">01</text>
-    <text x="700" y="95">HERO — self-hosted SVG</text>
+    <text x="700" y="95" data-slot="callout_one" data-max="60">HERO — self-hosted SVG</text>
     <circle cx="678" cy="151" r="11" fill="none" stroke="#bfe4f7" stroke-width="1"/><text x="678" y="155" text-anchor="middle" font-size="10">02</text>
-    <text x="700" y="155">CURRENTLY — three lines</text>
+    <text x="700" y="155" data-slot="callout_two" data-max="60">CURRENTLY — three lines</text>
     <circle cx="678" cy="211" r="11" fill="none" stroke="#bfe4f7" stroke-width="1"/><text x="678" y="215" text-anchor="middle" font-size="10">03</text>
-    <text x="700" y="215">WORK — collapsible</text>
+    <text x="700" y="215" data-slot="callout_three" data-max="60">WORK — collapsible</text>
     <circle cx="678" cy="271" r="11" fill="none" stroke="#bfe4f7" stroke-width="1"/><text x="678" y="275" text-anchor="middle" font-size="10">04</text>
-    <text x="700" y="275">CONTACT — one line</text>
+    <text x="700" y="275" data-slot="callout_four" data-max="31">CONTACT — one line</text>
   </g>
 
   <!-- Overall dimension -->
@@ -88,12 +88,12 @@
     <line x1="1078" y1="286" x2="1078" y2="384"/>
   </g>
   <g font-family="ui-monospace, Menlo, Consolas, monospace" fill="#eaf7ff">
-    <text x="948" y="276" font-size="14" letter-spacing="2">JANE DOE</text>
-    <text x="948" y="300" font-size="8" fill="#7fc4e6" letter-spacing="2">DRAWN BY</text><text x="948" y="313" font-size="11">janedoe</text>
+    <text x="948" y="276" font-size="14" letter-spacing="2" data-slot="name" data-max="20" data-case="upper">JANE DOE</text>
+    <text x="948" y="300" font-size="8" fill="#7fc4e6" letter-spacing="2">DRAWN BY</text><text x="948" y="313" font-size="11" data-slot="drawn_by" data-max="18">janedoe</text>
     <text x="1090" y="300" font-size="8" fill="#7fc4e6" letter-spacing="2">SCALE</text><text x="1090" y="313" font-size="11">1:1</text>
     <text x="948" y="334" font-size="8" fill="#7fc4e6" letter-spacing="2">SHEET</text><text x="948" y="347" font-size="11">01 OF 01</text>
-    <text x="1090" y="334" font-size="8" fill="#7fc4e6" letter-spacing="2">REV</text><text x="1090" y="347" font-size="11">C</text>
-    <text x="948" y="370" font-size="8" fill="#7fc4e6" letter-spacing="2">DATE</text><text x="1000" y="370" font-size="10">2026-09</text>
-    <text x="1090" y="370" font-size="10">jane.dev</text>
+    <text x="1090" y="334" font-size="8" fill="#7fc4e6" letter-spacing="2">REV</text><text x="1090" y="347" font-size="11" data-slot="revision" data-max="12">C</text>
+    <text x="948" y="370" font-size="8" fill="#7fc4e6" letter-spacing="2">DATE</text><text x="1000" y="370" font-size="10" data-slot="drawn_date" data-max="12">2026-09</text>
+    <text x="1090" y="370" font-size="10" data-slot="website" data-max="14">jane.dev</text>
   </g>
 </svg>

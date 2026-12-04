@@ -29,43 +29,43 @@
   <circle cx="150" cy="59" r="6.5" fill="#27c93f"/>
 
   <!-- Window title -->
-  <text x="600" y="63" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="11" fill="#7a7f99" letter-spacing="2">~/jane — zsh — 124×34</text>
+  <text x="600" y="63" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="11" fill="#7a7f99" letter-spacing="2">~/<tspan data-slot="handle" data-max="83">jane</tspan> — zsh — 124×34</text>
 
   <!-- Terminal content -->
   <g font-family="'JetBrains Mono', 'Fira Code', monospace" font-size="14">
     <!-- Prompt 1 -->
-    <text x="110" y="112" fill="#a78bfa">jane@studio</text>
+    <text x="110" y="112" fill="#a78bfa" data-slot="prompt_host" data-max="12">jane@studio</text>
     <text x="220" y="112" fill="#7a7f99">:</text>
     <text x="226" y="112" fill="#7ee787">~</text>
     <text x="236" y="112" fill="#7a7f99">$</text>
     <text x="248" y="112" fill="#c9d1d9">whoami --verbose</text>
-    <text x="110" y="134" fill="#c9d1d9">↳ Jane Doe — frontend.engineer · motion · type</text>
-    <text x="110" y="152" fill="#7a7f99">  est.2017 · istanbul · open to select projects</text>
+    <text x="110" y="134" fill="#c9d1d9">↳ <tspan data-slot="name" data-max="30">Jane Doe</tspan> — <tspan data-slot="role" data-max="80">frontend.engineer · motion · type</tspan></text>
+    <text x="110" y="152" fill="#7a7f99">  est.<tspan data-slot="since_year" data-max="4">2017</tspan> · <tspan data-slot="location" data-max="30">istanbul</tspan> · <tspan data-slot="availability" data-max="80">open to select projects</tspan></text>
 
     <!-- Prompt 2 -->
-    <text x="110" y="182" fill="#a78bfa">jane@studio</text>
+    <text x="110" y="182" fill="#a78bfa" data-slot="prompt_host" data-max="12">jane@studio</text>
     <text x="220" y="182" fill="#7a7f99">:</text>
     <text x="226" y="182" fill="#7ee787">~</text>
     <text x="236" y="182" fill="#7a7f99">$</text>
     <text x="248" y="182" fill="#c9d1d9">cat now.md</text>
     <text x="110" y="204" fill="#fcd34d">## currently</text>
-    <text x="110" y="224" fill="#c9d1d9">- shaping the design system at acme</text>
-    <text x="110" y="242" fill="#c9d1d9">- writing about css.layers and motion at jane.dev/log</text>
-    <text x="110" y="260" fill="#c9d1d9">- learning rust shaders for fun</text>
+    <text x="110" y="224" fill="#c9d1d9">- <tspan data-slot="currently_one" data-max="124">shaping the design system at acme</tspan></text>
+    <text x="110" y="242" fill="#c9d1d9">- <tspan data-slot="currently_two" data-max="124">writing about css.layers and motion at jane.dev/log</tspan></text>
+    <text x="110" y="260" fill="#c9d1d9">- <tspan data-slot="currently_three" data-max="124">learning rust shaders for fun</tspan></text>
 
     <!-- Prompt 3 -->
-    <text x="110" y="290" fill="#a78bfa">jane@studio</text>
+    <text x="110" y="290" fill="#a78bfa" data-slot="prompt_host" data-max="12">jane@studio</text>
     <text x="220" y="290" fill="#7a7f99">:</text>
     <text x="226" y="290" fill="#7ee787">~</text>
     <text x="236" y="290" fill="#7a7f99">$</text>
     <text x="248" y="290" fill="#c9d1d9">contact --all</text>
-    <text x="110" y="312" fill="#58a6ff">→ jane.dev</text>
-    <text x="220" y="312" fill="#58a6ff">@janedoe</text>
-    <text x="320" y="312" fill="#58a6ff">in/janedoe</text>
-    <text x="430" y="312" fill="#58a6ff">hello@jane.dev</text>
+    <!-- One flowing line, not four columns: a long handle pushes the next
+         field along instead of running into it. Monospace, so the three-space
+         gaps land within a few pixels of where the columns used to be. -->
+    <text x="110" y="312" fill="#58a6ff" xml:space="preserve">→ <tspan data-slot="website" data-max="30">jane.dev</tspan>   @<tspan data-slot="twitter" data-max="15">janedoe</tspan>   in/<tspan data-slot="linkedin" data-max="30">janedoe</tspan>   <tspan data-slot="email" data-max="32">hello@jane.dev</tspan></text>
 
     <!-- Final prompt with cursor -->
-    <text x="110" y="342" fill="#a78bfa">jane@studio</text>
+    <text x="110" y="342" fill="#a78bfa" data-slot="prompt_host" data-max="12">jane@studio</text>
     <text x="220" y="342" fill="#7a7f99">:</text>
     <text x="226" y="342" fill="#7ee787">~</text>
     <text x="236" y="342" fill="#7a7f99">$</text>

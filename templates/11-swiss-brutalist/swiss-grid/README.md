@@ -39,6 +39,11 @@ One accent, used twice: the surname and a four-pixel rule under the statement. A
 
 ## Copy & Customize
 
+<!-- BEGIN:agent -->
+> **Or let an agent fill it in.** Paste into Claude Code, Cursor or Codex: *"Set up the Swiss Grid template from https://beydemirfurkan.github.io/awesome-github-profile/llms.txt in my GitHub profile repo."*  
+> By hand: `npx github:beydemirfurkan/awesome-github-profile schema swiss-grid` lists the fields; `npx github:beydemirfurkan/awesome-github-profile fill swiss-grid --data me.json --out .` writes the files, holding every line to what the layout fits.
+<!-- END:agent -->
+
 ```markdown
 <p align="center">
   <img src="./assets/swiss-grid.svg" alt="{{name}} — {{tagline}}" width="100%" />
@@ -60,19 +65,24 @@ One accent, used twice: the surname and a four-pixel rule under the statement. A
 ## Placeholders
 
 <!-- BEGIN:placeholders -->
-| Token | Replace it | Description | Example |
-|-------|------------|-------------|---------|
-| `{{name}}` | in the block below | Display name — split across two elements in the SVG | `Jane Doe` |
-| `{{tagline}}` | in the block below | Role line in the running head | `Frontend engineer` |
-| `{{statement_*}}` | inside the SVG | The three ragged-right statement lines | `Interfaces that hold up` |
-| `{{index_*}}` | inside the SVG | The four numbered index entries | `Design systems` |
-| `{{statement_heading}}` | in the block below | Heading above your statement paragraph | `what I do` |
-| `{{statement_paragraph}}` | in the block below | A paragraph in your own words | `I build design systems that survive adoption.` |
-| `{{project_*_name}}` | in the block below | Project name, one per bullet | `acme design system` |
-| `{{project_*_desc}}` | in the block below | One line on what it is | `tokens shipped to 14 teams` |
-| `{{website}}` | in the block below | Domain shown to the reader | `jane.dev` |
-| `{{website_url}}` | in the block below | Site URL with protocol | `https://jane.dev` |
-| `{{twitter}}` | in the block below | Twitter/X handle, no @ | `janedoe` |
+| Token | Replace it | Description | Example | Fits |
+|-------|------------|-------------|---------|------|
+| `{{name}}` | in the block below | Display name in the README — the SVG sets it as name_first + name_last | `Jane Doe` | — |
+| `{{tagline}}` | in the block below | Role line — also the running head in the SVG (set in caps) | `Frontend engineer` | 32 chars |
+| `{{statement_line_*}}` | inside the SVG | The three ragged-right statement lines (statement_line_one … statement_line_three) | `Interfaces that hold up` | 28 chars |
+| `{{index_*_title}}` | inside the SVG | Index entry heading, one per column (index_one_title … index_four_title) | `Design systems` | 26 chars |
+| `{{index_*_note}}` | inside the SVG | Mono note under each index heading | `tokens · primitives · docs` | 36 chars |
+| `{{name_first}}` | inside the SVG | First half of the name, set in black at 140px | `Jane` | 5 chars |
+| `{{name_last}}` | inside the SVG | Second half of the name, set in the red accent at x=470 | `Doe` | 4 chars |
+| `{{location}}` | inside the SVG | City in the running head (set in caps) | `Istanbul` | 16 chars |
+| `{{year}}` | inside the SVG | Year in the running head, in Roman numerals as drawn | `MMXXVI` | 8 chars |
+| `{{statement_heading}}` | in the block below | Heading above your statement paragraph | `what I do` | — |
+| `{{statement_paragraph}}` | in the block below | A paragraph in your own words | `I build design systems that survive adoption.` | — |
+| `{{project_*_name}}` | in the block below | Project name, one per bullet | `acme design system` | — |
+| `{{project_*_desc}}` | in the block below | One line on what it is | `tokens shipped to 14 teams` | — |
+| `{{website}}` | in the block below | Domain shown to the reader | `jane.dev` | 24 chars |
+| `{{website_url}}` | in the block below | Site URL with protocol | `https://jane.dev` | — |
+| `{{twitter}}` | in the block below | Twitter/X handle, no @ | `janedoe` | 15 chars |
 <!-- END:placeholders -->
 
 ## Customization Tips

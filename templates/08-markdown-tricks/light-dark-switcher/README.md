@@ -36,6 +36,11 @@ The `<img>` `alt` is mandatory — it appears for screen readers and when both s
 
 ## Copy & Customize — three useful patterns
 
+<!-- BEGIN:agent -->
+> **Or let an agent fill it in.** Paste into Claude Code, Cursor or Codex: *"Set up the Light / Dark Switcher template from https://beydemirfurkan.github.io/awesome-github-profile/llms.txt in my GitHub profile repo."*  
+> By hand: `npx github:beydemirfurkan/awesome-github-profile schema light-dark-switcher` lists the fields; `npx github:beydemirfurkan/awesome-github-profile fill light-dark-switcher --data me.json --out .` writes the files, holding every line to what the layout fits.
+<!-- END:agent -->
+
 ### 1. Theme-aware stats card
 
 ```markdown
@@ -71,10 +76,10 @@ Useful when your project has a light wordmark and a dark wordmark.
 ## Placeholders
 
 <!-- BEGIN:placeholders -->
-| Token | Replace it | Description | Example |
-|-------|------------|-------------|---------|
-| `{{username}}` | in the block below | GitHub username | `janedoe` |
-| `{{project_name}}` | in the block below | Project name (for alt text) | `acme design system` |
+| Token | Replace it | Description | Example | Fits |
+|-------|------------|-------------|---------|------|
+| `{{username}}` | in the block below | GitHub username | `janedoe` | — |
+| `{{project_name}}` | in the block below | Project name (for alt text) | `acme design system` | — |
 <!-- END:placeholders -->
 
 ## Customization Tips

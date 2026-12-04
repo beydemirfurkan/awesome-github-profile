@@ -18,14 +18,20 @@
     {
       "token": "name",
       "where": "markdown",
-      "description": "Display name — also set in the SVG",
+      "description": "Display name — also in the SVG caption (set in caps)",
       "example": "Jane Doe"
     },
     {
-      "token": "language_*",
+      "token": "language_*_name",
       "where": "asset",
-      "description": "The nine language names and shares",
-      "example": "TypeScript · 31.0%"
+      "description": "Language name by rank, language_one_name (largest) … language_nine_name. The top six also label their cells; the cell areas are a solved diagram and are NOT recomputed — keep your ranking in the same order, or regenerate the art",
+      "example": "TypeScript"
+    },
+    {
+      "token": "language_*_share",
+      "where": "asset",
+      "description": "Share for the same rank, as printed (legend and cell). Text only: the cell areas do not change",
+      "example": "31.0%"
     },
     {
       "token": "territory_paragraph",
@@ -48,7 +54,7 @@
     {
       "token": "website",
       "where": "markdown",
-      "description": "Domain shown to the reader",
+      "description": "Domain shown to the reader — also bottom right of the SVG",
       "example": "jane.dev"
     },
     {

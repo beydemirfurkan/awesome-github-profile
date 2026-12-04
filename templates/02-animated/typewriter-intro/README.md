@@ -38,6 +38,11 @@ The obvious way to build a typing terminal is a hosted typing-SVG service — un
 
 ## Copy & Customize (paste into README.md)
 
+<!-- BEGIN:agent -->
+> **Or let an agent fill it in.** Paste into Claude Code, Cursor or Codex: *"Set up the Typewriter Intro template from https://beydemirfurkan.github.io/awesome-github-profile/llms.txt in my GitHub profile repo."*  
+> By hand: `npx github:beydemirfurkan/awesome-github-profile schema typewriter-intro` lists the fields; `npx github:beydemirfurkan/awesome-github-profile fill typewriter-intro --data me.json --out .` writes the files, holding every line to what the layout fits.
+<!-- END:agent -->
+
 ```markdown
 <p align="center">
   <img src="./assets/typewriter-intro.svg" alt="{{name}} — terminal session" width="100%" />
@@ -57,15 +62,25 @@ The obvious way to build a typing terminal is a hosted typing-SVG service — un
 ## Placeholders
 
 <!-- BEGIN:placeholders -->
-| Token | Replace it | Description | Example |
-|-------|------------|-------------|---------|
-| `{{name}}` | in the block below | Display name | `Jane Doe` |
-| `{{prompt_outputs_*}}` | inside the SVG | prompts' content | `Jane Doe — frontend.engineer...` |
-| `{{essay_*_title}}` | in the block below | Essay link | `On the slowness of good interfaces` |
-| `{{essay_*_url}}` | in the block below | URL | `https://jane.dev/log/slow` |
-| `{{project_*_name}}` | in the block below | Project name, one per row | `acme-ds` |
-| `{{project_*_url}}` | in the block below | Repo or site URL for that project | `https://github.com/jane/acme-ds` |
-| `{{project_*_desc}}` | in the block below | One line on what it is | `token-driven UI kit` |
+| Token | Replace it | Description | Example | Fits |
+|-------|------------|-------------|---------|------|
+| `{{name}}` | in the block below | Display name — also set on the whoami line of the SVG | `Jane Doe` | 30 chars |
+| `{{handle}}` | inside the SVG | Short username — the home directory in the window title (~/jane) | `jane` | 83 chars |
+| `{{prompt_host}}` | inside the SVG | Prompt identity as user@machine, repeated on all four prompts | `jane@studio` | 12 chars |
+| `{{role}}` | inside the SVG | What follows your name on the whoami line | `frontend.engineer · motion · type` | 80 chars |
+| `{{since_year}}` | inside the SVG | Year you started, after "est." | `2017` | 4 chars |
+| `{{location}}` | inside the SVG | City on the whoami detail line | `istanbul` | 30 chars |
+| `{{availability}}` | inside the SVG | Availability phrase ending the whoami detail line | `open to select projects` | 80 chars |
+| `{{currently_*}}` | inside the SVG | Bullets under ## currently: currently_one … currently_three | `shaping the design system at acme` | 124 chars |
+| `{{website}}` | inside the SVG | Domain on the contact line | `jane.dev` | 30 chars |
+| `{{twitter}}` | inside the SVG | Twitter/X handle without @ | `janedoe` | 15 chars |
+| `{{linkedin}}` | inside the SVG | LinkedIn handle — the part after in/ | `janedoe` | 30 chars |
+| `{{email}}` | inside the SVG | Email on the contact line | `hello@jane.dev` | 32 chars |
+| `{{essay_*_title}}` | in the block below | Essay link | `On the slowness of good interfaces` | — |
+| `{{essay_*_url}}` | in the block below | URL | `https://jane.dev/log/slow` | — |
+| `{{project_*_name}}` | in the block below | Project name, one per row | `acme-ds` | — |
+| `{{project_*_url}}` | in the block below | Repo or site URL for that project | `https://github.com/jane/acme-ds` | — |
+| `{{project_*_desc}}` | in the block below | One line on what it is | `token-driven UI kit` | — |
 <!-- END:placeholders -->
 
 ## Customization Tips

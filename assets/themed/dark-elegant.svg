@@ -56,36 +56,36 @@
   </g>
 
   <!-- Monogram glow halo -->
-  <text x="600" y="220" text-anchor="middle" font-family="'Playfair Display', 'Bodoni Moda', Georgia, serif" font-size="180" font-weight="500" font-style="italic" fill="url(#de-gold)" filter="url(#de-glow)" opacity="0.4">JD</text>
+  <text x="600" y="220" text-anchor="middle" font-family="'Playfair Display', 'Bodoni Moda', Georgia, serif" font-size="180" font-weight="500" font-style="italic" fill="url(#de-gold)" filter="url(#de-glow)" opacity="0.4" data-slot="monogram" data-max="3" data-case="upper">JD</text>
 
   <!-- Monogram base -->
-  <text x="600" y="220" text-anchor="middle" font-family="'Playfair Display', 'Bodoni Moda', Georgia, serif" font-size="180" font-weight="500" font-style="italic" fill="url(#de-gold)">JD</text>
+  <text x="600" y="220" text-anchor="middle" font-family="'Playfair Display', 'Bodoni Moda', Georgia, serif" font-size="180" font-weight="500" font-style="italic" fill="url(#de-gold)" data-slot="monogram" data-max="3" data-case="upper">JD</text>
 
   <!-- Shimmer sweep over monogram -->
-  <text x="600" y="220" text-anchor="middle" font-family="'Playfair Display', 'Bodoni Moda', Georgia, serif" font-size="180" font-weight="500" font-style="italic" fill="url(#de-shimmer)">JD</text>
+  <text x="600" y="220" text-anchor="middle" font-family="'Playfair Display', 'Bodoni Moda', Georgia, serif" font-size="180" font-weight="500" font-style="italic" fill="url(#de-shimmer)" data-slot="monogram" data-max="3" data-case="upper">JD</text>
 
   <!-- Hairline divider -->
   <line x1="540" y1="240" x2="660" y2="240" stroke="#d4af37" stroke-width="0.6"/>
 
   <!-- Name -->
-  <text x="600" y="278" text-anchor="middle" font-family="'Playfair Display', Georgia, serif" font-size="28" font-weight="400" fill="#f5f5f0" letter-spacing="3">Jane Doe</text>
+  <text x="600" y="278" text-anchor="middle" font-family="'Playfair Display', Georgia, serif" font-size="28" font-weight="400" fill="#f5f5f0" letter-spacing="3" data-slot="name" data-max="57">Jane Doe</text>
 
   <!-- Tagline -->
-  <text x="600" y="304" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10" fill="#d4af37" letter-spacing="6">— DEVELOPER · DESIGNER —</text>
+  <text x="600" y="304" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10" fill="#d4af37" letter-spacing="6">— <tspan data-slot="tagline" data-max="80" data-case="upper">DEVELOPER · DESIGNER</tspan> —</text>
 
   <!-- Quote -->
-  <text x="600" y="338" text-anchor="middle" font-family="'Playfair Display', Georgia, serif" font-style="italic" font-size="14" fill="#a3a3a3">"the slowest type of software is the kind that lasts."</text>
+  <text x="600" y="338" text-anchor="middle" font-family="'Playfair Display', Georgia, serif" font-style="italic" font-size="14" fill="#a3a3a3">"<tspan data-slot="epigraph" data-max="126">the slowest type of software is the kind that lasts.</tspan>"</text>
 
   <!-- Top register -->
   <g font-family="'JetBrains Mono', monospace" font-size="9" letter-spacing="4" fill="#d4af37">
     <g transform="translate(76,40)">
-      <text x="0" y="0">EST. MMXVII</text>
+      <text x="0" y="0">EST. <tspan data-slot="est_year" data-max="12" data-case="upper">MMXVII</tspan></text>
     </g>
     <g transform="translate(1124,40)" text-anchor="end">
-      <text x="0" y="0">ATELIER · ISTANBUL · OSLO</text>
+      <text x="0" y="0">ATELIER · <tspan data-slot="locations" data-max="78" data-case="upper">ISTANBUL · OSLO</tspan></text>
     </g>
   </g>
 
   <!-- Bottom register — JANE.DEV -->
-  <text x="600" y="392" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10" fill="#a3a3a3" letter-spacing="6">JANE.DEV  ·  HELLO@JANE.DEV  ·  IN/JANEDOE</text>
+  <text x="600" y="392" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10" fill="#a3a3a3" letter-spacing="6"><tspan data-slot="website" data-max="30" data-case="upper">JANE.DEV</tspan>  ·  <tspan data-slot="email" data-max="32" data-case="upper">HELLO@JANE.DEV</tspan>  ·  IN/<tspan data-slot="linkedin" data-max="20" data-case="upper">JANEDOE</tspan></text>
 </svg>

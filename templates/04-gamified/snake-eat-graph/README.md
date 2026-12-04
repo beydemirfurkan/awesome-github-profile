@@ -63,6 +63,11 @@ The workflow commits the generated files to a separate `output` branch — they 
 
 ## Copy & Customize (paste into README.md)
 
+<!-- BEGIN:agent -->
+> **Or let an agent fill it in.** Paste into Claude Code, Cursor or Codex: *"Set up the Snake Eat Graph template from https://beydemirfurkan.github.io/awesome-github-profile/llms.txt in my GitHub profile repo."*  
+> By hand: `npx github:beydemirfurkan/awesome-github-profile schema snake-eat-graph` lists the fields; `npx github:beydemirfurkan/awesome-github-profile fill snake-eat-graph --data me.json --out .` writes the files, holding every line to what the layout fits.
+<!-- END:agent -->
+
 ```markdown
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/{{username}}/{{username}}/output/snake-dark.svg" />
@@ -82,14 +87,14 @@ The snake above is built fresh every day — it's eating real commits, not props
 ## Placeholders
 
 <!-- BEGIN:placeholders -->
-| Token | Replace it | Description | Example |
-|-------|------------|-------------|---------|
-| `{{username}}` | in the block below | GitHub username (also profile repo name) | `janedoe` |
-| `{{name}}` | in the block below | Display name | `Jane Doe` |
-| `{{tagline}}` | in the block below | One-liner | `frontend, daily.` |
-| `{{website}}` | in the block below | Domain only | `jane.dev` |
-| `{{website_url}}` | in the block below | Full URL | `https://jane.dev` |
-| `{{twitter}}` | in the block below | Twitter handle without @ | `janedoe` |
+| Token | Replace it | Description | Example | Fits |
+|-------|------------|-------------|---------|------|
+| `{{username}}` | in the block below | GitHub username (also profile repo name) | `janedoe` | — |
+| `{{name}}` | in the block below | Display name | `Jane Doe` | — |
+| `{{tagline}}` | in the block below | One-liner | `frontend, daily.` | — |
+| `{{website}}` | in the block below | Domain only | `jane.dev` | — |
+| `{{website_url}}` | in the block below | Full URL | `https://jane.dev` | — |
+| `{{twitter}}` | in the block below | Twitter handle without @ | `janedoe` | — |
 <!-- END:placeholders -->
 
 ## Customization Tips

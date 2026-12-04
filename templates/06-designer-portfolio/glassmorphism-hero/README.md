@@ -39,6 +39,11 @@ Remove that highlight and the whole thing collapses into a blurred rectangle. It
 
 ## Copy & Customize (paste into README.md)
 
+<!-- BEGIN:agent -->
+> **Or let an agent fill it in.** Paste into Claude Code, Cursor or Codex: *"Set up the Glassmorphism Hero template from https://beydemirfurkan.github.io/awesome-github-profile/llms.txt in my GitHub profile repo."*  
+> By hand: `npx github:beydemirfurkan/awesome-github-profile schema glassmorphism-hero` lists the fields; `npx github:beydemirfurkan/awesome-github-profile fill glassmorphism-hero --data me.json --out .` writes the files, holding every line to what the layout fits.
+<!-- END:agent -->
+
 ```markdown
 <p align="center">
   <img src="./assets/glassmorphism-hero.svg" alt="{{name}} — studio portrait" width="100%" />
@@ -64,20 +69,26 @@ Remove that highlight and the whole thing collapses into a blurred rectangle. It
 ## Placeholders
 
 <!-- BEGIN:placeholders -->
-| Token | Replace it | Description | Example |
-|-------|------------|-------------|---------|
-| `{{name}}` | in the block below | Display name | `Jane Doe` |
-| `{{tagline}}` | inside the SVG | Italic role line | `Designer-engineer · interface, motion, type` |
-| `{{availability}}` | inside the SVG | Optional availability slot | `2 slots / Q3` |
-| `{{approach_paragraph}}` | in the block below | 2–3 sentences positioning | `An independent practice...` |
-| `{{essay_one}}` | in the block below | Recent essay title | `On the slowness of good interfaces` |
-| `{{essay_one_url}}` | in the block below | URL | `https://jane.dev/log/slow` |
-| `{{talk_one}}` | in the block below | Recent talk title | `Motion as Editorial Tool` |
-| `{{talk_one_url}}` | in the block below | URL | `https://...` |
-| `{{email}}` | in the block below | Email | `hello@jane.dev` |
-| `{{case_*_name}}` | in the block below | Case study name | `acme design system` |
-| `{{case_*_url}}` | in the block below | Link to the case study | `https://jane.dev/work/acme` |
-| `{{case_*_outcome}}` | in the block below | The result, in one clause | `shipped to 14 teams` |
+| Token | Replace it | Description | Example | Fits |
+|-------|------------|-------------|---------|------|
+| `{{name}}` | in the block below | Display name — also set in the SVG headline | `Jane Doe` | 9 chars |
+| `{{tagline}}` | inside the SVG | Italic role line | `Designer-engineer · interface, motion, type` | 43 chars |
+| `{{availability}}` | inside the SVG | Capacity note ending the "Open to …" line | `2 slots / Q3` | 16 chars |
+| `{{currently}}` | inside the SVG | What follows "Currently" in the SVG | `shaping the design system at Acme.` | 38 chars |
+| `{{writing}}` | inside the SVG | What follows "Writing about" in the SVG | `typography & motion at jane.dev/log.` | 36 chars |
+| `{{open_to}}` | inside the SVG | What follows "Open to" in the SVG | `select projects` | 24 chars |
+| `{{website}}` | inside the SVG | Domain under ELSEWHERE | `jane.dev` | 44 chars |
+| `{{twitter}}` | inside the SVG | Twitter/X handle without @ | `janedoe` | 15 chars |
+| `{{linkedin}}` | inside the SVG | LinkedIn handle — the part after in/ | `janedoe` | 22 chars |
+| `{{approach_paragraph}}` | in the block below | 2–3 sentences positioning | `An independent practice...` | — |
+| `{{essay_one}}` | in the block below | Recent essay title | `On the slowness of good interfaces` | — |
+| `{{essay_one_url}}` | in the block below | URL | `https://jane.dev/log/slow` | — |
+| `{{talk_one}}` | in the block below | Recent talk title | `Motion as Editorial Tool` | — |
+| `{{talk_one_url}}` | in the block below | URL | `https://...` | — |
+| `{{email}}` | in the block below | Email | `hello@jane.dev` | — |
+| `{{case_*_name}}` | in the block below | Case study name — also listed under SELECTED in the SVG | `acme design system` | 36 chars |
+| `{{case_*_url}}` | in the block below | Link to the case study | `https://jane.dev/work/acme` | — |
+| `{{case_*_outcome}}` | in the block below | The result, in one clause | `shipped to 14 teams` | — |
 <!-- END:placeholders -->
 
 ## Customization Tips

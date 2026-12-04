@@ -39,6 +39,11 @@ The counter-rotation is the whole trick. Rotating both keeps the sensation of a 
 
 ## Copy & Customize (paste into README.md)
 
+<!-- BEGIN:agent -->
+> **Or let an agent fill it in.** Paste into Claude Code, Cursor or Codex: *"Set up the Tech Sphere template from https://beydemirfurkan.github.io/awesome-github-profile/llms.txt in my GitHub profile repo."*  
+> By hand: `npx github:beydemirfurkan/awesome-github-profile schema tech-sphere` lists the fields; `npx github:beydemirfurkan/awesome-github-profile fill tech-sphere --data me.json --out .` writes the files, holding every line to what the layout fits.
+<!-- END:agent -->
+
 ```markdown
 <p align="center">
   <img src="./assets/tech-sphere.svg" alt="{{name}} — orbital toolbelt" width="100%" />
@@ -58,17 +63,21 @@ The counter-rotation is the whole trick. Rotating both keeps the sensation of a 
 ## Placeholders
 
 <!-- BEGIN:placeholders -->
-| Token | Replace it | Description | Example |
-|-------|------------|-------------|---------|
-| `{{name}}` | in the block below | Display name | `Jane Doe` |
-| `{{role}}` | inside the SVG | Role caps line | `FRONTEND ENGINEER · MOTION · 3D` |
-| `{{stack_tokens_*}}` | inside the SVG | Eight tech labels | `react / ts / webgl / node / rust / go` |
-| `{{tier_rows}}` | inside the SVG | Three stack tiers | `STABLE / TRUSTED / EXPLORING` |
-| `{{orbit_explanation_paragraph}}` | in the block below | 1–2 sentences explaining your stack philosophy | `Eight tools, one orbit...` |
-| `{{learning_focus}}` | in the block below | One sentence — what you're learning now | `rust shaders for the type observatory` |
-| `{{website}}` | in the block below | Domain | `jane.dev` |
-| `{{website_url}}` | in the block below | URL | `https://jane.dev` |
-| `{{twitter}}` | in the block below | Twitter handle without @ | `janedoe` |
+| Token | Replace it | Description | Example | Fits |
+|-------|------------|-------------|---------|------|
+| `{{name}}` | in the block below | Display name — also set in the SVG side panel | `Jane Doe` | 12 chars |
+| `{{role}}` | inside the SVG | Role line under the name (drawn upper-case) | `Frontend engineer · Motion · 3D` | 37 chars |
+| `{{orbit_outer_*}}` | inside the SVG | Labels on the outer (longest-used) ring: orbit_outer_one … orbit_outer_three. Positions are fixed and the room differs per position — put the longest name where maxChars allows | `react` | 4 chars |
+| `{{orbit_middle_*}}` | inside the SVG | Labels on the middle ring: orbit_middle_one, orbit_middle_two — short names only | `go` | 3 chars |
+| `{{orbit_inner_*}}` | inside the SVG | Labels on the inner (newest) ring: orbit_inner_one, orbit_inner_two | `rust` | 9 chars |
+| `{{ring_*}}` | inside the SVG | The ring legend beside the sphere: ring_outer, ring_middle, ring_inner — list the same tools as the orbit labels, "a · b · c" | `react · ts · node` | 34 chars |
+| `{{bio_line_*}}` | inside the SVG | Four lines of side-panel copy: bio_line_one … bio_line_four | `Seven tools in one orbit. The wider the` | 55 chars |
+| `{{email}}` | inside the SVG | Email in the bottom register (drawn upper-case) | `hello@jane.dev` | 21 chars |
+| `{{orbit_explanation_paragraph}}` | in the block below | 1–2 sentences explaining your stack philosophy | `Eight tools, one orbit...` | — |
+| `{{learning_focus}}` | in the block below | One sentence — what you're learning now | `rust shaders for the type observatory` | — |
+| `{{website}}` | in the block below | Domain — also set, upper-cased, in the SVG bottom register | `jane.dev` | 16 chars |
+| `{{website_url}}` | in the block below | URL | `https://jane.dev` | — |
+| `{{twitter}}` | in the block below | Twitter handle without @ — also set, upper-cased, in the SVG bottom register | `janedoe` | 15 chars |
 <!-- END:placeholders -->
 
 ## Customization Tips

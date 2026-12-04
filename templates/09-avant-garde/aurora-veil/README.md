@@ -39,6 +39,11 @@ The full hero (1200×420):
 
 ## Copy & Customize (paste into README.md)
 
+<!-- BEGIN:agent -->
+> **Or let an agent fill it in.** Paste into Claude Code, Cursor or Codex: *"Set up the Aurora Veil template from https://beydemirfurkan.github.io/awesome-github-profile/llms.txt in my GitHub profile repo."*  
+> By hand: `npx github:beydemirfurkan/awesome-github-profile schema aurora-veil` lists the fields; `npx github:beydemirfurkan/awesome-github-profile fill aurora-veil --data me.json --out .` writes the files, holding every line to what the layout fits.
+<!-- END:agent -->
+
 ```markdown
 <p align="center">
   <img src="./assets/aurora-veil.svg" alt="{{name}} — {{tagline}}" width="100%" />
@@ -68,17 +73,18 @@ The full hero (1200×420):
 ## Placeholders
 
 <!-- BEGIN:placeholders -->
-| Token | Replace it | Description | Example |
-|-------|------------|-------------|---------|
-| `{{name}}` | in the block below | Name (edited inside the SVG <text>) | `Jane Doe` |
-| `{{tagline}}` | in the block below | Role line | `DESIGNER · ENGINEER · OBSERVER` |
-| `{{currently_paragraph}}` | in the block below | 1–2 sentences | `Building a quiet design system at Acme...` |
-| `{{writing_paragraph}}` | in the block below | 1–2 sentences | `Notes on motion and color at jane.dev/log.` |
-| `{{epigraph}}` | in the block below | Short literary line | `we are made of light, deadlines, and Pacific time` |
-| `{{epigraph_attribution}}` | in the block below | Source | `the journal, vol. iii` |
-| `{{website}}` | in the block below | Domain | `jane.dev` |
-| `{{website_url}}` | in the block below | URL | `https://jane.dev` |
-| `{{twitter}}` | in the block below | Twitter handle without @ | `janedoe` |
+| Token | Replace it | Description | Example | Fits |
+|-------|------------|-------------|---------|------|
+| `{{name}}` | in the block below | Display name — also set large in the SVG | `Jane Doe` | 28 chars |
+| `{{tagline}}` | in the block below | Role line — also set in the SVG, upper-cased | `Designer · Engineer · Observer` | 52 chars |
+| `{{coordinates}}` | inside the SVG | Coordinates (or any place line) set bottom-right in the SVG | `59°54′N · 10°44′E` | 36 chars |
+| `{{currently_paragraph}}` | in the block below | 1–2 sentences | `Building a quiet design system at Acme...` | — |
+| `{{writing_paragraph}}` | in the block below | 1–2 sentences | `Notes on motion and color at jane.dev/log.` | — |
+| `{{epigraph}}` | in the block below | Short literary line | `we are made of light, deadlines, and Pacific time` | — |
+| `{{epigraph_attribution}}` | in the block below | Source | `the journal, vol. iii` | — |
+| `{{website}}` | in the block below | Domain | `jane.dev` | — |
+| `{{website_url}}` | in the block below | URL | `https://jane.dev` | — |
+| `{{twitter}}` | in the block below | Twitter handle without @ | `janedoe` | — |
 <!-- END:placeholders -->
 
 ## Customization Tips

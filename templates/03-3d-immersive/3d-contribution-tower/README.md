@@ -61,6 +61,11 @@ Push the workflow, then trigger it once manually from the **Actions** tab → **
 
 ## Copy & Customize (paste into README.md)
 
+<!-- BEGIN:agent -->
+> **Or let an agent fill it in.** Paste into Claude Code, Cursor or Codex: *"Set up the 3D Contribution Tower template from https://beydemirfurkan.github.io/awesome-github-profile/llms.txt in my GitHub profile repo."*  
+> By hand: `npx github:beydemirfurkan/awesome-github-profile schema 3d-contribution-tower` lists the fields; `npx github:beydemirfurkan/awesome-github-profile fill 3d-contribution-tower --data me.json --out .` writes the files, holding every line to what the layout fits.
+<!-- END:agent -->
+
 ```markdown
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-rainbow.svg">
@@ -78,12 +83,12 @@ Push the workflow, then trigger it once manually from the **Actions** tab → **
 ## Placeholders
 
 <!-- BEGIN:placeholders -->
-| Token | Replace it | Description | Example |
-|-------|------------|-------------|---------|
-| `{{username}}` | in the setup workflow | GitHub username (also the profile repo name) | `janedoe` |
-| `{{name}}` | in the block below | Display name | `Jane Doe` |
-| `{{website}}` | in the block below | Domain only | `jane.dev` |
-| `{{website_url}}` | in the block below | Full URL | `https://jane.dev` |
+| Token | Replace it | Description | Example | Fits |
+|-------|------------|-------------|---------|------|
+| `{{username}}` | in the setup workflow | GitHub username (also the profile repo name) | `janedoe` | — |
+| `{{name}}` | in the block below | Display name | `Jane Doe` | — |
+| `{{website}}` | in the block below | Domain only | `jane.dev` | — |
+| `{{website_url}}` | in the block below | Full URL | `https://jane.dev` | — |
 <!-- END:placeholders -->
 
 ## Customization Tips

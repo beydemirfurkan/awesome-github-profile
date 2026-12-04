@@ -379,7 +379,8 @@ function open(slug) {
   const rows = t.placeholders.map((p) => `
     <tr><td><code>{{${esc(p.token)}}}</code></td>
     <td>${esc({ markdown: 'in the block', setup: 'in the workflow', asset: 'inside the SVG' }[p.where] || p.where)}</td>
-    <td>${esc(p.description)}</td></tr>`).join('')
+    <td>${esc(p.description)}</td>
+    <td>${p.fits ? esc(p.fits) : '—'}</td></tr>`).join('')
   const credits = t.credits.length
     ? t.credits.map((c) => `<a href="${esc(c.url)}">${esc(c.name)}</a> — ${esc(c.author)}, ${esc(c.license)}`).join('<br>')
     : 'Self-hosted. No third-party services.'
@@ -405,14 +406,21 @@ function open(slug) {
         ${(t.tags || []).map((x) => `<span class="fact">${esc(x)}</span>`).join('')}
       </div>
 
-      <h4>Paste this</h4>
+      <h4>Let an agent do it</h4>
+      <p>Paste into Claude Code, Cursor or Codex. It reads your GitHub, writes the copy, fits it to the design and asks before it pushes.</p>
+      <div class="copywrap">
+        <button class="copy" id="cp-agent" type="button">copy</button>
+        <pre id="agent" style="white-space:pre-wrap;padding-right:64px">${esc(t.agentPrompt)}</pre>
+      </div>
+
+      <h4>Or paste this yourself</h4>
       <div class="copywrap">
         <button class="copy" id="cp" type="button">copy</button>
         <pre id="sample">${esc(t.sample)}</pre>
       </div>
 
       <h4>Placeholders</h4>
-      <table><thead><tr><th>Token</th><th>Replace it</th><th>Description</th></tr></thead><tbody>${rows}</tbody></table>
+      <table><thead><tr><th>Token</th><th>Replace it</th><th>Description</th><th>Fits</th></tr></thead><tbody>${rows}</tbody></table>
 
       <h4>External services</h4>
       <p>${services}</p>
@@ -424,21 +432,8 @@ function open(slug) {
     </div>`
 
   $('#x').onclick = close
-  const cp = $('#cp')
-  cp.onclick = async () => {
-    try {
-      await navigator.clipboard.writeText(t.sample)
-    } catch {
-      // Clipboard API needs a secure context; select the block so ctrl+C works.
-      const r = document.createRange()
-      r.selectNodeContents($('#sample'))
-      getSelection().removeAllRanges()
-      getSelection().addRange(r)
-    }
-    cp.textContent = 'copied'
-    cp.dataset.done = '1'
-    setTimeout(() => { cp.textContent = 'copy'; delete cp.dataset.done }, 1400)
-  }
+  wireCopy($('#cp'), $('#sample'), t.sample)
+  wireCopy($('#cp-agent'), $('#agent'), t.agentPrompt)
 
   panel.dataset.open = '1'
   panel.dataset.slug = t.slug
@@ -450,6 +445,23 @@ function open(slug) {
   // instead of leaving the gallery. Guarded because open() is also called
   // *from* the hash listener, and that path must not push again.
   if (location.hash !== '#' + t.slug) history.pushState(null, '', '#' + t.slug)
+}
+
+function wireCopy(btn, pre, text) {
+  btn.onclick = async () => {
+    try {
+      await navigator.clipboard.writeText(text)
+    } catch {
+      // Clipboard API needs a secure context; select the block so ctrl+C works.
+      const r = document.createRange()
+      r.selectNodeContents(pre)
+      getSelection().removeAllRanges()
+      getSelection().addRange(r)
+    }
+    btn.textContent = 'copied'
+    btn.dataset.done = '1'
+    setTimeout(() => { btn.textContent = 'copy'; delete btn.dataset.done }, 1400)
+  }
 }
 
 scrim.onclick = close

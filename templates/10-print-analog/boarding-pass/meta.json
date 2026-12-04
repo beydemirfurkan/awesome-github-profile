@@ -18,26 +18,62 @@
     {
       "token": "name",
       "where": "markdown",
-      "description": "Display name — also set as the passenger",
+      "description": "Display name (the ticket prints its own passenger field)",
       "example": "Jane Doe"
+    },
+    {
+      "token": "passenger",
+      "where": "asset",
+      "description": "Name as an airline prints it, SURNAME / GIVEN — set on the coupon and the stub, upper-cased",
+      "example": "Doe / Jane"
+    },
+    {
+      "token": "monogram",
+      "where": "asset",
+      "description": "Two-letter mark in the header band, like an airline code",
+      "example": "JD"
+    },
+    {
+      "token": "discipline",
+      "where": "asset",
+      "description": "Ticket class, after CLASS · in the header — upper-cased",
+      "example": "Engineering"
     },
     {
       "token": "origin_code",
       "where": "asset",
-      "description": "Three-letter origin",
+      "description": "Three-letter origin — also on the stub route line",
       "example": "IST"
     },
     {
       "token": "destination_code",
       "where": "asset",
-      "description": "Three-letter destination",
+      "description": "Three-letter destination — also on the stub route line",
       "example": "PRD"
+    },
+    {
+      "token": "origin_caption",
+      "where": "asset",
+      "description": "Small line under the origin code",
+      "example": "design systems"
+    },
+    {
+      "token": "destination_caption",
+      "where": "asset",
+      "description": "Small line under the destination code",
+      "example": "shipped, not staged"
     },
     {
       "token": "field_*",
       "where": "asset",
-      "description": "The five foot fields: flight, gate, seat, boards, status",
-      "example": "GATE 47"
+      "description": "The five foot fields: field_flight, field_gate, field_seat, field_boards, field_status (seat also prints on the stub)",
+      "example": "47"
+    },
+    {
+      "token": "github",
+      "where": "asset",
+      "description": "GitHub username on the stub, upper-cased",
+      "example": "janedoe"
     },
     {
       "token": "itinerary_paragraph",
@@ -60,7 +96,7 @@
     {
       "token": "website",
       "where": "markdown",
-      "description": "Domain shown to the reader",
+      "description": "Domain shown to the reader — also on the stub, upper-cased",
       "example": "jane.dev"
     },
     {

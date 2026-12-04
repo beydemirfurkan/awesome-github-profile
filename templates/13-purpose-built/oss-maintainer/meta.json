@@ -22,16 +22,70 @@
       "example": "Jane Doe"
     },
     {
-      "token": "repo_*",
+      "token": "repo_*_name",
       "where": "asset",
-      "description": "The three project rows and their figures",
-      "example": "acme-design-system · 1,243"
+      "description": "Repository name, one per row (repo_one_name … repo_three_name)",
+      "example": "acme-design-system"
+    },
+    {
+      "token": "repo_*_desc",
+      "where": "asset",
+      "description": "Mono one-liner under each repository name",
+      "example": "token pipeline · 412 components · used by 14 teams"
+    },
+    {
+      "token": "repo_*_stars",
+      "where": "asset",
+      "description": "Star count, as you want it printed — a static figure, not fetched",
+      "example": "1,243"
+    },
+    {
+      "token": "repo_*_open",
+      "where": "asset",
+      "description": "Open issue count",
+      "example": "18"
+    },
+    {
+      "token": "repo_*_goodfirst",
+      "where": "asset",
+      "description": "Good-first-issue count, inside the small green pill",
+      "example": "6"
+    },
+    {
+      "token": "repo_*_release",
+      "where": "asset",
+      "description": "Latest release and its age, right-aligned",
+      "example": "v3.2.0 · 9d ago"
     },
     {
       "token": "commitment_*",
       "where": "asset",
-      "description": "First response, triage day, review, security",
+      "description": "The expectations strip: commitment_response, commitment_triage, commitment_review, commitment_security",
       "example": "within 72h"
+    },
+    {
+      "token": "maintainer_since",
+      "where": "asset",
+      "description": "Year in \"MAINTAINER SINCE …\"",
+      "example": "2019"
+    },
+    {
+      "token": "project_count",
+      "where": "asset",
+      "description": "Number before \"PROJECTS\" in the identity line",
+      "example": "3"
+    },
+    {
+      "token": "license",
+      "where": "asset",
+      "description": "License after the project count (set in caps)",
+      "example": "MIT"
+    },
+    {
+      "token": "start_here",
+      "where": "asset",
+      "description": "The green call to action, bottom right — usually your good-first-issue total",
+      "example": "13 good first issues"
     },
     {
       "token": "contributing_paragraph",

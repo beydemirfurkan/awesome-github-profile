@@ -13,6 +13,7 @@ import {
   read, headings, section, copySample, tokensIn, hostsIn, tokenMatches,
   viewBoxOf, svgProblems, loadCategories, loadTemplates,
 } from './lib.mjs'
+import { slotsIn, slotProblems } from './fill-core.mjs'
 
 /** Where a reader actually replaces a token. */
 const WHERES = ['markdown', 'setup', 'asset']
@@ -128,6 +129,30 @@ for (const t of templates) {
   if (t.kind !== 'svg' && (t.placeholders ?? []).some((p) => p.where === 'asset')) {
     // Only self-hosted SVG templates have an asset the reader edits by hand.
     fail(where, `kind "${t.kind}" cannot have placeholders with where:"asset" — nothing for the reader to edit`)
+  }
+
+  // -- slots: the machine-readable half of where:"asset" ---------------------
+  // A reader can edit the SVG by hand; an agent (and scripts/cli.mjs fill)
+  // can only fill what is marked. So every personal line in a shipped SVG
+  // carries data-slot, and every slot names a declared placeholder.
+  if (t.kind === 'svg' && t.asset && existsSync(join(ROOT, t.asset))) {
+    const svg = read(join(ROOT, t.asset))
+    for (const p of slotProblems(svg)) fail(where, `${t.asset}: ${p}`)
+    const slotTokens = [...new Set(slotsIn(svg).map((s) => s.token))]
+    if (!slotTokens.length) fail(where, `${t.asset} has no data-slot — mark the text a reader personalises (see CONTRIBUTING.md → Slots)`)
+    for (const token of slotTokens) {
+      if (!specs.some((spec) => tokenMatches(spec, token))) {
+        fail(where, `${t.asset}: data-slot="${token}" is not declared in meta.json placeholders`)
+      }
+    }
+    for (const p of (t.placeholders ?? []).filter((x) => x.where === 'asset')) {
+      if (!slotTokens.some((token) => tokenMatches(p.token, token))) {
+        fail(where, `placeholder {{${p.token}}} is where:"asset" but no data-slot in ${t.asset} matches it`)
+      }
+    }
+    if (!/\.\/assets\/[\w.-]+\.svg/.test(sample)) {
+      fail(where, 'kind "svg" Copy block must reference its asset as ./assets/<file>.svg so fill knows where to write it')
+    }
   }
 
   // -- declared services must match what the sample actually calls -----------

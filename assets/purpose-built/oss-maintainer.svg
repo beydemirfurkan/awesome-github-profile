@@ -10,8 +10,8 @@
   <rect width="1200" height="420" fill="#0d1117"/>
 
   <!-- Identity -->
-  <text x="72" y="66" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="27" font-weight="700" fill="#e6edf3">Jane Doe</text>
-  <text x="72" y="90" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11" fill="#7d8590" letter-spacing="3.5">MAINTAINER SINCE 2019 · 3 PROJECTS · MIT</text>
+  <text x="72" y="66" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="27" font-weight="700" fill="#e6edf3" data-slot="name" data-max="56">Jane Doe</text>
+  <text x="72" y="90" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11" fill="#7d8590" letter-spacing="3.5">MAINTAINER SINCE <tspan data-slot="maintainer_since" data-max="9">2019</tspan> · <tspan data-slot="project_count" data-max="4">3</tspan> PROJECTS · <tspan data-slot="license" data-max="20" data-case="upper">MIT</tspan></text>
   <g>
     <rect x="936" y="44" width="192" height="38" rx="19" fill="none" stroke="#db61a2" stroke-width="1.4"/>
     <path d="M982 63 c-8 -8 -14 -12 -14 -18 a6 6 0 0 1 11 -3 a6 6 0 0 1 11 3 c0 6 -6 10 -14 18 z" fill="url(#om-spon)"/>
@@ -32,49 +32,49 @@
 
   <g>
     <line x1="72" y1="146" x2="1128" y2="146" stroke="#21262d"/>
-    <text x="72" y="176" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="18" font-weight="700" fill="#58a6ff">acme-design-system</text>
-    <text x="72" y="196" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11" fill="#7d8590">token pipeline · 412 components · used by 14 teams</text>
-    <text x="596" y="180" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" fill="#e6edf3">1,243</text>
-    <text x="716" y="180" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" fill="#e6edf3">18</text>
+    <text x="72" y="176" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="18" font-weight="700" fill="#58a6ff" data-slot="repo_one_name" data-max="44">acme-design-system</text>
+    <text x="72" y="196" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11" fill="#7d8590" data-slot="repo_one_desc" data-max="70">token pipeline · 412 components · used by 14 teams</text>
+    <text x="596" y="180" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" fill="#e6edf3" data-slot="repo_one_stars" data-max="10">1,243</text>
+    <text x="716" y="180" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" fill="#e6edf3" data-slot="repo_one_open" data-max="10">18</text>
     <rect x="832" y="164" width="34" height="22" rx="11" fill="#1f3a2c"/>
-    <text x="849" y="180" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#3fb950">6</text>
-    <text x="1128" y="180" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" fill="#e6edf3">v3.2.0 · 9d ago</text>
+    <text x="849" y="180" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#3fb950" data-slot="repo_one_goodfirst" data-max="3">6</text>
+    <text x="1128" y="180" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" fill="#e6edf3" data-slot="repo_one_release" data-max="28">v3.2.0 · 9d ago</text>
   </g>
 
   <g>
     <line x1="72" y1="212" x2="1128" y2="212" stroke="#21262d"/>
-    <text x="72" y="242" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="18" font-weight="700" fill="#58a6ff">type-observatory</text>
-    <text x="72" y="262" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11" fill="#7d8590">variable-font inspector · webgl · zero deps</text>
-    <text x="596" y="246" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" fill="#e6edf3">684</text>
-    <text x="716" y="246" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" fill="#e6edf3">7</text>
+    <text x="72" y="242" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="18" font-weight="700" fill="#58a6ff" data-slot="repo_two_name" data-max="44">type-observatory</text>
+    <text x="72" y="262" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11" fill="#7d8590" data-slot="repo_two_desc" data-max="70">variable-font inspector · webgl · zero deps</text>
+    <text x="596" y="246" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" fill="#e6edf3" data-slot="repo_two_stars" data-max="10">684</text>
+    <text x="716" y="246" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" fill="#e6edf3" data-slot="repo_two_open" data-max="10">7</text>
     <rect x="832" y="230" width="34" height="22" rx="11" fill="#1f3a2c"/>
-    <text x="849" y="246" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#3fb950">3</text>
-    <text x="1128" y="246" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" fill="#e6edf3">v1.4.1 · 6w ago</text>
+    <text x="849" y="246" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#3fb950" data-slot="repo_two_goodfirst" data-max="3">3</text>
+    <text x="1128" y="246" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" fill="#e6edf3" data-slot="repo_two_release" data-max="28">v1.4.1 · 6w ago</text>
   </g>
 
   <g>
     <line x1="72" y1="278" x2="1128" y2="278" stroke="#21262d"/>
-    <text x="72" y="308" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="18" font-weight="700" fill="#58a6ff">runtime</text>
-    <text x="72" y="328" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11" fill="#7d8590">essays on shipping interfaces · looking for co-maintainers</text>
-    <text x="596" y="312" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" fill="#e6edf3">210</text>
-    <text x="716" y="312" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" fill="#e6edf3">2</text>
+    <text x="72" y="308" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="18" font-weight="700" fill="#58a6ff" data-slot="repo_three_name" data-max="44">runtime</text>
+    <text x="72" y="328" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11" fill="#7d8590" data-slot="repo_three_desc" data-max="70">essays on shipping interfaces · looking for co-maintainers</text>
+    <text x="596" y="312" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" fill="#e6edf3" data-slot="repo_three_stars" data-max="10">210</text>
+    <text x="716" y="312" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" fill="#e6edf3" data-slot="repo_three_open" data-max="10">2</text>
     <rect x="832" y="296" width="34" height="22" rx="11" fill="#1f3a2c"/>
-    <text x="849" y="312" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#3fb950">4</text>
-    <text x="1128" y="312" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" fill="#e6edf3">v0.9.0 · 4mo ago</text>
+    <text x="849" y="312" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#3fb950" data-slot="repo_three_goodfirst" data-max="3">4</text>
+    <text x="1128" y="312" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" fill="#e6edf3" data-slot="repo_three_release" data-max="28">v0.9.0 · 4mo ago</text>
   </g>
 
   <!-- Expectations. This is the part that saves everyone's time. -->
   <line x1="72" y1="344" x2="1128" y2="344" stroke="#21262d"/>
   <g font-family="ui-monospace, Menlo, Consolas, monospace">
     <text x="72" y="366" font-size="9" fill="#7d8590" letter-spacing="2.5">FIRST RESPONSE</text>
-    <text x="72" y="390" font-size="15" font-weight="700" fill="#e6edf3">within 72h</text>
+    <text x="72" y="390" font-size="15" font-weight="700" fill="#e6edf3" data-slot="commitment_response" data-max="20">within 72h</text>
     <text x="264" y="366" font-size="9" fill="#7d8590" letter-spacing="2.5">TRIAGE DAY</text>
-    <text x="264" y="390" font-size="15" font-weight="700" fill="#e6edf3">Thursdays</text>
+    <text x="264" y="390" font-size="15" font-weight="700" fill="#e6edf3" data-slot="commitment_triage" data-max="19">Thursdays</text>
     <text x="452" y="366" font-size="9" fill="#7d8590" letter-spacing="2.5">PR REVIEW</text>
-    <text x="452" y="390" font-size="15" font-weight="700" fill="#e6edf3">1–2 weeks</text>
+    <text x="452" y="390" font-size="15" font-weight="700" fill="#e6edf3" data-slot="commitment_review" data-max="21">1–2 weeks</text>
     <text x="656" y="366" font-size="9" fill="#7d8590" letter-spacing="2.5">SECURITY</text>
-    <text x="656" y="390" font-size="15" font-weight="700" fill="#f0883e">SECURITY.md</text>
+    <text x="656" y="390" font-size="15" font-weight="700" fill="#f0883e" data-slot="commitment_security" data-max="20">SECURITY.md</text>
     <text x="1128" y="366" text-anchor="end" font-size="9" fill="#7d8590" letter-spacing="2.5">START HERE</text>
-    <text x="1128" y="390" text-anchor="end" font-size="15" font-weight="700" fill="#3fb950">13 good first issues</text>
+    <text x="1128" y="390" text-anchor="end" font-size="15" font-weight="700" fill="#3fb950" data-slot="start_here" data-max="26">13 good first issues</text>
   </g>
 </svg>

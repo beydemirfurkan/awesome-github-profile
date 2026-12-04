@@ -39,6 +39,11 @@ The size ladder carries real information too — each step drops the setting and
 
 ## Copy & Customize
 
+<!-- BEGIN:agent -->
+> **Or let an agent fill it in.** Paste into Claude Code, Cursor or Codex: *"Set up the Type Specimen template from https://beydemirfurkan.github.io/awesome-github-profile/llms.txt in my GitHub profile repo."*  
+> By hand: `npx github:beydemirfurkan/awesome-github-profile schema type-specimen` lists the fields; `npx github:beydemirfurkan/awesome-github-profile fill type-specimen --data me.json --out .` writes the files, holding every line to what the layout fits.
+<!-- END:agent -->
+
 ```markdown
 <p align="center">
   <img src="./assets/type-specimen.svg" alt="{{name}} — specimen" width="100%" />
@@ -59,18 +64,20 @@ The size ladder carries real information too — each step drops the setting and
 ## Placeholders
 
 <!-- BEGIN:placeholders -->
-| Token | Replace it | Description | Example |
-|-------|------------|-------------|---------|
-| `{{name}}` | in the block below | Display name — appears at all five settings in the SVG | `Jane Doe` |
-| `{{ladder_*}}` | inside the SVG | The four smaller settings, each adding detail | `Jane Doe — frontend engineer` |
-| `{{glyph_row}}` | inside the SVG | The alphabet and figures row | `ABCDEFGHIJKLM… 0123456789` |
-| `{{colophon_heading}}` | in the block below | Heading for your note | `colophon` |
-| `{{colophon_paragraph}}` | in the block below | A paragraph about how you work | `Set in whatever the reader has installed.` |
-| `{{project_*_name}}` | in the block below | Project name, one per bullet | `acme design system` |
-| `{{project_*_desc}}` | in the block below | One line on what it is | `tokens shipped to 14 teams` |
-| `{{website}}` | in the block below | Domain shown to the reader | `jane.dev` |
-| `{{website_url}}` | in the block below | Site URL with protocol | `https://jane.dev` |
-| `{{twitter}}` | in the block below | Twitter/X handle, no @ | `janedoe` |
+| Token | Replace it | Description | Example | Fits |
+|-------|------------|-------------|---------|------|
+| `{{name}}` | in the block below | Display name — appears at all five settings in the SVG | `Jane Doe` | 16 chars |
+| `{{tagline}}` | inside the SVG | Role, as the size ladder sets it after your name (30, 19 and 13px lines) — the sample is lowercase | `frontend engineer` | 44 chars |
+| `{{location}}` | inside the SVG | City, on the 19 and 13px ladder lines | `Istanbul` | 30 chars |
+| `{{focus}}` | inside the SVG | What you work on, closing the 13px ladder line | `design systems, motion, typography` | 54 chars |
+| `{{glyph_row}}` | inside the SVG | The alphabet and figures row — swap in your own character set (e.g. ÇĞİÖŞÜ) if you like | `ABCDEFGHIJKLM… 0123456789` | 66 chars |
+| `{{colophon_heading}}` | in the block below | Heading for your note | `colophon` | — |
+| `{{colophon_paragraph}}` | in the block below | A paragraph about how you work | `Set in whatever the reader has installed.` | — |
+| `{{project_*_name}}` | in the block below | Project name, one per bullet | `acme design system` | — |
+| `{{project_*_desc}}` | in the block below | One line on what it is | `tokens shipped to 14 teams` | — |
+| `{{website}}` | in the block below | Domain shown to the reader | `jane.dev` | 24 chars |
+| `{{website_url}}` | in the block below | Site URL with protocol | `https://jane.dev` | — |
+| `{{twitter}}` | in the block below | Twitter/X handle, no @ | `janedoe` | 15 chars |
 <!-- END:placeholders -->
 
 ## Customization Tips

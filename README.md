@@ -37,9 +37,36 @@ You shouldn't have to be a designer to look like one on GitHub.
 
 ## How to use
 
+### Let an agent set it up
+
+Pick a template in the [gallery](https://beydemirfurkan.github.io/awesome-github-profile/), copy its prompt and paste it into Claude Code, Cursor or Codex:
+
+> Set up the Risograph Poster template from https://beydemirfurkan.github.io/awesome-github-profile/llms.txt in my GitHub profile repo.
+
+The agent reads your GitHub profile and repos, writes the copy, and fills the design. It asks before it creates, overwrites or pushes anything. The words are the agent's job; putting them into the SVG is a script's. Every line of text in every SVG is marked with how many characters the layout actually holds, measured in a real browser, and the fill refuses a value that would overflow instead of quietly breaking the design.
+
+In Claude Code you can install it as a skill instead:
+
+```text
+/plugin marketplace add beydemirfurkan/awesome-github-profile
+/plugin install profile-readme@awesome-github-profile
+```
+
+Then ask: *"set up my GitHub profile README"*.
+
+The same CLI works by hand, with nothing to install:
+
+```bash
+npx github:beydemirfurkan/awesome-github-profile list
+npx github:beydemirfurkan/awesome-github-profile schema risograph-poster      # the fields, their limits, a skeleton
+npx github:beydemirfurkan/awesome-github-profile fill risograph-poster --data me.json --out ./my-profile
+```
+
+### Or do it yourself
+
 1. **Browse the [categories](#categories)** below and pick a template that matches your tone.
 2. **Open the template's folder** — every template has its own README with a copy-and-customize block.
-3. **Replace the `{{placeholders}}`** (each template lists exactly which ones it uses) and paste into your `<your-username>/<your-username>` profile repo's `README.md`.
+3. **Replace the `{{placeholders}}`** (each template lists exactly which ones it uses, and how many characters each line fits) and paste into your `<your-username>/<your-username>` profile repo's `README.md`.
 
 ### Know what you're getting
 

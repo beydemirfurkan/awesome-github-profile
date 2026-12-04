@@ -7,17 +7,17 @@
   <!-- Slab A: the name. Sits under the others, so it is the thing they cover. -->
   <g>
     <rect x="48" y="52" width="700" height="180" fill="#0a0a0a"/>
-    <text x="72" y="140" font-family="'Helvetica Neue', Helvetica, Arial, system-ui, sans-serif" font-size="86" font-weight="800" fill="#e9e6df" letter-spacing="-3">JANE DOE</text>
-    <text x="74" y="182" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="14" fill="#ffd400" letter-spacing="6">FRONTEND ENGINEER</text>
-    <text x="74" y="210" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" fill="#8f8b84" letter-spacing="3">EST. 2017 — ISTANBUL</text>
+    <text x="72" y="140" font-family="'Helvetica Neue', Helvetica, Arial, system-ui, sans-serif" font-size="86" font-weight="800" fill="#e9e6df" letter-spacing="-3" data-slot="name" data-max="8" data-case="upper">JANE DOE</text>
+    <text x="74" y="182" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="14" fill="#ffd400" letter-spacing="6" data-slot="tagline" data-max="34" data-case="upper">FRONTEND ENGINEER</text>
+    <text x="74" y="210" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" fill="#8f8b84" letter-spacing="3">EST. <tspan data-slot="since_year" data-max="9">2017</tspan> — <tspan data-slot="location" data-max="30" data-case="upper">ISTANBUL</tspan></text>
   </g>
 
   <!-- Slab B: the statement. Overlaps A on purpose; the overlap is the layout. -->
   <g>
     <rect x="596" y="106" width="556" height="140" fill="#ffd400" stroke="#0a0a0a" stroke-width="6"/>
-    <text x="624" y="150" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="23" font-weight="800" fill="#0a0a0a">NO FRAMEWORKS WERE</text>
-    <text x="624" y="180" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="23" font-weight="800" fill="#0a0a0a">HARMED IN THE MAKING</text>
-    <text x="624" y="210" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="23" font-weight="800" fill="#0a0a0a">OF THIS PROFILE.</text>
+    <text x="624" y="150" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="23" font-weight="800" fill="#0a0a0a" data-slot="slab_line_one" data-max="27" data-case="upper">NO FRAMEWORKS WERE</text>
+    <text x="624" y="180" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="23" font-weight="800" fill="#0a0a0a" data-slot="slab_line_two" data-max="29" data-case="upper">HARMED IN THE MAKING</text>
+    <text x="624" y="210" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="23" font-weight="800" fill="#0a0a0a" data-slot="slab_line_three" data-max="33" data-case="upper">OF THIS PROFILE.</text>
     <text x="1124" y="234" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11" fill="#0a0a0a" letter-spacing="3">FIG. 01</text>
   </g>
 
@@ -29,21 +29,21 @@
     <rect x="846" y="262" width="306" height="106"/>
   </g>
   <g font-family="ui-monospace, Menlo, Consolas, monospace">
-    <text x="72" y="292" font-size="10" fill="#5c5851" letter-spacing="3">SHIPPING</text>
-    <text x="72" y="330" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="26" font-weight="800" fill="#0a0a0a">DESIGN SYS</text>
-    <text x="72" y="354" font-size="11" fill="#5c5851">412 components</text>
+    <text x="72" y="292" font-size="10" fill="#5c5851" letter-spacing="3" data-slot="cell_one_label" data-max="24" data-case="upper">SHIPPING</text>
+    <text x="72" y="330" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="26" font-weight="800" fill="#0a0a0a" data-slot="cell_one_value" data-max="11" data-case="upper">DESIGN SYS</text>
+    <text x="72" y="354" font-size="11" fill="#5c5851" data-slot="cell_one_note" data-max="33">412 components</text>
 
-    <text x="338" y="292" font-size="10" fill="#5c5851" letter-spacing="3">STREAK</text>
-    <text x="338" y="330" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="26" font-weight="800" fill="#0a0a0a">47 DAYS</text>
-    <text x="338" y="354" font-size="11" fill="#5c5851">longest 112</text>
+    <text x="338" y="292" font-size="10" fill="#5c5851" letter-spacing="3" data-slot="cell_two_label" data-max="24" data-case="upper">STREAK</text>
+    <text x="338" y="330" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="26" font-weight="800" fill="#0a0a0a" data-slot="cell_two_value" data-max="12" data-case="upper">47 DAYS</text>
+    <text x="338" y="354" font-size="11" fill="#5c5851" data-slot="cell_two_note" data-max="33">longest 112</text>
 
-    <text x="604" y="292" font-size="10" fill="#5c5851" letter-spacing="3">MERGED</text>
-    <text x="604" y="330" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="26" font-weight="800" fill="#0a0a0a">86 PR</text>
-    <text x="604" y="354" font-size="11" fill="#5c5851">this year</text>
+    <text x="604" y="292" font-size="10" fill="#5c5851" letter-spacing="3" data-slot="cell_three_label" data-max="24" data-case="upper">MERGED</text>
+    <text x="604" y="330" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="26" font-weight="800" fill="#0a0a0a" data-slot="cell_three_value" data-max="13" data-case="upper">86 PR</text>
+    <text x="604" y="354" font-size="11" fill="#5c5851" data-slot="cell_three_note" data-max="33">this year</text>
 
     <text x="870" y="292" font-size="10" fill="#5c5851" letter-spacing="3">CONTACT</text>
-    <text x="870" y="330" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="26" font-weight="800" fill="#0a0a0a">JANE.DEV</text>
-    <text x="870" y="354" font-size="11" fill="#5c5851">hello@jane.dev · @janedoe</text>
+    <text x="870" y="330" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="26" font-weight="800" fill="#0a0a0a" data-slot="website" data-max="14" data-case="upper">JANE.DEV</text>
+    <text x="870" y="354" font-size="11" fill="#5c5851"><tspan data-slot="email" data-max="22">hello@jane.dev</tspan> · @<tspan data-slot="twitter" data-max="15">janedoe</tspan></text>
   </g>
 
   <!-- Registration ticks, top edge. The only ornament, and it is a measurement. -->

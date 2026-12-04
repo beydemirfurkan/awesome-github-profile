@@ -18,14 +18,26 @@
     {
       "token": "name",
       "where": "markdown",
-      "description": "Display name — also set in the SVG",
+      "description": "Display name — also in the SVG caption (set in caps)",
       "example": "Jane Doe"
     },
     {
       "token": "year_*",
       "where": "asset",
-      "description": "The six year labels and their commit counts",
-      "example": "2026 · 1,842 commits"
+      "description": "Year label of each bed, newest first (year_one … year_six). Labels only: bed thickness is drawn from the sample data and is NOT recomputed",
+      "example": "2026"
+    },
+    {
+      "token": "year_*_commits",
+      "where": "asset",
+      "description": "Commit count printed under each year label, as you want it shown",
+      "example": "1,842"
+    },
+    {
+      "token": "commit_total",
+      "where": "asset",
+      "description": "Total commits, top right before \"TOTAL\" (text only — the beds are not rescaled)",
+      "example": "6,722"
     },
     {
       "token": "log_paragraph",
@@ -48,7 +60,7 @@
     {
       "token": "website",
       "where": "markdown",
-      "description": "Domain shown to the reader",
+      "description": "Domain shown to the reader — also bottom right of the SVG",
       "example": "jane.dev"
     },
     {

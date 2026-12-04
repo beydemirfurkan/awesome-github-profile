@@ -70,6 +70,11 @@ You'll need a personal access token with `repo` and `read:user` scopes, saved as
 
 ## Copy & Customize (paste into README.md)
 
+<!-- BEGIN:agent -->
+> **Or let an agent fill it in.** Paste into Claude Code, Cursor or Codex: *"Set up the Activity Pulse template from https://beydemirfurkan.github.io/awesome-github-profile/llms.txt in my GitHub profile repo."*  
+> By hand: `npx github:beydemirfurkan/awesome-github-profile schema activity-pulse` lists the fields; `npx github:beydemirfurkan/awesome-github-profile fill activity-pulse --data me.json --out .` writes the files, holding every line to what the layout fits.
+<!-- END:agent -->
+
 ```markdown
 <h1 align="center">{{name}}</h1>
 <p align="center"><em>{{tagline}}</em></p>
@@ -90,16 +95,16 @@ You'll need a personal access token with `repo` and `read:user` scopes, saved as
 ## Placeholders
 
 <!-- BEGIN:placeholders -->
-| Token | Replace it | Description | Example |
-|-------|------------|-------------|---------|
-| `{{username}}` | in the setup workflow | GitHub username | `janedoe` |
-| `{{name}}` | in the block below | Display name | `Jane Doe` |
-| `{{tagline}}` | in the block below | One-liner | `frontend with a metrics habit` |
-| `{{side_project_name}}` | in the block below | Current side project | `the type observatory` |
-| `{{side_project_url}}` | in the block below | Side project URL | `https://github.com/jane/tto` |
-| `{{website}}` | in the block below | Domain only | `jane.dev` |
-| `{{website_url}}` | in the block below | Full URL | `https://jane.dev` |
-| `{{twitter}}` | in the block below | Twitter handle without @ | `janedoe` |
+| Token | Replace it | Description | Example | Fits |
+|-------|------------|-------------|---------|------|
+| `{{username}}` | in the setup workflow | GitHub username | `janedoe` | — |
+| `{{name}}` | in the block below | Display name | `Jane Doe` | — |
+| `{{tagline}}` | in the block below | One-liner | `frontend with a metrics habit` | — |
+| `{{side_project_name}}` | in the block below | Current side project | `the type observatory` | — |
+| `{{side_project_url}}` | in the block below | Side project URL | `https://github.com/jane/tto` | — |
+| `{{website}}` | in the block below | Domain only | `jane.dev` | — |
+| `{{website_url}}` | in the block below | Full URL | `https://jane.dev` | — |
+| `{{twitter}}` | in the block below | Twitter handle without @ | `janedoe` | — |
 <!-- END:placeholders -->
 
 ## Customization Tips

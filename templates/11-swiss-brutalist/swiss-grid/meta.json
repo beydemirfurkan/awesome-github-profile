@@ -18,26 +18,56 @@
     {
       "token": "name",
       "where": "markdown",
-      "description": "Display name — split across two elements in the SVG",
+      "description": "Display name in the README — the SVG sets it as name_first + name_last",
       "example": "Jane Doe"
     },
     {
       "token": "tagline",
       "where": "markdown",
-      "description": "Role line in the running head",
+      "description": "Role line — also the running head in the SVG (set in caps)",
       "example": "Frontend engineer"
     },
     {
-      "token": "statement_*",
+      "token": "statement_line_*",
       "where": "asset",
-      "description": "The three ragged-right statement lines",
+      "description": "The three ragged-right statement lines (statement_line_one … statement_line_three)",
       "example": "Interfaces that hold up"
     },
     {
-      "token": "index_*",
+      "token": "index_*_title",
       "where": "asset",
-      "description": "The four numbered index entries",
+      "description": "Index entry heading, one per column (index_one_title … index_four_title)",
       "example": "Design systems"
+    },
+    {
+      "token": "index_*_note",
+      "where": "asset",
+      "description": "Mono note under each index heading",
+      "example": "tokens · primitives · docs"
+    },
+    {
+      "token": "name_first",
+      "where": "asset",
+      "description": "First half of the name, set in black at 140px",
+      "example": "Jane"
+    },
+    {
+      "token": "name_last",
+      "where": "asset",
+      "description": "Second half of the name, set in the red accent at x=470",
+      "example": "Doe"
+    },
+    {
+      "token": "location",
+      "where": "asset",
+      "description": "City in the running head (set in caps)",
+      "example": "Istanbul"
+    },
+    {
+      "token": "year",
+      "where": "asset",
+      "description": "Year in the running head, in Roman numerals as drawn",
+      "example": "MMXXVI"
     },
     {
       "token": "statement_heading",

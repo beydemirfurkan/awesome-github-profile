@@ -39,6 +39,11 @@ The columns are ordered by what a contributor actually needs. Stars are the smal
 
 ## Copy & Customize
 
+<!-- BEGIN:agent -->
+> **Or let an agent fill it in.** Paste into Claude Code, Cursor or Codex: *"Set up the OSS Maintainer template from https://beydemirfurkan.github.io/awesome-github-profile/llms.txt in my GitHub profile repo."*  
+> By hand: `npx github:beydemirfurkan/awesome-github-profile schema oss-maintainer` lists the fields; `npx github:beydemirfurkan/awesome-github-profile fill oss-maintainer --data me.json --out .` writes the files, holding every line to what the layout fits.
+<!-- END:agent -->
+
 ```markdown
 <p align="center">
   <img src="./assets/oss-maintainer.svg" alt="{{name}} — maintainer" width="100%" />
@@ -62,19 +67,28 @@ Start with a [good first issue]({{good_first_url}}). Read [CONTRIBUTING.md]({{co
 ## Placeholders
 
 <!-- BEGIN:placeholders -->
-| Token | Replace it | Description | Example |
-|-------|------------|-------------|---------|
-| `{{name}}` | in the block below | Display name — also set on the card | `Jane Doe` |
-| `{{repo_*}}` | inside the SVG | The three project rows and their figures | `acme-design-system · 1,243` |
-| `{{commitment_*}}` | inside the SVG | First response, triage day, review, security | `within 72h` |
-| `{{contributing_paragraph}}` | in the block below | How you want people to approach the projects | `Open an issue before a large PR.` |
-| `{{good_first_url}}` | in the block below | Link to your good-first-issue filter | `https://github.com/jane/acme/labels/good%20first%20issue` |
-| `{{contributing_url}}` | in the block below | Link to your contributing guide | `https://github.com/jane/acme/blob/main/CONTRIBUTING.md` |
-| `{{project_*_name}}` | in the block below | Project name, one per bullet | `acme design system` |
-| `{{project_*_desc}}` | in the block below | One line on what it is | `tokens shipped to 14 teams` |
-| `{{website}}` | in the block below | Domain shown to the reader | `jane.dev` |
-| `{{website_url}}` | in the block below | Site URL with protocol | `https://jane.dev` |
-| `{{twitter}}` | in the block below | Twitter/X handle, no @ | `janedoe` |
+| Token | Replace it | Description | Example | Fits |
+|-------|------------|-------------|---------|------|
+| `{{name}}` | in the block below | Display name — also set on the card | `Jane Doe` | 56 chars |
+| `{{repo_*_name}}` | inside the SVG | Repository name, one per row (repo_one_name … repo_three_name) | `acme-design-system` | 44 chars |
+| `{{repo_*_desc}}` | inside the SVG | Mono one-liner under each repository name | `token pipeline · 412 components · used by 14 teams` | 70 chars |
+| `{{repo_*_stars}}` | inside the SVG | Star count, as you want it printed — a static figure, not fetched | `1,243` | 10 chars |
+| `{{repo_*_open}}` | inside the SVG | Open issue count | `18` | 10 chars |
+| `{{repo_*_goodfirst}}` | inside the SVG | Good-first-issue count, inside the small green pill | `6` | 3 chars |
+| `{{repo_*_release}}` | inside the SVG | Latest release and its age, right-aligned | `v3.2.0 · 9d ago` | 28 chars |
+| `{{commitment_*}}` | inside the SVG | The expectations strip: commitment_response, commitment_triage, commitment_review, commitment_security | `within 72h` | 19 chars |
+| `{{maintainer_since}}` | inside the SVG | Year in "MAINTAINER SINCE …" | `2019` | 9 chars |
+| `{{project_count}}` | inside the SVG | Number before "PROJECTS" in the identity line | `3` | 4 chars |
+| `{{license}}` | inside the SVG | License after the project count (set in caps) | `MIT` | 20 chars |
+| `{{start_here}}` | inside the SVG | The green call to action, bottom right — usually your good-first-issue total | `13 good first issues` | 26 chars |
+| `{{contributing_paragraph}}` | in the block below | How you want people to approach the projects | `Open an issue before a large PR.` | — |
+| `{{good_first_url}}` | in the block below | Link to your good-first-issue filter | `https://github.com/jane/acme/labels/good%20first%20issue` | — |
+| `{{contributing_url}}` | in the block below | Link to your contributing guide | `https://github.com/jane/acme/blob/main/CONTRIBUTING.md` | — |
+| `{{project_*_name}}` | in the block below | Project name, one per bullet | `acme design system` | — |
+| `{{project_*_desc}}` | in the block below | One line on what it is | `tokens shipped to 14 teams` | — |
+| `{{website}}` | in the block below | Domain shown to the reader | `jane.dev` | — |
+| `{{website_url}}` | in the block below | Site URL with protocol | `https://jane.dev` | — |
+| `{{twitter}}` | in the block below | Twitter/X handle, no @ | `janedoe` | — |
 <!-- END:placeholders -->
 
 ## Customization Tips

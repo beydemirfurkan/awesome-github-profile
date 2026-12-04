@@ -41,6 +41,11 @@ The aberration is four layers, not three: cyan and magenta offsets, a magenta gl
 
 ## Copy & Customize (paste into README.md)
 
+<!-- BEGIN:agent -->
+> **Or let an agent fill it in.** Paste into Claude Code, Cursor or Codex: *"Set up the Cyberpunk Neon template from https://beydemirfurkan.github.io/awesome-github-profile/llms.txt in my GitHub profile repo."*  
+> By hand: `npx github:beydemirfurkan/awesome-github-profile schema cyberpunk-neon` lists the fields; `npx github:beydemirfurkan/awesome-github-profile fill cyberpunk-neon --data me.json --out .` writes the files, holding every line to what the layout fits.
+<!-- END:agent -->
+
 ```markdown
 <p align="center">
   <img src="./assets/cyberpunk-neon.svg" alt="{{name}} — cyberpunk profile" width="100%" />
@@ -64,18 +69,19 @@ The aberration is four layers, not three: cyan and magenta offsets, a magenta gl
 ## Placeholders
 
 <!-- BEGIN:placeholders -->
-| Token | Replace it | Description | Example |
-|-------|------------|-------------|---------|
-| `{{name}}` | in the block below | Title text, ALL_CAPS_WITH_UNDERSCORES | `JANE_DOE` |
-| `{{role}}` | inside the SVG | Subtitle | `FRONTEND.ENGINEER` |
-| `{{location_stamp}}` | inside the SVG | Top-left corner | `TOKYO.SECTOR_07 · 22:14` |
-| `{{status_pill}}` | inside the SVG | Bottom-left phrase | `JACKED IN · NEURAL UPLINK STABLE` |
-| `{{tags_list}}` | inside the SVG | Four uppercase chip labels | `[ react ] [ webgl ] [ rust ] [ shaders ]` |
-| `{{bio_lowercase}}` | in the block below | 1–2 sentences in *lowercase only* | `i build interfaces that...` |
-| `{{currently_*}}` | in the block below | lowercase bullets | `shipping the design system...` |
-| `{{website}}` | in the block below | Domain | `jane.dev` |
-| `{{twitter}}` | in the block below | Handle without @ | `janedoe` |
-| `{{email}}` | in the block below | Email | `hello@jane.dev` |
+| Token | Replace it | Description | Example | Fits |
+|-------|------------|-------------|---------|------|
+| `{{name}}` | in the block below | Title text, ALL_CAPS_WITH_UNDERSCORES — set in all four title layers of the SVG | `JANE_DOE` | 10 chars |
+| `{{role}}` | inside the SVG | Subtitle between // and .exe (drawn upper-case) | `FRONTEND.ENGINEER` | 56 chars |
+| `{{location_stamp}}` | inside the SVG | Top-left corner stamp (drawn upper-case) | `TOKYO.SECTOR_07 · 22:14` | 32 chars |
+| `{{status_pill}}` | inside the SVG | Bottom-left status phrase, before "· UPTIME" (drawn upper-case) | `JACKED IN · NEURAL UPLINK STABLE` | 40 chars |
+| `{{uptime}}` | inside the SVG | Figure after UPTIME on the status line, e.g. days since you started | `2,184d` | 8 chars |
+| `{{tag_*}}` | inside the SVG | Bottom-right chip labels inside [ ]: tag_one … tag_four (drawn lower-case) | `react` | 10 chars |
+| `{{bio_lowercase}}` | in the block below | 1–2 sentences in *lowercase only* | `i build interfaces that...` | — |
+| `{{currently_*}}` | in the block below | lowercase bullets | `shipping the design system...` | — |
+| `{{website}}` | in the block below | Domain | `jane.dev` | — |
+| `{{twitter}}` | in the block below | Handle without @ | `janedoe` | — |
+| `{{email}}` | in the block below | Email | `hello@jane.dev` | — |
 <!-- END:placeholders -->
 
 ## Customization Tips

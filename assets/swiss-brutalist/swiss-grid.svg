@@ -25,41 +25,41 @@
 
   <g font-family="'Helvetica Neue', Helvetica, Arial, 'Inter', system-ui, sans-serif">
     <!-- running head, columns 1-4 and 9-12 -->
-    <text x="72" y="66" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10" fill="#6d6a63" letter-spacing="4">FRONTEND ENGINEER</text>
-    <text x="1128" y="66" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10" fill="#6d6a63" letter-spacing="4">ISTANBUL · MMXXVI</text>
+    <text x="72" y="66" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10" fill="#6d6a63" letter-spacing="4" data-slot="tagline" data-max="32" data-case="upper">FRONTEND ENGINEER</text>
+    <text x="1128" y="66" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10" fill="#6d6a63" letter-spacing="4"><tspan data-slot="location" data-max="16" data-case="upper">ISTANBUL</tspan> · <tspan data-slot="year" data-max="8">MMXXVI</tspan></text>
 
     <!-- Name: columns 1–7, set to the baseline at 240. -->
-    <text x="66" y="236" font-size="140" font-weight="700" fill="#0f0f0f" letter-spacing="-7">Jane</text>
-    <text x="470" y="236" font-size="140" font-weight="700" fill="#d0021b" letter-spacing="-7">Doe</text>
+    <text x="66" y="236" font-size="140" font-weight="700" fill="#0f0f0f" letter-spacing="-7" data-slot="name_first" data-max="5">Jane</text>
+    <text x="470" y="236" font-size="140" font-weight="700" fill="#d0021b" letter-spacing="-7" data-slot="name_last" data-max="4">Doe</text>
 
     <!-- Statement: columns 9–12, ragged right, top-aligned to the 156 baseline. -->
-    <text x="864" y="106" font-size="17" font-weight="500" fill="#0f0f0f">Interfaces that hold up</text>
-    <text x="864" y="130" font-size="17" font-weight="500" fill="#0f0f0f">under a decade of</text>
-    <text x="864" y="154" font-size="17" font-weight="500" fill="#0f0f0f">people using them.</text>
+    <text x="864" y="106" font-size="17" font-weight="500" fill="#0f0f0f" data-slot="statement_line_one" data-max="32">Interfaces that hold up</text>
+    <text x="864" y="130" font-size="17" font-weight="500" fill="#0f0f0f" data-slot="statement_line_two" data-max="28">under a decade of</text>
+    <text x="864" y="154" font-size="17" font-weight="500" fill="#0f0f0f" data-slot="statement_line_three" data-max="29">people using them.</text>
     <rect x="864" y="176" width="44" height="4" fill="#d0021b"/>
 
     <!-- Index row, one entry per three columns, on the 324 baseline. -->
     <g font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11">
       <text x="72" y="290" fill="#6d6a63" letter-spacing="3">01</text>
-      <text x="72" y="312" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#0f0f0f">Design systems</text>
-      <text x="72" y="334" fill="#6d6a63">tokens · primitives · docs</text>
+      <text x="72" y="312" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#0f0f0f" data-slot="index_one_title" data-max="26">Design systems</text>
+      <text x="72" y="334" fill="#6d6a63" data-slot="index_one_note" data-max="36">tokens · primitives · docs</text>
 
       <text x="336" y="290" fill="#6d6a63" letter-spacing="3">02</text>
-      <text x="336" y="312" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#0f0f0f">Motion</text>
-      <text x="336" y="334" fill="#6d6a63">spring · easing · restraint</text>
+      <text x="336" y="312" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#0f0f0f" data-slot="index_two_title" data-max="26">Motion</text>
+      <text x="336" y="334" fill="#6d6a63" data-slot="index_two_note" data-max="36">spring · easing · restraint</text>
 
       <text x="600" y="290" fill="#6d6a63" letter-spacing="3">03</text>
-      <text x="600" y="312" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#0f0f0f">Typography</text>
-      <text x="600" y="334" fill="#6d6a63">variable · optical · web</text>
+      <text x="600" y="312" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#0f0f0f" data-slot="index_three_title" data-max="26">Typography</text>
+      <text x="600" y="334" fill="#6d6a63" data-slot="index_three_note" data-max="36">variable · optical · web</text>
 
       <text x="864" y="290" fill="#6d6a63" letter-spacing="3">04</text>
-      <text x="864" y="312" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#0f0f0f">Writing</text>
-      <text x="864" y="334" fill="#6d6a63">weekly · jane.dev/notes</text>
+      <text x="864" y="312" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#0f0f0f" data-slot="index_four_title" data-max="26">Writing</text>
+      <text x="864" y="334" fill="#6d6a63" data-slot="index_four_note" data-max="36">weekly · jane.dev/notes</text>
     </g>
 
     <!-- Foot rule and colophon -->
     <rect x="72" y="366" width="1056" height="1.5" fill="#0f0f0f"/>
     <text x="72" y="390" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10" fill="#6d6a63" letter-spacing="3">12 COLUMNS · 88 UNIT · 24 GUTTER</text>
-    <text x="1128" y="390" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10" fill="#6d6a63" letter-spacing="3">JANE.DEV · @JANEDOE</text>
+    <text x="1128" y="390" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10" fill="#6d6a63" letter-spacing="3"><tspan data-slot="website" data-max="24" data-max="32" data-case="upper">JANE.DEV</tspan> · @<tspan data-slot="twitter" data-max="15" data-case="upper">JANEDOE</tspan></text>
   </g>
 </svg>

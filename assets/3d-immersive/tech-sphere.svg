@@ -43,22 +43,22 @@
       <line x1="0" y1="-10" x2="20" y2="-10" stroke="#5cffd9" stroke-width="0.6"/>
       <text x="28" y="-6">ORBITAL TOOLBELT · v.2026</text>
     </g>
-    <text y="40" font-family="'Fraunces', 'Playfair Display', Georgia, serif" font-size="56" font-weight="500" font-style="italic" fill="#e8edff" letter-spacing="-1.5">Jane Doe</text>
-    <text y="68" font-family="'JetBrains Mono', monospace" font-size="11" fill="#5cffd9" letter-spacing="3">FRONTEND ENGINEER · MOTION · 3D</text>
+    <text y="40" font-family="'Fraunces', 'Playfair Display', Georgia, serif" font-size="56" font-weight="500" font-style="italic" fill="#e8edff" letter-spacing="-1.5" data-slot="name" data-max="12">Jane Doe</text>
+    <text y="68" font-family="'JetBrains Mono', monospace" font-size="11" fill="#5cffd9" letter-spacing="3" data-slot="role" data-max="37" data-case="upper">FRONTEND ENGINEER · MOTION · 3D</text>
 
     <line x1="0" y1="100" x2="380" y2="100" stroke="#1a2238" stroke-width="0.6"/>
 
-    <text y="128" font-family="'JetBrains Mono', monospace" font-size="11" fill="#cbd5e1">Seven tools in one orbit. The wider the</text>
-    <text y="148" font-family="'JetBrains Mono', monospace" font-size="11" fill="#cbd5e1">ring, the longer I have leaned on it:</text>
-    <text y="168" font-family="'JetBrains Mono', monospace" font-size="11" fill="#cbd5e1">outer is second nature, inner is still</text>
-    <text y="188" font-family="'JetBrains Mono', monospace" font-size="11" fill="#cbd5e1">new. The centre is whatever is this week.</text>
+    <text y="128" font-family="'JetBrains Mono', monospace" font-size="11" fill="#cbd5e1" data-slot="bio_line_one" data-max="55">Seven tools in one orbit. The wider the</text>
+    <text y="148" font-family="'JetBrains Mono', monospace" font-size="11" fill="#cbd5e1" data-slot="bio_line_two" data-max="55">ring, the longer I have leaned on it:</text>
+    <text y="168" font-family="'JetBrains Mono', monospace" font-size="11" fill="#cbd5e1" data-slot="bio_line_three" data-max="55">outer is second nature, inner is still</text>
+    <text y="188" font-family="'JetBrains Mono', monospace" font-size="11" fill="#cbd5e1" data-slot="bio_line_four" data-max="55">new. The centre is whatever is this week.</text>
 
     <line x1="0" y1="220" x2="380" y2="220" stroke="#1a2238" stroke-width="0.6"/>
 
     <g transform="translate(0,250)" font-family="'JetBrains Mono', monospace" font-size="10" fill="#a5b4cf" letter-spacing="2">
-      <text>OUTER RING</text>   <text x="96" fill="#5cffd9">react · ts · node</text>
-      <text y="20">MIDDLE</text>      <text x="96" y="20" fill="#5cffd9">go · css</text>
-      <text y="40">INNER</text>       <text x="96" y="40" fill="#a78bfa">rust · webgl</text>
+      <text>OUTER RING</text>   <text x="96" fill="#5cffd9" data-slot="ring_outer" data-max="34">react · ts · node</text>
+      <text y="20">MIDDLE</text>      <text x="96" y="20" fill="#5cffd9" data-slot="ring_middle" data-max="34">go · css</text>
+      <text y="40">INNER</text>       <text x="96" y="40" fill="#a78bfa" data-slot="ring_inner" data-max="34">rust · webgl</text>
     </g>
   </g>
 
@@ -97,33 +97,33 @@
            caption beside the sphere a claim the picture did not support. -->
       <g transform="translate(-135,-24)">
         <circle r="3" fill="#5cffd9"/>
-        <text x="10" y="4" fill="#5cffd9">react</text>
+        <text x="10" y="4" fill="#5cffd9" data-slot="orbit_outer_one" data-max="8">react</text>
       </g>
       <g transform="translate(-69,-119)">
         <circle r="3" fill="#5cffd9"/>
-        <text x="10" y="4" fill="#5cffd9">ts</text>
+        <text x="10" y="4" fill="#5cffd9" data-slot="orbit_outer_two" data-max="14">ts</text>
       </g>
       <g transform="translate(-105,88)">
         <circle r="3" fill="#5cffd9"/>
-        <text x="10" y="4" fill="#5cffd9">node</text>
+        <text x="10" y="4" fill="#5cffd9" data-slot="orbit_outer_three" data-max="4">node</text>
       </g>
       <g transform="translate(98,57)">
         <circle r="3" fill="#5cffd9"/>
-        <text x="10" y="4" fill="#5cffd9">go</text>
+        <text x="10" y="4" fill="#5cffd9" data-slot="orbit_middle_one" data-max="3">go</text>
       </g>
       <g transform="translate(10,113)">
         <circle r="3" fill="#5cffd9"/>
-        <text x="10" y="4" fill="#5cffd9">css</text>
+        <text x="10" y="4" fill="#5cffd9" data-slot="orbit_middle_two" data-max="4">css</text>
       </g>
       <!-- The two innermost sit on the right, where a right-hand label would
            straddle the rim — so this one reads back toward its own dot. -->
       <g transform="translate(86,-31)">
         <circle r="3" fill="#a78bfa"/>
-        <text x="-10" y="4" text-anchor="end" fill="#a78bfa">rust</text>
+        <text x="-10" y="4" text-anchor="end" fill="#a78bfa" data-slot="orbit_inner_one" data-max="20">rust</text>
       </g>
       <g transform="translate(39,-83)">
         <circle r="3" fill="#a78bfa"/>
-        <text x="10" y="4" fill="#a78bfa">webgl</text>
+        <text x="10" y="4" fill="#a78bfa" data-slot="orbit_inner_two" data-max="9">webgl</text>
       </g>
       <g transform="translate(18,26)" opacity="0.7">
         <text x="0" y="0" font-style="italic" fill="#fef3c7">// learning</text>
@@ -142,7 +142,7 @@
 
   <!-- Bottom register -->
   <g transform="translate(60,396)" font-family="'JetBrains Mono', monospace" font-size="10" letter-spacing="3" fill="#5a648b">
-    <text>JANE.DEV  ·  @JANEDOE  ·  HELLO@JANE.DEV</text>
+    <text><tspan data-slot="website" data-max="16" data-case="upper">JANE.DEV</tspan>  ·  @<tspan data-slot="twitter" data-max="15" data-case="upper">JANEDOE</tspan>  ·  <tspan data-slot="email" data-max="21" data-case="upper">HELLO@JANE.DEV</tspan></text>
   </g>
   <text x="1140" y="396" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="10" fill="#a78bfa" letter-spacing="3">↻ ROTATION T = 22s</text>
 </svg>

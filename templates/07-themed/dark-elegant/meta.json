@@ -22,32 +22,44 @@
     {
       "token": "monogram",
       "where": "asset",
-      "description": "Two-letter italic mark",
+      "description": "Your initials, two or three letters — set in all three monogram layers",
       "example": "JD"
     },
     {
       "token": "name",
       "where": "markdown",
-      "description": "Full name in serif caps",
+      "description": "Full name — also set in the SVG under the monogram",
       "example": "Jane Doe"
     },
     {
       "token": "tagline",
       "where": "asset",
-      "description": "Tagline between em-dashes",
-      "example": "— DEVELOPER · DESIGNER —"
+      "description": "Role line between the em-dashes (drawn upper-case)",
+      "example": "Developer · Designer"
     },
     {
       "token": "epigraph",
       "where": "asset",
-      "description": "Italic quote",
-      "example": "\"the slowest type of software...\""
+      "description": "One-line italic quote — the quote marks are drawn",
+      "example": "the slowest type of software is the kind that lasts."
     },
     {
-      "token": "location_stamps",
+      "token": "est_year",
       "where": "asset",
-      "description": "Top register marks",
-      "example": "EST. MMXVII / ATELIER · ISTANBUL · OSLO"
+      "description": "Year founded, after \"EST.\", in Roman numerals",
+      "example": "MMXVII"
+    },
+    {
+      "token": "locations",
+      "where": "asset",
+      "description": "Cities after \"ATELIER ·\" in the top register (drawn upper-case)",
+      "example": "Istanbul · Oslo"
+    },
+    {
+      "token": "linkedin",
+      "where": "asset",
+      "description": "LinkedIn handle after IN/ in the bottom register (drawn upper-case)",
+      "example": "janedoe"
     },
     {
       "token": "approach_paragraph",
@@ -82,7 +94,7 @@
     {
       "token": "website",
       "where": "markdown",
-      "description": "Domain",
+      "description": "Domain — also set, upper-cased, in the SVG bottom register",
       "example": "jane.dev"
     },
     {
@@ -94,7 +106,7 @@
     {
       "token": "email",
       "where": "markdown",
-      "description": "Email",
+      "description": "Email — also set, upper-cased, in the SVG bottom register",
       "example": "hello@jane.dev"
     }
   ],

@@ -17,20 +17,26 @@
     {
       "token": "name",
       "where": "markdown",
-      "description": "Display name",
+      "description": "Display name — also set in the side panel",
       "example": "Jane Doe"
     },
     {
       "token": "role",
       "where": "asset",
-      "description": "Role line in caps",
+      "description": "Role line under the name, upper-cased",
       "example": "FRONTEND · INTERFACE · MOTION"
     },
     {
-      "token": "stats_*",
+      "token": "stat_*_label",
       "where": "asset",
-      "description": "The 5 stat rows",
-      "example": "nodes / 10"
+      "description": "Label of each of the five read-out rows (one–five)",
+      "example": "commits/yr"
+    },
+    {
+      "token": "stat_*_value",
+      "where": "asset",
+      "description": "Value of each read-out row. Rows one–three describe the drawn network (10 nodes, 15 edges, 9 signals); the graph and the footer status line are not redrawn from them",
+      "example": "1,842"
     },
     {
       "token": "transmission_paragraph",
@@ -53,7 +59,7 @@
     {
       "token": "website",
       "where": "markdown",
-      "description": "Domain",
+      "description": "Domain — also in the side panel contact line",
       "example": "jane.dev"
     },
     {
@@ -65,7 +71,7 @@
     {
       "token": "twitter",
       "where": "markdown",
-      "description": "Twitter without @",
+      "description": "Twitter without @ — also in the side panel contact line",
       "example": "janedoe"
     },
     {

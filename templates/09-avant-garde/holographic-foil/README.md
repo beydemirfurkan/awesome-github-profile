@@ -40,6 +40,11 @@ Holographic effects on the web usually need WebGL or canvas. This template gets 
 
 ## Copy & Customize (paste into README.md)
 
+<!-- BEGIN:agent -->
+> **Or let an agent fill it in.** Paste into Claude Code, Cursor or Codex: *"Set up the Holographic Foil template from https://beydemirfurkan.github.io/awesome-github-profile/llms.txt in my GitHub profile repo."*  
+> By hand: `npx github:beydemirfurkan/awesome-github-profile schema holographic-foil` lists the fields; `npx github:beydemirfurkan/awesome-github-profile fill holographic-foil --data me.json --out .` writes the files, holding every line to what the layout fits.
+<!-- END:agent -->
+
 ```markdown
 <p align="center">
   <img src="./assets/holographic-foil.svg" alt="{{name}} — {{role}} (lv.{{level}})" width="100%" />
@@ -63,21 +68,23 @@ Holographic effects on the web usually need WebGL or canvas. This template gets 
 ## Placeholders
 
 <!-- BEGIN:placeholders -->
-| Token | Replace it | Description | Example |
-|-------|------------|-------------|---------|
-| `{{name}}` | in the block below | Display name | `JANE DOE` |
-| `{{role}}` | in the block below | Role | `FRONTEND ENGINEER` |
-| `{{level}}` | in the block below | Years of experience as a "level" | `7` |
-| `{{hp}}` | inside the SVG | A number that means something (commits, days streak) | `2,184` |
-| `{{monogram}}` | inside the SVG | Two-letter italic monogram | `JD` |
-| `{{bio_paragraph}}` | in the block below | 1–2 sentences | `Trades rare type systems...` |
-| `{{website}}` | in the block below | Domain | `jane.dev` |
-| `{{website_url}}` | in the block below | URL | `https://jane.dev` |
-| `{{twitter}}` | in the block below | Twitter handle without @ | `janedoe` |
-| `{{linkedin}}` | in the block below | LinkedIn slug | `janedoe` |
-| `{{currently_*_label}}` | in the block below | Short label for a “currently” row | `shipping` |
-| `{{currently_*_text}}` | in the block below | What you are doing, one line | `the design system at Acme` |
-| `{{ability_*_*}}` | inside the SVG | Ability label, score, sublabel | `⚡ Type System Mastery / 86 / strict.tsconfig…` |
+| Token | Replace it | Description | Example | Fits |
+|-------|------------|-------------|---------|------|
+| `{{name}}` | in the block below | Display name — set upper-cased in the card header | `Jane Doe` | 28 chars |
+| `{{role}}` | in the block below | Role — set upper-cased in the card header | `Frontend engineer` | 48 chars |
+| `{{level}}` | in the block below | Years of experience as a "level" — shown as LV.n in the card header | `7` | 3 chars |
+| `{{hp}}` | inside the SVG | A number that means something (commits, days streak), shown as the card's HP | `2,184` | 8 chars |
+| `{{monogram}}` | inside the SVG | Two-letter italic monogram | `JD` | 3 chars |
+| `{{bio_paragraph}}` | in the block below | 1–2 sentences | `Trades rare type systems...` | — |
+| `{{website}}` | in the block below | Domain | `jane.dev` | — |
+| `{{website_url}}` | in the block below | URL | `https://jane.dev` | — |
+| `{{twitter}}` | in the block below | Twitter handle without @ | `janedoe` | — |
+| `{{linkedin}}` | in the block below | LinkedIn slug | `janedoe` | — |
+| `{{currently_*_label}}` | in the block below | Short label for a “currently” row | `shipping` | — |
+| `{{currently_*_text}}` | in the block below | What you are doing, one line | `the design system at Acme` | — |
+| `{{ability_*_label}}` | inside the SVG | Ability name, one per row (one–three); the row glyph (◆ ◈ ✦) stays | `Type System Mastery` | 54 chars |
+| `{{ability_*_score}}` | inside the SVG | Score at the right of each ability row — a label only, nothing is drawn from it | `86` | 4 chars |
+| `{{ability_*_detail}}` | inside the SVG | Sub-line under each ability | `strict.tsconfig · generic.inference · brand.types` | 100 chars |
 <!-- END:placeholders -->
 
 ## Customization Tips

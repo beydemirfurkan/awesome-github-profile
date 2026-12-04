@@ -1,0 +1,19 @@
+{
+  "name": "awesome-github-profile",
+  "owner": {
+    "name": "beydemirfurkan",
+    "url": "https://github.com/beydemirfurkan"
+  },
+  "metadata": {
+    "description": "Design-led GitHub profile README templates, installable by an agent."
+  },
+  "plugins": [
+    {
+      "name": "profile-readme",
+      "source": "./plugins/profile-readme",
+      "description": "Sets up your GitHub profile README from a design-led template: reads your GitHub, writes the copy, fills the SVG to fit, and opens the change for your review.",
+      "category": "productivity",
+      "keywords": ["github", "profile", "readme", "svg", "portfolio"]
+    }
+  ]
+}

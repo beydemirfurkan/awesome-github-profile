@@ -1,13 +1,17 @@
 {
   "name": "awesome-github-profile",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "private": true,
   "description": "Design-led GitHub profile README templates.",
   "license": "MIT",
   "type": "module",
   "engines": { "node": ">=18" },
+  "bin": {
+    "awesome-github-profile": "scripts/cli.mjs"
+  },
   "scripts": {
     "build": "node scripts/build.mjs",
-    "check": "node scripts/build.mjs --check && node scripts/validate.mjs"
+    "check": "node scripts/build.mjs --check && node scripts/validate.mjs",
+    "fit": "node scripts/fit.mjs"
   }
 }

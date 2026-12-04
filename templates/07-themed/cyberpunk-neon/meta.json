@@ -17,32 +17,38 @@
     {
       "token": "name",
       "where": "markdown",
-      "description": "Title text, ALL_CAPS_WITH_UNDERSCORES",
+      "description": "Title text, ALL_CAPS_WITH_UNDERSCORES — set in all four title layers of the SVG",
       "example": "JANE_DOE"
     },
     {
       "token": "role",
       "where": "asset",
-      "description": "Subtitle",
+      "description": "Subtitle between // and .exe (drawn upper-case)",
       "example": "FRONTEND.ENGINEER"
     },
     {
       "token": "location_stamp",
       "where": "asset",
-      "description": "Top-left corner",
+      "description": "Top-left corner stamp (drawn upper-case)",
       "example": "TOKYO.SECTOR_07 · 22:14"
     },
     {
       "token": "status_pill",
       "where": "asset",
-      "description": "Bottom-left phrase",
+      "description": "Bottom-left status phrase, before \"· UPTIME\" (drawn upper-case)",
       "example": "JACKED IN · NEURAL UPLINK STABLE"
     },
     {
-      "token": "tags_list",
+      "token": "uptime",
       "where": "asset",
-      "description": "Four uppercase chip labels",
-      "example": "[ react ] [ webgl ] [ rust ] [ shaders ]"
+      "description": "Figure after UPTIME on the status line, e.g. days since you started",
+      "example": "2,184d"
+    },
+    {
+      "token": "tag_*",
+      "where": "asset",
+      "description": "Bottom-right chip labels inside [ ]: tag_one … tag_four (drawn lower-case)",
+      "example": "react"
     },
     {
       "token": "bio_lowercase",

@@ -19,6 +19,11 @@ A wide black masthead with the magazine's title and a volume number; a giant two
 
 ## Copy & Customize
 
+<!-- BEGIN:agent -->
+> **Or let an agent fill it in.** Paste into Claude Code, Cursor or Codex: *"Set up the Editorial Magazine template from https://beydemirfurkan.github.io/awesome-github-profile/llms.txt in my GitHub profile repo."*  
+> By hand: `npx github:beydemirfurkan/awesome-github-profile schema editorial-magazine` lists the fields; `npx github:beydemirfurkan/awesome-github-profile fill editorial-magazine --data me.json --out .` writes the files, holding every line to what the layout fits.
+<!-- END:agent -->
+
 ```markdown
 <table align="center" border="0" width="100%" cellspacing="0" cellpadding="0">
   <tr>
@@ -70,22 +75,22 @@ based in {{location}} · available for select projects
 ## Placeholders
 
 <!-- BEGIN:placeholders -->
-| Token | Replace it | Description | Example |
-|-------|------------|-------------|---------|
-| `{{volume}}` | in the block below | Issue number | `07` |
-| `{{year}}` | in the block below | Year | `2026` |
-| `{{name}}` | in the block below | Display name | `Jane Doe` |
-| `{{role}}` | in the block below | Role title | `independent interface engineer` |
-| `{{location}}` | in the block below | City/country | `Istanbul` |
-| `{{press_quote}}` | in the block below | Single short quote | `quietly excellent` |
-| `{{press_outlet}}` | in the block below | Quote attribution | `sidebar.io` |
-| `{{work_*_name}}` | in the block below | nth project | `acme design system` |
-| `{{work_*_url}}` | in the block below | nth project URL | `https://github.com/jane/acme-ds` |
-| `{{essay_*_name}}` | in the block below | nth essay title | `On the slowness of good interfaces` |
-| `{{essay_*_url}}` | in the block below | nth essay URL | `https://jane.dev/log/slow` |
-| `{{website}}` | in the block below | Domain only | `jane.dev` |
-| `{{twitter}}` | in the block below | Twitter handle without @ | `janedoe` |
-| `{{email}}` | in the block below | Email | `hello@jane.dev` |
+| Token | Replace it | Description | Example | Fits |
+|-------|------------|-------------|---------|------|
+| `{{volume}}` | in the block below | Issue number | `07` | — |
+| `{{year}}` | in the block below | Year | `2026` | — |
+| `{{name}}` | in the block below | Display name | `Jane Doe` | — |
+| `{{role}}` | in the block below | Role title | `independent interface engineer` | — |
+| `{{location}}` | in the block below | City/country | `Istanbul` | — |
+| `{{press_quote}}` | in the block below | Single short quote | `quietly excellent` | — |
+| `{{press_outlet}}` | in the block below | Quote attribution | `sidebar.io` | — |
+| `{{work_*_name}}` | in the block below | nth project | `acme design system` | — |
+| `{{work_*_url}}` | in the block below | nth project URL | `https://github.com/jane/acme-ds` | — |
+| `{{essay_*_name}}` | in the block below | nth essay title | `On the slowness of good interfaces` | — |
+| `{{essay_*_url}}` | in the block below | nth essay URL | `https://jane.dev/log/slow` | — |
+| `{{website}}` | in the block below | Domain only | `jane.dev` | — |
+| `{{twitter}}` | in the block below | Twitter handle without @ | `janedoe` | — |
+| `{{email}}` | in the block below | Email | `hello@jane.dev` | — |
 <!-- END:placeholders -->
 
 ## Customization Tips

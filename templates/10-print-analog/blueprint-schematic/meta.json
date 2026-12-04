@@ -40,6 +40,12 @@
       "example": "C"
     },
     {
+      "token": "drawn_date",
+      "where": "asset",
+      "description": "Title-block DATE field",
+      "example": "2026-09"
+    },
+    {
       "token": "section_one_note",
       "where": "markdown",
       "description": "A line about your hero section",
@@ -66,7 +72,7 @@
     {
       "token": "website",
       "where": "markdown",
-      "description": "Domain shown to the reader",
+      "description": "Domain shown to the reader — also in the title block",
       "example": "jane.dev"
     },
     {

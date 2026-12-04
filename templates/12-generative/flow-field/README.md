@@ -39,6 +39,11 @@ The data goes into the *density*, not the direction. Weeks with more commits see
 
 ## Copy & Customize
 
+<!-- BEGIN:agent -->
+> **Or let an agent fill it in.** Paste into Claude Code, Cursor or Codex: *"Set up the Flow Field template from https://beydemirfurkan.github.io/awesome-github-profile/llms.txt in my GitHub profile repo."*  
+> By hand: `npx github:beydemirfurkan/awesome-github-profile schema flow-field` lists the fields; `npx github:beydemirfurkan/awesome-github-profile fill flow-field --data me.json --out .` writes the files, holding every line to what the layout fits.
+<!-- END:agent -->
+
 ```markdown
 <p align="center">
   <img src="./assets/flow-field.svg" alt="{{name}} — a year as a vector field" width="100%" />
@@ -60,16 +65,17 @@ The data goes into the *density*, not the direction. Weeks with more commits see
 ## Placeholders
 
 <!-- BEGIN:placeholders -->
-| Token | Replace it | Description | Example |
-|-------|------------|-------------|---------|
-| `{{name}}` | in the block below | Display name — also set in the SVG | `Jane Doe` |
-| `{{caption}}` | inside the SVG | The mono caption under your name | `A YEAR, AS A VECTOR FIELD` |
-| `{{year_paragraph}}` | in the block below | What the year actually involved | `Mostly one design system, and a lot of typography.` |
-| `{{project_*_name}}` | in the block below | Project name, one per bullet | `acme design system` |
-| `{{project_*_desc}}` | in the block below | One line on what it is | `tokens shipped to 14 teams` |
-| `{{website}}` | in the block below | Domain shown to the reader | `jane.dev` |
-| `{{website_url}}` | in the block below | Site URL with protocol | `https://jane.dev` |
-| `{{twitter}}` | in the block below | Twitter/X handle, no @ | `janedoe` |
+| Token | Replace it | Description | Example | Fits |
+|-------|------------|-------------|---------|------|
+| `{{name}}` | in the block below | Display name — also set in the SVG | `Jane Doe` | 65 chars |
+| `{{caption}}` | inside the SVG | The mono caption after your role, under your name (set in caps) | `A year, as a vector field` | 52 chars |
+| `{{tagline}}` | inside the SVG | Role, opening the caption line under your name (set in caps). The field itself is seeded art and is not regenerated | `Frontend engineer` | 32 chars |
+| `{{year_paragraph}}` | in the block below | What the year actually involved | `Mostly one design system, and a lot of typography.` | — |
+| `{{project_*_name}}` | in the block below | Project name, one per bullet | `acme design system` | — |
+| `{{project_*_desc}}` | in the block below | One line on what it is | `tokens shipped to 14 teams` | — |
+| `{{website}}` | in the block below | Domain shown to the reader — also bottom right of the SVG | `jane.dev` | 24 chars |
+| `{{website_url}}` | in the block below | Site URL with protocol | `https://jane.dev` | — |
+| `{{twitter}}` | in the block below | Twitter/X handle, no @ | `janedoe` | — |
 <!-- END:placeholders -->
 
 ## Customization Tips

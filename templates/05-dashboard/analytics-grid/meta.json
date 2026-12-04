@@ -22,14 +22,56 @@
     {
       "token": "name",
       "where": "markdown",
-      "description": "Display name (edited inside SVG header)",
-      "example": "JANE DOE"
+      "description": "Display name — also set, upper-cased, in the SVG subheader",
+      "example": "Jane Doe"
     },
     {
       "token": "kpi_*",
       "where": "asset",
-      "description": "Four KPI numbers",
-      "example": "1,842 / 47d / 86 / tue→thu"
+      "description": "Headline number per card: kpi_commits (commits, 30 days), kpi_streak (current streak in days, number only — the \"d\" is drawn), kpi_merges (PRs merged, 30 days), kpi_cadence (busiest days)",
+      "example": "1,842"
+    },
+    {
+      "token": "commits_delta",
+      "where": "asset",
+      "description": "Commit change vs the previous 30 days. The sparkline is not redrawn",
+      "example": "18%"
+    },
+    {
+      "token": "streak_longest",
+      "where": "asset",
+      "description": "Longest streak",
+      "example": "132d"
+    },
+    {
+      "token": "streak_longest_year",
+      "where": "asset",
+      "description": "Year of the longest streak",
+      "example": "2024"
+    },
+    {
+      "token": "merges_delta",
+      "where": "asset",
+      "description": "PR change vs the previous 30 days. The sparkline is not redrawn",
+      "example": "4%"
+    },
+    {
+      "token": "review_median",
+      "where": "asset",
+      "description": "Median PR review time",
+      "example": "1.2d"
+    },
+    {
+      "token": "cadence_note",
+      "where": "asset",
+      "description": "Line under the cadence KPI. The weekday dots are not recomputed",
+      "example": "deep-work bias · 78%"
+    },
+    {
+      "token": "velocity_peak",
+      "where": "asset",
+      "description": "Number labelling the live dot on the 90-day chart. The chart line is not redrawn",
+      "example": "47"
     },
     {
       "token": "commit_reason",
@@ -58,7 +100,7 @@
     {
       "token": "website",
       "where": "markdown",
-      "description": "Domain",
+      "description": "Domain — also set, upper-cased, in the SVG footer",
       "example": "jane.dev"
     },
     {
@@ -70,7 +112,7 @@
     {
       "token": "twitter",
       "where": "markdown",
-      "description": "Twitter without @",
+      "description": "Twitter without @ — also set, upper-cased, in the SVG footer",
       "example": "janedoe"
     }
   ],

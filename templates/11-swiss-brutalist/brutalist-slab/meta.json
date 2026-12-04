@@ -24,20 +24,50 @@
     {
       "token": "tagline",
       "where": "markdown",
-      "description": "Role line under the name",
+      "description": "Role line under the name (set in caps on the slab)",
       "example": "Frontend engineer"
     },
     {
       "token": "slab_line_*",
       "where": "asset",
-      "description": "The three lines on the yellow slab",
-      "example": "NO FRAMEWORKS WERE"
+      "description": "The three lines on the yellow slab (slab_line_one … slab_line_three), set in caps",
+      "example": "No frameworks were"
     },
     {
-      "token": "cell_*",
+      "token": "cell_*_label",
       "where": "asset",
-      "description": "The four index cells: label, value, note",
-      "example": "STREAK · 47 DAYS"
+      "description": "Small caps label of index cells one to three",
+      "example": "Streak"
+    },
+    {
+      "token": "cell_*_value",
+      "where": "asset",
+      "description": "Big value in index cells one to three (set in caps)",
+      "example": "47 days"
+    },
+    {
+      "token": "cell_*_note",
+      "where": "asset",
+      "description": "Mono note under each value",
+      "example": "longest 112"
+    },
+    {
+      "token": "since_year",
+      "where": "asset",
+      "description": "Year in the \"EST. …\" line",
+      "example": "2017"
+    },
+    {
+      "token": "location",
+      "where": "asset",
+      "description": "City in the \"EST. …\" line (set in caps)",
+      "example": "Istanbul"
+    },
+    {
+      "token": "email",
+      "where": "asset",
+      "description": "Contact address in the CONTACT cell",
+      "example": "hello@jane.dev"
     },
     {
       "token": "statement_heading",

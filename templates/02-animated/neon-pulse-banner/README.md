@@ -34,6 +34,11 @@ Three external services would ship this faster — a hero generator, a typing SV
 
 ## Copy & Customize (paste into README.md)
 
+<!-- BEGIN:agent -->
+> **Or let an agent fill it in.** Paste into Claude Code, Cursor or Codex: *"Set up the Neon Pulse Banner template from https://beydemirfurkan.github.io/awesome-github-profile/llms.txt in my GitHub profile repo."*  
+> By hand: `npx github:beydemirfurkan/awesome-github-profile schema neon-pulse-banner` lists the fields; `npx github:beydemirfurkan/awesome-github-profile fill neon-pulse-banner --data me.json --out .` writes the files, holding every line to what the layout fits.
+<!-- END:agent -->
+
 ```markdown
 <p align="center">
   <img src="./assets/neon-pulse-banner.svg" alt="{{name}} — {{tagline}}" width="100%" />
@@ -55,16 +60,16 @@ Three external services would ship this faster — a hero generator, a typing SV
 ## Placeholders
 
 <!-- BEGIN:placeholders -->
-| Token | Replace it | Description | Example |
-|-------|------------|-------------|---------|
-| `{{name}}` | in the block below | Display name | `JANE DOE` |
-| `{{tagline}}` | in the block below | Role line | `FRONTEND · MOTION · WEBGL` |
-| `{{tags_*}}` | inside the SVG | Four chip labels | `react, typescript, webgl, motion` |
-| `{{bio_paragraph}}` | in the block below | 1–2 sentences in markdown | `I build interfaces that move...` |
-| `{{currently_*}}` | in the block below | Bullet | `shipping the design system at acme` |
-| `{{website}}` | in the block below | Domain | `jane.dev` |
-| `{{website_url}}` | in the block below | URL | `https://jane.dev` |
-| `{{twitter}}` | in the block below | Twitter handle without @ | `janedoe` |
+| Token | Replace it | Description | Example | Fits |
+|-------|------------|-------------|---------|------|
+| `{{name}}` | in the block below | Display name — also set, upper-cased, in both headline layers of the SVG | `Jane Doe` | 22 chars |
+| `{{tagline}}` | in the block below | Role line — also set, upper-cased, under the SVG headline | `Frontend · Motion · WebGL` | 75 chars |
+| `{{tags_*}}` | inside the SVG | Chip labels, one per chip: tags_one … tags_four | `react` | 10 chars |
+| `{{bio_paragraph}}` | in the block below | 1–2 sentences in markdown | `I build interfaces that move...` | — |
+| `{{currently_*}}` | in the block below | Bullet | `shipping the design system at acme` | — |
+| `{{website}}` | in the block below | Domain | `jane.dev` | — |
+| `{{website_url}}` | in the block below | URL | `https://jane.dev` | — |
+| `{{twitter}}` | in the block below | Twitter handle without @ | `janedoe` | — |
 <!-- END:placeholders -->
 
 ## Customization Tips

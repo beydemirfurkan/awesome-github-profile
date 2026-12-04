@@ -39,6 +39,11 @@ Six pixels of border, no radius, no shadow. At that weight the border becomes a 
 
 ## Copy & Customize
 
+<!-- BEGIN:agent -->
+> **Or let an agent fill it in.** Paste into Claude Code, Cursor or Codex: *"Set up the Brutalist Slab template from https://beydemirfurkan.github.io/awesome-github-profile/llms.txt in my GitHub profile repo."*  
+> By hand: `npx github:beydemirfurkan/awesome-github-profile schema brutalist-slab` lists the fields; `npx github:beydemirfurkan/awesome-github-profile fill brutalist-slab --data me.json --out .` writes the files, holding every line to what the layout fits.
+<!-- END:agent -->
+
 ```markdown
 <p align="center">
   <img src="./assets/brutalist-slab.svg" alt="{{name}} — {{tagline}}" width="100%" />
@@ -60,19 +65,24 @@ Six pixels of border, no radius, no shadow. At that weight the border becomes a 
 ## Placeholders
 
 <!-- BEGIN:placeholders -->
-| Token | Replace it | Description | Example |
-|-------|------------|-------------|---------|
-| `{{name}}` | in the block below | Display name, set on the black slab | `Jane Doe` |
-| `{{tagline}}` | in the block below | Role line under the name | `Frontend engineer` |
-| `{{slab_line_*}}` | inside the SVG | The three lines on the yellow slab | `NO FRAMEWORKS WERE` |
-| `{{cell_*}}` | inside the SVG | The four index cells: label, value, note | `STREAK · 47 DAYS` |
-| `{{statement_heading}}` | in the block below | Heading for your statement | `WHAT I DO` |
-| `{{statement_paragraph}}` | in the block below | A paragraph, ideally blunt | `I make interfaces that do not need a tour.` |
-| `{{project_*_name}}` | in the block below | Project name, one per bullet | `acme design system` |
-| `{{project_*_desc}}` | in the block below | One line on what it is | `tokens shipped to 14 teams` |
-| `{{website}}` | in the block below | Domain shown to the reader | `jane.dev` |
-| `{{website_url}}` | in the block below | Site URL with protocol | `https://jane.dev` |
-| `{{twitter}}` | in the block below | Twitter/X handle, no @ | `janedoe` |
+| Token | Replace it | Description | Example | Fits |
+|-------|------------|-------------|---------|------|
+| `{{name}}` | in the block below | Display name, set on the black slab | `Jane Doe` | 8 chars |
+| `{{tagline}}` | in the block below | Role line under the name (set in caps on the slab) | `Frontend engineer` | 34 chars |
+| `{{slab_line_*}}` | inside the SVG | The three lines on the yellow slab (slab_line_one … slab_line_three), set in caps | `No frameworks were` | 27 chars |
+| `{{cell_*_label}}` | inside the SVG | Small caps label of index cells one to three | `Streak` | 24 chars |
+| `{{cell_*_value}}` | inside the SVG | Big value in index cells one to three (set in caps) | `47 days` | 11 chars |
+| `{{cell_*_note}}` | inside the SVG | Mono note under each value | `longest 112` | 33 chars |
+| `{{since_year}}` | inside the SVG | Year in the "EST. …" line | `2017` | 9 chars |
+| `{{location}}` | inside the SVG | City in the "EST. …" line (set in caps) | `Istanbul` | 30 chars |
+| `{{email}}` | inside the SVG | Contact address in the CONTACT cell | `hello@jane.dev` | 22 chars |
+| `{{statement_heading}}` | in the block below | Heading for your statement | `WHAT I DO` | — |
+| `{{statement_paragraph}}` | in the block below | A paragraph, ideally blunt | `I make interfaces that do not need a tour.` | — |
+| `{{project_*_name}}` | in the block below | Project name, one per bullet | `acme design system` | — |
+| `{{project_*_desc}}` | in the block below | One line on what it is | `tokens shipped to 14 teams` | — |
+| `{{website}}` | in the block below | Domain shown to the reader | `jane.dev` | 14 chars |
+| `{{website_url}}` | in the block below | Site URL with protocol | `https://jane.dev` | — |
+| `{{twitter}}` | in the block below | Twitter/X handle, no @ | `janedoe` | 15 chars |
 <!-- END:placeholders -->
 
 ## Customization Tips

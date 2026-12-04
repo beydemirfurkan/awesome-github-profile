@@ -17,26 +17,50 @@
     {
       "token": "name",
       "where": "markdown",
-      "description": "Display name",
+      "description": "Display name — also set in the SVG side panel",
       "example": "Jane Doe"
     },
     {
       "token": "role",
       "where": "asset",
-      "description": "Role caps line",
-      "example": "FRONTEND ENGINEER · MOTION · 3D"
+      "description": "Role line under the name (drawn upper-case)",
+      "example": "Frontend engineer · Motion · 3D"
     },
     {
-      "token": "stack_tokens_*",
+      "token": "orbit_outer_*",
       "where": "asset",
-      "description": "Eight tech labels",
-      "example": "react / ts / webgl / node / rust / go"
+      "description": "Labels on the outer (longest-used) ring: orbit_outer_one … orbit_outer_three. Positions are fixed and the room differs per position — put the longest name where maxChars allows",
+      "example": "react"
     },
     {
-      "token": "tier_rows",
+      "token": "orbit_middle_*",
       "where": "asset",
-      "description": "Three stack tiers",
-      "example": "STABLE / TRUSTED / EXPLORING"
+      "description": "Labels on the middle ring: orbit_middle_one, orbit_middle_two — short names only",
+      "example": "go"
+    },
+    {
+      "token": "orbit_inner_*",
+      "where": "asset",
+      "description": "Labels on the inner (newest) ring: orbit_inner_one, orbit_inner_two",
+      "example": "rust"
+    },
+    {
+      "token": "ring_*",
+      "where": "asset",
+      "description": "The ring legend beside the sphere: ring_outer, ring_middle, ring_inner — list the same tools as the orbit labels, \"a · b · c\"",
+      "example": "react · ts · node"
+    },
+    {
+      "token": "bio_line_*",
+      "where": "asset",
+      "description": "Four lines of side-panel copy: bio_line_one … bio_line_four",
+      "example": "Seven tools in one orbit. The wider the"
+    },
+    {
+      "token": "email",
+      "where": "asset",
+      "description": "Email in the bottom register (drawn upper-case)",
+      "example": "hello@jane.dev"
     },
     {
       "token": "orbit_explanation_paragraph",
@@ -53,7 +77,7 @@
     {
       "token": "website",
       "where": "markdown",
-      "description": "Domain",
+      "description": "Domain — also set, upper-cased, in the SVG bottom register",
       "example": "jane.dev"
     },
     {
@@ -65,7 +89,7 @@
     {
       "token": "twitter",
       "where": "markdown",
-      "description": "Twitter handle without @",
+      "description": "Twitter handle without @ — also set, upper-cased, in the SVG bottom register",
       "example": "janedoe"
     }
   ],

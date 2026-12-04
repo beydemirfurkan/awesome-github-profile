@@ -167,6 +167,7 @@
       ],
       "credits": [],
       "sample": "# {{name}}\n\n---\n\n> *{{tagline}}*\n\n— **CURRENTLY**\n{{currently_line}}\n\n— **ELSEWHERE**\n[{{website}}]({{website_url}}) · [@{{twitter}}](https://twitter.com/{{twitter}}) · [in/{{linkedin}}](https://linkedin.com/in/{{linkedin}})\n\n— **WORK**\n1. **{{project_one_name}}** — {{project_one_desc}}\n2. **{{project_two_name}}** — {{project_two_desc}}\n3. **{{project_three_name}}** — {{project_three_desc}}\n\n---\n\n<sub>issue №01 · 2026 · written in this README</sub>",
+      "agentPrompt": "Set up the Editorial Card template from https://beydemirfurkan.github.io/awesome-github-profile/llms.txt in my GitHub profile repo.",
       "pitch": "A magazine-style profile that earns attention through restraint, not noise."
     },
     {
@@ -263,6 +264,7 @@
         }
       ],
       "sample": "```bash\n$ whoami\n{{username}} — {{role}}\n\n$ cat skills.txt\n{{skills_csv}}\n\n$ uptime\n{{uptime_line}}\n\n$ contact --all\n→ {{website}}   @{{twitter}}   in/{{linkedin}}\n```\n\n<a href=\"{{website_url}}\">\n  <img src=\"https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=3000&pause=600&color={{accent}}&center=false&vCenter=true&width=435&lines={{typing_line_one}};{{typing_line_two}};{{typing_line_three}}\" alt=\"status\" />\n</a>",
+      "agentPrompt": "Set up the Monospace CV template from https://beydemirfurkan.github.io/awesome-github-profile/llms.txt in my GitHub profile repo.",
       "pitch": "Your profile as a terminal session. One font, four prompts, zero noise."
     },
     {
@@ -288,20 +290,23 @@
         {
           "token": "name",
           "where": "markdown",
-          "description": "Display name",
-          "example": "JANE DOE"
+          "description": "Display name — also set, upper-cased, in both headline layers of the SVG",
+          "example": "Jane Doe",
+          "fits": "22 chars"
         },
         {
           "token": "tagline",
           "where": "markdown",
-          "description": "Role line",
-          "example": "FRONTEND · MOTION · WEBGL"
+          "description": "Role line — also set, upper-cased, under the SVG headline",
+          "example": "Frontend · Motion · WebGL",
+          "fits": "75 chars"
         },
         {
           "token": "tags_*",
           "where": "asset",
-          "description": "Four chip labels",
-          "example": "react, typescript, webgl, motion"
+          "description": "Chip labels, one per chip: tags_one … tags_four",
+          "example": "react",
+          "fits": "10 chars"
         },
         {
           "token": "bio_paragraph",
@@ -336,6 +341,7 @@
       ],
       "credits": [],
       "sample": "<p align=\"center\">\n  <img src=\"./assets/neon-pulse-banner.svg\" alt=\"{{name}} — {{tagline}}\" width=\"100%\" />\n</p>\n\n### whoami\n\n{{bio_paragraph}}\n\n### currently\n\n- {{currently_one}}\n- {{currently_two}}\n- {{currently_three}}\n\n— [{{website}}]({{website_url}}) · [@{{twitter}}](https://twitter.com/{{twitter}})",
+      "agentPrompt": "Set up the Neon Pulse Banner template from https://beydemirfurkan.github.io/awesome-github-profile/llms.txt in my GitHub profile repo.",
       "pitch": "Three nested wave paths morphing in parallel against an animated spectrum gradient. Self-hosted SVG — no third-party banner services, no shields, no shimmer-from-someone-else's-Vercel."
     },
     {
@@ -360,14 +366,86 @@
         {
           "token": "name",
           "where": "markdown",
-          "description": "Display name",
-          "example": "Jane Doe"
+          "description": "Display name — also set on the whoami line of the SVG",
+          "example": "Jane Doe",
+          "fits": "30 chars"
         },
         {
-          "token": "prompt_outputs_*",
+          "token": "handle",
           "where": "asset",
-          "description": "prompts' content",
-          "example": "Jane Doe — frontend.engineer..."
+          "description": "Short username — the home directory in the window title (~/jane)",
+          "example": "jane",
+          "fits": "83 chars"
+        },
+        {
+          "token": "prompt_host",
+          "where": "asset",
+          "description": "Prompt identity as user@machine, repeated on all four prompts",
+          "example": "jane@studio",
+          "fits": "12 chars"
+        },
+        {
+          "token": "role",
+          "where": "asset",
+          "description": "What follows your name on the whoami line",
+          "example": "frontend.engineer · motion · type",
+          "fits": "80 chars"
+        },
+        {
+          "token": "since_year",
+          "where": "asset",
+          "description": "Year you started, after \"est.\"",
+          "example": "2017",
+          "fits": "4 chars"
+        },
+        {
+          "token": "location",
+          "where": "asset",
+          "description": "City on the whoami detail line",
+          "example": "istanbul",
+          "fits": "30 chars"
+        },
+        {
+          "token": "availability",
+          "where": "asset",
+          "description": "Availability phrase ending the whoami detail line",
+          "example": "open to select projects",
+          "fits": "80 chars"
+        },
+        {
+          "token": "currently_*",
+          "where": "asset",
+          "description": "Bullets under ## currently: currently_one … currently_three",
+          "example": "shaping the design system at acme",
+          "fits": "124 chars"
+        },
+        {
+          "token": "website",
+          "where": "asset",
+          "description": "Domain on the contact line",
+          "example": "jane.dev",
+          "fits": "30 chars"
+        },
+        {
+          "token": "twitter",
+          "where": "asset",
+          "description": "Twitter/X handle without @",
+          "example": "janedoe",
+          "fits": "15 chars"
+        },
+        {
+          "token": "linkedin",
+          "where": "asset",
+          "description": "LinkedIn handle — the part after in/",
+          "example": "janedoe",
+          "fits": "30 chars"
+        },
+        {
+          "token": "email",
+          "where": "asset",
+          "description": "Email on the contact line",
+          "example": "hello@jane.dev",
+          "fits": "32 chars"
         },
         {
           "token": "essay_*_title",
@@ -402,6 +480,7 @@
       ],
       "credits": [],
       "sample": "<p align=\"center\">\n  <img src=\"./assets/typewriter-intro.svg\" alt=\"{{name}} — terminal session\" width=\"100%\" />\n</p>\n\n### projects on the desk\n\n- [{{project_one_name}}]({{project_one_url}}) — {{project_one_desc}}\n- [{{project_two_name}}]({{project_two_url}}) — {{project_two_desc}}\n- [{{project_three_name}}]({{project_three_url}}) — {{project_three_desc}}\n\n### writing\n\n[`{{essay_one_title}}`]({{essay_one_url}}) · [`{{essay_two_title}}`]({{essay_two_url}})",
+      "agentPrompt": "Set up the Typewriter Intro template from https://beydemirfurkan.github.io/awesome-github-profile/llms.txt in my GitHub profile repo.",
       "pitch": "A pixel-perfect macOS terminal as your hero. Multiple `$` prompts, syntax-highlighted output, a single blinking cursor. Self-hosted SVG, zero dependencies on third-party typing services."
     },
     {
@@ -457,6 +536,7 @@
         }
       ],
       "sample": "<picture>\n  <source media=\"(prefers-color-scheme: dark)\" srcset=\"./profile-3d-contrib/profile-night-rainbow.svg\">\n  <source media=\"(prefers-color-scheme: light)\" srcset=\"./profile-3d-contrib/profile-season.svg\">\n  <img alt=\"3d contribution graph\" src=\"./profile-3d-contrib/profile-night-rainbow.svg\" width=\"100%\">\n</picture>\n\n### {{name}} — what these towers mean\n\n- **Tall** weeks = pairing on greenfield work\n- **Flat** stretches = vacations or deep-research weeks\n- **Spiky** weekends = side projects, [{{website}}]({{website_url}})",
+      "agentPrompt": "Set up the 3D Contribution Tower template from https://beydemirfurkan.github.io/awesome-github-profile/llms.txt in my GitHub profile repo.",
       "pitch": "Your contribution graph as an isometric skyline. Tall bars are productive weeks; flat blocks are vacations."
     },
     {
@@ -481,26 +561,58 @@
         {
           "token": "name",
           "where": "markdown",
-          "description": "Display name",
-          "example": "Jane Doe"
+          "description": "Display name — also set in the SVG side panel",
+          "example": "Jane Doe",
+          "fits": "12 chars"
         },
         {
           "token": "role",
           "where": "asset",
-          "description": "Role caps line",
-          "example": "FRONTEND ENGINEER · MOTION · 3D"
+          "description": "Role line under the name (drawn upper-case)",
+          "example": "Frontend engineer · Motion · 3D",
+          "fits": "37 chars"
         },
         {
-          "token": "stack_tokens_*",
+          "token": "orbit_outer_*",
           "where": "asset",
-          "description": "Eight tech labels",
-          "example": "react / ts / webgl / node / rust / go"
+          "description": "Labels on the outer (longest-used) ring: orbit_outer_one … orbit_outer_three. Positions are fixed and the room differs per position — put the longest name where maxChars allows",
+          "example": "react",
+          "fits": "4 chars"
         },
         {
-          "token": "tier_rows",
+          "token": "orbit_middle_*",
           "where": "asset",
-          "description": "Three stack tiers",
-          "example": "STABLE / TRUSTED / EXPLORING"
+          "description": "Labels on the middle ring: orbit_middle_one, orbit_middle_two — short names only",
+          "example": "go",
+          "fits": "3 chars"
+        },
+        {
+          "token": "orbit_inner_*",
+          "where": "asset",
+          "description": "Labels on the inner (newest) ring: orbit_inner_one, orbit_inner_two",
+          "example": "rust",
+          "fits": "9 chars"
+        },
+        {
+          "token": "ring_*",
+          "where": "asset",
+          "description": "The ring legend beside the sphere: ring_outer, ring_middle, ring_inner — list the same tools as the orbit labels, \"a · b · c\"",
+          "example": "react · ts · node",
+          "fits": "34 chars"
+        },
+        {
+          "token": "bio_line_*",
+          "where": "asset",
+          "description": "Four lines of side-panel copy: bio_line_one … bio_line_four",
+          "example": "Seven tools in one orbit. The wider the",
+          "fits": "55 chars"
+        },
+        {
+          "token": "email",
+          "where": "asset",
+          "description": "Email in the bottom register (drawn upper-case)",
+          "example": "hello@jane.dev",
+          "fits": "21 chars"
         },
         {
           "token": "orbit_explanation_paragraph",
@@ -517,8 +629,9 @@
         {
           "token": "website",
           "where": "markdown",
-          "description": "Domain",
-          "example": "jane.dev"
+          "description": "Domain — also set, upper-cased, in the SVG bottom register",
+          "example": "jane.dev",
+          "fits": "16 chars"
         },
         {
           "token": "website_url",
@@ -529,12 +642,14 @@
         {
           "token": "twitter",
           "where": "markdown",
-          "description": "Twitter handle without @",
-          "example": "janedoe"
+          "description": "Twitter handle without @ — also set, upper-cased, in the SVG bottom register",
+          "example": "janedoe",
+          "fits": "15 chars"
         }
       ],
       "credits": [],
       "sample": "<p align=\"center\">\n  <img src=\"./assets/tech-sphere.svg\" alt=\"{{name}} — orbital toolbelt\" width=\"100%\" />\n</p>\n\n### why this orbit\n\n{{orbit_explanation_paragraph}}\n\n### what's at the center this week\n\n> {{learning_focus}}\n\n— [{{website}}]({{website_url}}) · [@{{twitter}}](https://twitter.com/{{twitter}})",
+      "agentPrompt": "Set up the Tech Sphere template from https://beydemirfurkan.github.io/awesome-github-profile/llms.txt in my GitHub profile repo.",
       "pitch": "An actual rotating 3D-look sphere built from intersecting ellipses, with eight tech tokens that orbit on a counter-rotating layer to stay readable. Self-hosted SVG."
     },
     {
@@ -613,6 +728,7 @@
         }
       ],
       "sample": "<picture>\n  <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://raw.githubusercontent.com/{{username}}/{{username}}/output/snake-dark.svg\" />\n  <source media=\"(prefers-color-scheme: light)\" srcset=\"https://raw.githubusercontent.com/{{username}}/{{username}}/output/snake.svg\" />\n  <img alt=\"contribution snake\" src=\"https://raw.githubusercontent.com/{{username}}/{{username}}/output/snake.svg\" width=\"100%\" />\n</picture>\n\n### {{name}}\n\n> *{{tagline}}*\n\nThe snake above is built fresh every day — it's eating real commits, not props.\n\n— [{{website}}]({{website_url}}) · [@{{twitter}}](https://twitter.com/{{twitter}})",
+      "agentPrompt": "Set up the Snake Eat Graph template from https://beydemirfurkan.github.io/awesome-github-profile/llms.txt in my GitHub profile repo.",
       "pitch": "A snake that slithers across your contribution graph and eats every green square. Generated daily by GitHub Actions."
     },
     {
@@ -715,6 +831,7 @@
         }
       ],
       "sample": "<p align=\"center\">\n  <img src=\"https://raw.githubusercontent.com/{{username}}/{{username}}/output/pacman-contribution-graph.svg\" alt=\"pacman contribution graph\" width=\"100%\" />\n</p>\n\n<p align=\"center\">\n  <strong>{{name}}</strong> · <em>{{tagline}}</em>\n</p>\n\n<p align=\"center\">\n  <code>HIGH SCORE · {{commit_count}}</code> ·\n  <code>STREAK · {{streak_days}}d</code> ·\n  <code>STAGE · {{current_stage}}</code>\n</p>\n\n---\n\n### currently\n\n{{currently_paragraph}}\n\n[{{website}}]({{website_url}}) · [@{{twitter}}](https://twitter.com/{{twitter}})",
+      "agentPrompt": "Set up the Pac-Man Graph template from https://beydemirfurkan.github.io/awesome-github-profile/llms.txt in my GitHub profile repo.",
       "pitch": "Pac-Man eats your contribution dots while ghosts give chase. The snake template's louder cousin."
     },
     {
@@ -744,14 +861,65 @@
         {
           "token": "name",
           "where": "markdown",
-          "description": "Display name (edited inside SVG header)",
-          "example": "JANE DOE"
+          "description": "Display name — also set, upper-cased, in the SVG subheader",
+          "example": "Jane Doe",
+          "fits": "85 chars"
         },
         {
           "token": "kpi_*",
           "where": "asset",
-          "description": "Four KPI numbers",
-          "example": "1,842 / 47d / 86 / tue→thu"
+          "description": "Headline number per card: kpi_commits (commits, 30 days), kpi_streak (current streak in days, number only — the \"d\" is drawn), kpi_merges (PRs merged, 30 days), kpi_cadence (busiest days)",
+          "example": "1,842",
+          "fits": "11 chars"
+        },
+        {
+          "token": "commits_delta",
+          "where": "asset",
+          "description": "Commit change vs the previous 30 days. The sparkline is not redrawn",
+          "example": "18%",
+          "fits": "23 chars"
+        },
+        {
+          "token": "streak_longest",
+          "where": "asset",
+          "description": "Longest streak",
+          "example": "132d",
+          "fits": "19 chars"
+        },
+        {
+          "token": "streak_longest_year",
+          "where": "asset",
+          "description": "Year of the longest streak",
+          "example": "2024",
+          "fits": "4 chars"
+        },
+        {
+          "token": "merges_delta",
+          "where": "asset",
+          "description": "PR change vs the previous 30 days. The sparkline is not redrawn",
+          "example": "4%",
+          "fits": "6 chars"
+        },
+        {
+          "token": "review_median",
+          "where": "asset",
+          "description": "Median PR review time",
+          "example": "1.2d",
+          "fits": "10 chars"
+        },
+        {
+          "token": "cadence_note",
+          "where": "asset",
+          "description": "Line under the cadence KPI. The weekday dots are not recomputed",
+          "example": "deep-work bias · 78%",
+          "fits": "34 chars"
+        },
+        {
+          "token": "velocity_peak",
+          "where": "asset",
+          "description": "Number labelling the live dot on the 90-day chart. The chart line is not redrawn",
+          "example": "47",
+          "fits": "6 chars"
         },
         {
           "token": "commit_reason",
@@ -780,8 +948,9 @@
         {
           "token": "website",
           "where": "markdown",
-          "description": "Domain",
-          "example": "jane.dev"
+          "description": "Domain — also set, upper-cased, in the SVG footer",
+          "example": "jane.dev",
+          "fits": "45 chars"
         },
         {
           "token": "website_url",
@@ -792,8 +961,9 @@
         {
           "token": "twitter",
           "where": "markdown",
-          "description": "Twitter without @",
-          "example": "janedoe"
+          "description": "Twitter without @ — also set, upper-cased, in the SVG footer",
+          "example": "janedoe",
+          "fits": "40 chars"
         }
       ],
       "credits": [
@@ -805,6 +975,7 @@
         }
       ],
       "sample": "<p align=\"center\">\n  <img src=\"./assets/analytics-grid.svg\" alt=\"{{name}} — today, in numbers\" width=\"100%\" />\n</p>\n\n### what these say\n\n- **Commits trend up** because {{commit_reason}}\n- **Streak is steady** because {{streak_reason}}\n- **Cadence skews mid-week** because {{cadence_reason}}\n\n### live data\n\n<!-- Optional: drop github-readme-stats card here for actual real-time stats -->\n<p align=\"center\">\n  <img src=\"https://github-readme-stats.vercel.app/api?username={{username}}&hide_title=true&hide_border=true&show_icons=true&theme=dark&bg_color=15192e&text_color=e2e8f0&icon_color=4ade80\" alt=\"live stats\" />\n</p>\n\n— [{{website}}]({{website_url}}) · [@{{twitter}}](https://twitter.com/{{twitter}})",
+      "agentPrompt": "Set up the Analytics Grid template from https://beydemirfurkan.github.io/awesome-github-profile/llms.txt in my GitHub profile repo.",
       "pitch": "A four-tile executive dashboard with hand-drawn sparklines, a pulse-bar streak meter, weekday cadence dots, and a 90-day trend area chart with a live indicator. Self-hosted hero, optional external stat cards below."
     },
     {
@@ -884,6 +1055,7 @@
         }
       ],
       "sample": "<h1 align=\"center\">{{name}}</h1>\n<p align=\"center\"><em>{{tagline}}</em></p>\n\n<p align=\"center\">\n  <img src=\"./metrics.activity.svg\" alt=\"activity pulse\" width=\"100%\" />\n</p>\n\n### how I work\n\n- **Peak days are usually Tuesday–Thursday.** I deliberately avoid Mondays for deep work.\n- **Long flat stretches** are research weeks — code shows up later as one big merge.\n- **Spiky weekends** mean a side project is alive. Currently: [{{side_project_name}}]({{side_project_url}}).\n\n— [{{website}}]({{website_url}}) · [@{{twitter}}](https://twitter.com/{{twitter}})",
+      "agentPrompt": "Set up the Activity Pulse template from https://beydemirfurkan.github.io/awesome-github-profile/llms.txt in my GitHub profile repo.",
       "pitch": "A single-card view of how you actually work. One line, lots of signal."
     },
     {
@@ -908,20 +1080,65 @@
         {
           "token": "name",
           "where": "markdown",
-          "description": "Display name",
-          "example": "Jane Doe"
+          "description": "Display name — also set in the SVG headline",
+          "example": "Jane Doe",
+          "fits": "9 chars"
         },
         {
           "token": "tagline",
           "where": "asset",
           "description": "Italic role line",
-          "example": "Designer-engineer · interface, motion, type"
+          "example": "Designer-engineer · interface, motion, type",
+          "fits": "43 chars"
         },
         {
           "token": "availability",
           "where": "asset",
-          "description": "Optional availability slot",
-          "example": "2 slots / Q3"
+          "description": "Capacity note ending the \"Open to …\" line",
+          "example": "2 slots / Q3",
+          "fits": "16 chars"
+        },
+        {
+          "token": "currently",
+          "where": "asset",
+          "description": "What follows \"Currently\" in the SVG",
+          "example": "shaping the design system at Acme.",
+          "fits": "38 chars"
+        },
+        {
+          "token": "writing",
+          "where": "asset",
+          "description": "What follows \"Writing about\" in the SVG",
+          "example": "typography & motion at jane.dev/log.",
+          "fits": "36 chars"
+        },
+        {
+          "token": "open_to",
+          "where": "asset",
+          "description": "What follows \"Open to\" in the SVG",
+          "example": "select projects",
+          "fits": "24 chars"
+        },
+        {
+          "token": "website",
+          "where": "asset",
+          "description": "Domain under ELSEWHERE",
+          "example": "jane.dev",
+          "fits": "44 chars"
+        },
+        {
+          "token": "twitter",
+          "where": "asset",
+          "description": "Twitter/X handle without @",
+          "example": "janedoe",
+          "fits": "15 chars"
+        },
+        {
+          "token": "linkedin",
+          "where": "asset",
+          "description": "LinkedIn handle — the part after in/",
+          "example": "janedoe",
+          "fits": "22 chars"
         },
         {
           "token": "approach_paragraph",
@@ -962,8 +1179,9 @@
         {
           "token": "case_*_name",
           "where": "markdown",
-          "description": "Case study name",
-          "example": "acme design system"
+          "description": "Case study name — also listed under SELECTED in the SVG",
+          "example": "acme design system",
+          "fits": "36 chars"
         },
         {
           "token": "case_*_url",
@@ -980,6 +1198,7 @@
       ],
       "credits": [],
       "sample": "<p align=\"center\">\n  <img src=\"./assets/glassmorphism-hero.svg\" alt=\"{{name}} — studio portrait\" width=\"100%\" />\n</p>\n\n### approach\n\n{{approach_paragraph}}\n\n### selected case studies\n\n- [{{case_one_name}}]({{case_one_url}}) — {{case_one_outcome}}\n- [{{case_two_name}}]({{case_two_url}}) — {{case_two_outcome}}\n- [{{case_three_name}}]({{case_three_url}}) — {{case_three_outcome}}\n\n### writing & talks\n\n[`{{essay_one}}`]({{essay_one_url}}) · [`{{talk_one}}`]({{talk_one_url}})\n\n— for project enquiries: [{{email}}](mailto:{{email}})",
+      "agentPrompt": "Set up the Glassmorphism Hero template from https://beydemirfurkan.github.io/awesome-github-profile/llms.txt in my GitHub profile repo.",
       "pitch": "What happens when you take \"glassmorphism\" past 2024 dribbble cliché. Four blurred color orbs animating behind a frosted glass card with iridescent border, crystalline edge highlights, specular dot, and surface grain. Apple Vision Pro DNA."
     },
     {
@@ -1088,6 +1307,7 @@
       ],
       "credits": [],
       "sample": "<table align=\"center\" border=\"0\" width=\"100%\" cellspacing=\"0\" cellpadding=\"0\">\n  <tr>\n    <td bgcolor=\"#111111\" align=\"left\" style=\"padding: 14px 28px;\">\n      <strong style=\"color:#f6f1e7; font-family:Georgia, serif; font-style:italic; letter-spacing:2px;\">THE PROFILE</strong>\n    </td>\n    <td bgcolor=\"#111111\" align=\"right\" style=\"padding: 14px 28px;\">\n      <code style=\"color:#f6f1e7;\">VOL.{{volume}} · {{year}}</code>\n    </td>\n  </tr>\n</table>\n\n<table align=\"center\" border=\"0\" width=\"100%\" cellspacing=\"0\" cellpadding=\"20\">\n  <tr>\n    <td width=\"55%\" valign=\"top\">\n\n# A studio<br><em>of one.</em>\n\n**{{name}}** · {{role}}<br>\nbased in {{location}} · available for select projects\n\n> \"{{press_quote}}\" — *{{press_outlet}}*\n\n    </td>\n    <td width=\"45%\" valign=\"top\">\n\n###### — SELECTED WORK\n\n01 · [{{work_one_name}}]({{work_one_url}})<br>\n02 · [{{work_two_name}}]({{work_two_url}})<br>\n03 · [{{work_three_name}}]({{work_three_url}})\n\n###### — WRITING\n\n[{{essay_one_name}}]({{essay_one_url}})<br>\n[{{essay_two_name}}]({{essay_two_url}})\n\n    </td>\n  </tr>\n</table>\n\n---\n\n<p align=\"center\">\n  <code>{{website}}</code> · <code>@{{twitter}}</code> · <code>{{email}}</code>\n</p>",
+      "agentPrompt": "Set up the Editorial Magazine template from https://beydemirfurkan.github.io/awesome-github-profile/llms.txt in my GitHub profile repo.",
       "pitch": "A profile typeset like the cover of a small print quarterly. Two columns, one display serif, no images."
     },
     {
@@ -1112,32 +1332,44 @@
         {
           "token": "name",
           "where": "markdown",
-          "description": "Title text, ALL_CAPS_WITH_UNDERSCORES",
-          "example": "JANE_DOE"
+          "description": "Title text, ALL_CAPS_WITH_UNDERSCORES — set in all four title layers of the SVG",
+          "example": "JANE_DOE",
+          "fits": "10 chars"
         },
         {
           "token": "role",
           "where": "asset",
-          "description": "Subtitle",
-          "example": "FRONTEND.ENGINEER"
+          "description": "Subtitle between // and .exe (drawn upper-case)",
+          "example": "FRONTEND.ENGINEER",
+          "fits": "56 chars"
         },
         {
           "token": "location_stamp",
           "where": "asset",
-          "description": "Top-left corner",
-          "example": "TOKYO.SECTOR_07 · 22:14"
+          "description": "Top-left corner stamp (drawn upper-case)",
+          "example": "TOKYO.SECTOR_07 · 22:14",
+          "fits": "32 chars"
         },
         {
           "token": "status_pill",
           "where": "asset",
-          "description": "Bottom-left phrase",
-          "example": "JACKED IN · NEURAL UPLINK STABLE"
+          "description": "Bottom-left status phrase, before \"· UPTIME\" (drawn upper-case)",
+          "example": "JACKED IN · NEURAL UPLINK STABLE",
+          "fits": "40 chars"
         },
         {
-          "token": "tags_list",
+          "token": "uptime",
           "where": "asset",
-          "description": "Four uppercase chip labels",
-          "example": "[ react ] [ webgl ] [ rust ] [ shaders ]"
+          "description": "Figure after UPTIME on the status line, e.g. days since you started",
+          "example": "2,184d",
+          "fits": "8 chars"
+        },
+        {
+          "token": "tag_*",
+          "where": "asset",
+          "description": "Bottom-right chip labels inside [ ]: tag_one … tag_four (drawn lower-case)",
+          "example": "react",
+          "fits": "10 chars"
         },
         {
           "token": "bio_lowercase",
@@ -1172,6 +1404,7 @@
       ],
       "credits": [],
       "sample": "<p align=\"center\">\n  <img src=\"./assets/cyberpunk-neon.svg\" alt=\"{{name}} — cyberpunk profile\" width=\"100%\" />\n</p>\n\n### // whoami\n\n{{bio_lowercase}}\n\n### // currently\n\n- {{currently_one}}\n- {{currently_two}}\n- {{currently_three}}\n\n### // contact\n\n`{{website}}` · `@{{twitter}}` · `{{email}}`",
+      "agentPrompt": "Set up the Cyberpunk Neon template from https://beydemirfurkan.github.io/awesome-github-profile/llms.txt in my GitHub profile repo.",
       "pitch": "Vaporwave perspective grid receding to a synthwave sun, chromatic-aberration title, animated scan line, and an honest-to-god jacked-in status pill. Self-hosted SVG, capsule-render-free."
     },
     {
@@ -1201,32 +1434,51 @@
         {
           "token": "monogram",
           "where": "asset",
-          "description": "Two-letter italic mark",
-          "example": "JD"
+          "description": "Your initials, two or three letters — set in all three monogram layers",
+          "example": "JD",
+          "fits": "3 chars"
         },
         {
           "token": "name",
           "where": "markdown",
-          "description": "Full name in serif caps",
-          "example": "Jane Doe"
+          "description": "Full name — also set in the SVG under the monogram",
+          "example": "Jane Doe",
+          "fits": "57 chars"
         },
         {
           "token": "tagline",
           "where": "asset",
-          "description": "Tagline between em-dashes",
-          "example": "— DEVELOPER · DESIGNER —"
+          "description": "Role line between the em-dashes (drawn upper-case)",
+          "example": "Developer · Designer",
+          "fits": "80 chars"
         },
         {
           "token": "epigraph",
           "where": "asset",
-          "description": "Italic quote",
-          "example": "\"the slowest type of software...\""
+          "description": "One-line italic quote — the quote marks are drawn",
+          "example": "the slowest type of software is the kind that lasts.",
+          "fits": "126 chars"
         },
         {
-          "token": "location_stamps",
+          "token": "est_year",
           "where": "asset",
-          "description": "Top register marks",
-          "example": "EST. MMXVII / ATELIER · ISTANBUL · OSLO"
+          "description": "Year founded, after \"EST.\", in Roman numerals",
+          "example": "MMXVII",
+          "fits": "12 chars"
+        },
+        {
+          "token": "locations",
+          "where": "asset",
+          "description": "Cities after \"ATELIER ·\" in the top register (drawn upper-case)",
+          "example": "Istanbul · Oslo",
+          "fits": "78 chars"
+        },
+        {
+          "token": "linkedin",
+          "where": "asset",
+          "description": "LinkedIn handle after IN/ in the bottom register (drawn upper-case)",
+          "example": "janedoe",
+          "fits": "20 chars"
         },
         {
           "token": "approach_paragraph",
@@ -1261,8 +1513,9 @@
         {
           "token": "website",
           "where": "markdown",
-          "description": "Domain",
-          "example": "jane.dev"
+          "description": "Domain — also set, upper-cased, in the SVG bottom register",
+          "example": "jane.dev",
+          "fits": "30 chars"
         },
         {
           "token": "twitter",
@@ -1273,8 +1526,9 @@
         {
           "token": "email",
           "where": "markdown",
-          "description": "Email",
-          "example": "hello@jane.dev"
+          "description": "Email — also set, upper-cased, in the SVG bottom register",
+          "example": "hello@jane.dev",
+          "fits": "32 chars"
         }
       ],
       "credits": [
@@ -1286,6 +1540,7 @@
         }
       ],
       "sample": "<p align=\"center\">\n  <img src=\"./assets/dark-elegant-hero.svg\" alt=\"{{name}} — atelier\" width=\"100%\" />\n</p>\n\n---\n\n### approach\n\n{{approach_paragraph}}\n\n### currently\n\n{{currently_paragraph}}\n\n### selected\n\n> *{{project_one_name}}* — {{project_one_desc}}<br>\n> *{{project_two_name}}* — {{project_two_desc}}\n\n---\n\n<p align=\"center\">\n  <img src=\"https://github-readme-stats.vercel.app/api?username={{username}}&hide_title=true&hide_border=true&show_icons=true&bg_color=00000000&text_color=cccccc&icon_color=d4af37&title_color=d4af37\" alt=\"stats\" />\n</p>\n\n<p align=\"center\">\n  <sub><code>{{website}}</code> · <code>@{{twitter}}</code> · <code>{{email}}</code></sub>\n</p>",
+      "agentPrompt": "Set up the Dark Elegant template from https://beydemirfurkan.github.io/awesome-github-profile/llms.txt in my GitHub profile repo.",
       "pitch": "A monogrammed onyx portrait with a gold hairline frame, an italic display monogram, and an animated shimmer that sweeps gold across the letterforms once every six seconds. Like a hotel business card. Self-hosted SVG."
     },
     {
@@ -1338,6 +1593,7 @@
         }
       ],
       "sample": "<picture>\n  <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://github-readme-stats.vercel.app/api?username={{username}}&show_icons=true&theme=tokyonight&hide_border=true\">\n  <source media=\"(prefers-color-scheme: light)\" srcset=\"https://github-readme-stats.vercel.app/api?username={{username}}&show_icons=true&theme=default&hide_border=true\">\n  <img alt=\"GitHub stats for {{username}}\" src=\"https://github-readme-stats.vercel.app/api?username={{username}}&show_icons=true&hide_border=true\">\n</picture>\n<picture>\n  <source media=\"(prefers-color-scheme: dark)\" srcset=\"./assets/logo-dark.svg\">\n  <source media=\"(prefers-color-scheme: light)\" srcset=\"./assets/logo-light.svg\">\n  <img alt=\"{{project_name}}\" src=\"./assets/logo-light.svg\" width=\"320\">\n</picture>\n<picture>\n  <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://raw.githubusercontent.com/{{username}}/{{username}}/output/snake-dark.svg\">\n  <source media=\"(prefers-color-scheme: light)\" srcset=\"https://raw.githubusercontent.com/{{username}}/{{username}}/output/snake.svg\">\n  <img alt=\"contribution snake\" src=\"https://raw.githubusercontent.com/{{username}}/{{username}}/output/snake.svg\">\n</picture>",
+      "agentPrompt": "Set up the Light / Dark Switcher template from https://beydemirfurkan.github.io/awesome-github-profile/llms.txt in my GitHub profile repo.",
       "pitch": "One `<picture>` tag, two source files, perfect theme parity. The single most useful trick on this list."
     },
     {
@@ -1416,6 +1672,7 @@
       ],
       "credits": [],
       "sample": "## Projects\n\n<details>\n  <summary><strong>{{project_one_name}}</strong> · <code>{{project_one_tags}}</code></summary>\n\n  {{project_one_description}}\n\n  **Stack:** {{project_one_stack}}\n  **Repo:** [{{project_one_repo_short}}]({{project_one_repo_url}})\n\n</details>\n\n<details>\n  <summary><strong>{{project_two_name}}</strong> · <code>{{project_two_tags}}</code></summary>\n\n  {{project_two_description}}\n\n  **Stack:** {{project_two_stack}}\n  **Repo:** [{{project_two_repo_short}}]({{project_two_repo_url}})\n\n</details>\n\n<details>\n  <summary><strong>{{project_three_name}}</strong> · <code>{{project_three_tags}}</code></summary>\n\n  {{project_three_description}}\n\n  **Stack:** {{project_three_stack}}\n  **Repo:** [{{project_three_repo_short}}]({{project_three_repo_url}})\n\n</details>\n\n<details>\n  <summary><strong>archived</strong> · <em>older work</em></summary>\n\n  - [{{archive_one_name}}]({{archive_one_url}}) — {{archive_one_desc}}\n  - [{{archive_two_name}}]({{archive_two_url}}) — {{archive_two_desc}}\n  - [{{archive_three_name}}]({{archive_three_url}}) — {{archive_three_desc}}\n\n</details>",
+      "agentPrompt": "Set up the Collapsible Projects template from https://beydemirfurkan.github.io/awesome-github-profile/llms.txt in my GitHub profile repo.",
       "pitch": "Pack ten projects into the space of three with `<details>`. The visitor opens what they care about."
     },
     {
@@ -1440,14 +1697,23 @@
         {
           "token": "name",
           "where": "markdown",
-          "description": "Name (edited inside the SVG <text>)",
-          "example": "Jane Doe"
+          "description": "Display name — also set large in the SVG",
+          "example": "Jane Doe",
+          "fits": "28 chars"
         },
         {
           "token": "tagline",
           "where": "markdown",
-          "description": "Role line",
-          "example": "DESIGNER · ENGINEER · OBSERVER"
+          "description": "Role line — also set in the SVG, upper-cased",
+          "example": "Designer · Engineer · Observer",
+          "fits": "52 chars"
+        },
+        {
+          "token": "coordinates",
+          "where": "asset",
+          "description": "Coordinates (or any place line) set bottom-right in the SVG",
+          "example": "59°54′N · 10°44′E",
+          "fits": "36 chars"
         },
         {
           "token": "currently_paragraph",
@@ -1494,6 +1760,7 @@
       ],
       "credits": [],
       "sample": "<p align=\"center\">\n  <img src=\"./assets/aurora-veil.svg\" alt=\"{{name}} — {{tagline}}\" width=\"100%\" />\n</p>\n\n<table align=\"center\" width=\"80%\" border=\"0\">\n  <tr>\n    <td valign=\"top\" align=\"left\">\n\n### currently\n{{currently_paragraph}}\n\n### writing\n{{writing_paragraph}}\n\n    </td>\n    <td valign=\"top\" align=\"right\" width=\"36%\">\n      <em>\"{{epigraph}}\"</em><br>\n      <sub>— {{epigraph_attribution}}</sub><br><br>\n      <a href=\"{{website_url}}\">{{website}}</a><br>\n      <a href=\"https://twitter.com/{{twitter}}\">@{{twitter}}</a>\n    </td>\n  </tr>\n</table>",
+      "agentPrompt": "Set up the Aurora Veil template from https://beydemirfurkan.github.io/awesome-github-profile/llms.txt in my GitHub profile repo.",
       "pitch": "A living aurora that never repeats. Multi-layer `<feTurbulence>` + `<feDisplacementMap>` with animated seeds — the SVG renders fresh frames forever, on a static image tag."
     },
     {
@@ -1518,32 +1785,37 @@
         {
           "token": "name",
           "where": "markdown",
-          "description": "Display name",
-          "example": "JANE DOE"
+          "description": "Display name — set upper-cased in the card header",
+          "example": "Jane Doe",
+          "fits": "28 chars"
         },
         {
           "token": "role",
           "where": "markdown",
-          "description": "Role",
-          "example": "FRONTEND ENGINEER"
+          "description": "Role — set upper-cased in the card header",
+          "example": "Frontend engineer",
+          "fits": "48 chars"
         },
         {
           "token": "level",
           "where": "markdown",
-          "description": "Years of experience as a \"level\"",
-          "example": "7"
+          "description": "Years of experience as a \"level\" — shown as LV.n in the card header",
+          "example": "7",
+          "fits": "3 chars"
         },
         {
           "token": "hp",
           "where": "asset",
-          "description": "A number that means something (commits, days streak)",
-          "example": "2,184"
+          "description": "A number that means something (commits, days streak), shown as the card's HP",
+          "example": "2,184",
+          "fits": "8 chars"
         },
         {
           "token": "monogram",
           "where": "asset",
           "description": "Two-letter italic monogram",
-          "example": "JD"
+          "example": "JD",
+          "fits": "3 chars"
         },
         {
           "token": "bio_paragraph",
@@ -1588,14 +1860,30 @@
           "example": "the design system at Acme"
         },
         {
-          "token": "ability_*_*",
+          "token": "ability_*_label",
           "where": "asset",
-          "description": "Ability label, score, sublabel",
-          "example": "⚡ Type System Mastery / 86 / strict.tsconfig…"
+          "description": "Ability name, one per row (one–three); the row glyph (◆ ◈ ✦) stays",
+          "example": "Type System Mastery",
+          "fits": "54 chars"
+        },
+        {
+          "token": "ability_*_score",
+          "where": "asset",
+          "description": "Score at the right of each ability row — a label only, nothing is drawn from it",
+          "example": "86",
+          "fits": "4 chars"
+        },
+        {
+          "token": "ability_*_detail",
+          "where": "asset",
+          "description": "Sub-line under each ability",
+          "example": "strict.tsconfig · generic.inference · brand.types",
+          "fits": "100 chars"
         }
       ],
       "credits": [],
       "sample": "<p align=\"center\">\n  <img src=\"./assets/holographic-foil.svg\" alt=\"{{name}} — {{role}} (lv.{{level}})\" width=\"100%\" />\n</p>\n\n### dossier\n\n{{bio_paragraph}}\n\n### encounters\n\n- **{{currently_one_label}}** · {{currently_one_text}}\n- **{{currently_two_label}}** · {{currently_two_text}}\n- **{{currently_three_label}}** · {{currently_three_text}}\n\n### find\n\n[{{website}}]({{website_url}}) · [@{{twitter}}](https://twitter.com/{{twitter}}) · [in/{{linkedin}}](https://linkedin.com/in/{{linkedin}})",
+      "agentPrompt": "Set up the Holographic Foil template from https://beydemirfurkan.github.io/awesome-github-profile/llms.txt in my GitHub profile repo.",
       "pitch": "Your profile as a 1st-edition holographic trading card. Animated stop-color iridescence + skewed sheen sweep + orbiting highlight + crystal-scale pattern. The kind of thing people screenshot."
     },
     {
@@ -1620,8 +1908,30 @@
         {
           "token": "name_short",
           "where": "markdown",
-          "description": "Wordmark text",
-          "example": "JANE"
+          "description": "Wordmark text, set very large and upper-cased in the SVG — four letters is the sweet spot",
+          "example": "JANE",
+          "fits": "4 chars"
+        },
+        {
+          "token": "established_year",
+          "where": "asset",
+          "description": "Year in the top strip (EST. …)",
+          "example": "2017",
+          "fits": "9 chars"
+        },
+        {
+          "token": "location",
+          "where": "asset",
+          "description": "City in the top strip, upper-cased",
+          "example": "Istanbul",
+          "fits": "40 chars"
+        },
+        {
+          "token": "disciplines",
+          "where": "asset",
+          "description": "The bottom strip: what you do, separated by  /  — upper-cased",
+          "example": "Interface  /  Type  /  Motion  /  Runtime essays",
+          "fits": "80 chars"
         },
         {
           "token": "tagline",
@@ -1662,8 +1972,9 @@
         {
           "token": "website",
           "where": "markdown",
-          "description": "Domain",
-          "example": "jane.dev"
+          "description": "Domain — also set in the SVG bottom strip, upper-cased",
+          "example": "jane.dev",
+          "fits": "28 chars"
         },
         {
           "token": "website_url",
@@ -1686,6 +1997,7 @@
       ],
       "credits": [],
       "sample": "<p align=\"center\">\n  <img src=\"./assets/liquid-morph-wordmark.svg\" alt=\"{{name_short}} — {{tagline}}\" width=\"100%\" />\n</p>\n\n---\n\n<table border=\"0\" align=\"center\" width=\"80%\">\n  <tr>\n    <td valign=\"top\" width=\"60%\">\n\n### what\n\n{{what_paragraph}}\n\n### now\n\n{{now_paragraph}}\n\n### writing\n\n{{writing_paragraph}}\n\n    </td>\n    <td valign=\"top\" width=\"40%\" align=\"right\">\n      <p><strong>SELECTED</strong><br>\n      <code>01</code> &nbsp; <a href=\"{{work_one_url}}\">{{work_one_name}}</a><br>\n      <code>02</code> &nbsp; <a href=\"{{work_two_url}}\">{{work_two_name}}</a><br>\n      <code>03</code> &nbsp; <a href=\"{{work_three_url}}\">{{work_three_name}}</a></p>\n\n      <p><strong>FIND</strong><br>\n      <a href=\"{{website_url}}\">{{website}}</a><br>\n      <a href=\"https://twitter.com/{{twitter}}\">@{{twitter}}</a><br>\n      <a href=\"mailto:{{email}}\">{{email}}</a></p>\n    </td>\n  </tr>\n</table>",
+      "agentPrompt": "Set up the Liquid Morph Wordmark template from https://beydemirfurkan.github.io/awesome-github-profile/llms.txt in my GitHub profile repo.",
       "pitch": "A brutalist Swiss wordmark with a single morphing glyph that interpolates through six geometric states forever. Path interpolation done right — every transition is one continuous curve, no keyframe pop."
     },
     {
@@ -1710,20 +2022,30 @@
         {
           "token": "name",
           "where": "markdown",
-          "description": "Display name",
-          "example": "Jane Doe"
+          "description": "Display name — also set in the side panel",
+          "example": "Jane Doe",
+          "fits": "16 chars"
         },
         {
           "token": "role",
           "where": "asset",
-          "description": "Role line in caps",
-          "example": "FRONTEND · INTERFACE · MOTION"
+          "description": "Role line under the name, upper-cased",
+          "example": "FRONTEND · INTERFACE · MOTION",
+          "fits": "31 chars"
         },
         {
-          "token": "stats_*",
+          "token": "stat_*_label",
           "where": "asset",
-          "description": "The 5 stat rows",
-          "example": "nodes / 10"
+          "description": "Label of each of the five read-out rows (one–five)",
+          "example": "commits/yr",
+          "fits": "20 chars"
+        },
+        {
+          "token": "stat_*_value",
+          "where": "asset",
+          "description": "Value of each read-out row. Rows one–three describe the drawn network (10 nodes, 15 edges, 9 signals); the graph and the footer status line are not redrawn from them",
+          "example": "1,842",
+          "fits": "20 chars"
         },
         {
           "token": "transmission_paragraph",
@@ -1746,8 +2068,9 @@
         {
           "token": "website",
           "where": "markdown",
-          "description": "Domain",
-          "example": "jane.dev"
+          "description": "Domain — also in the side panel contact line",
+          "example": "jane.dev",
+          "fits": "26 chars"
         },
         {
           "token": "website_url",
@@ -1758,8 +2081,9 @@
         {
           "token": "twitter",
           "where": "markdown",
-          "description": "Twitter without @",
-          "example": "janedoe"
+          "description": "Twitter without @ — also in the side panel contact line",
+          "example": "janedoe",
+          "fits": "15 chars"
         },
         {
           "token": "email",
@@ -1770,6 +2094,7 @@
       ],
       "credits": [],
       "sample": "<p align=\"center\">\n  <img src=\"./assets/neural-pulse-lattice.svg\" alt=\"{{name}} — neural pulse lattice\" width=\"100%\" />\n</p>\n\n### transmission\n\n{{transmission_paragraph}}\n\n### nodes (currently active)\n\n- `n01` · {{node_one_label}} — {{node_one_text}}\n- `n02` · {{node_two_label}} — {{node_two_text}}\n- `n03` · {{node_three_label}} — {{node_three_text}}\n\n### endpoints\n\n[`{{website}}`]({{website_url}}) · [`@{{twitter}}`](https://twitter.com/{{twitter}}) · [`{{email}}`](mailto:{{email}})\n",
+      "agentPrompt": "Set up the Neural Pulse Lattice template from https://beydemirfurkan.github.io/awesome-github-profile/llms.txt in my GitHub profile repo.",
       "pitch": "A 10-node graph with 9 signals racing along its edges in real time. `<animateMotion>` + `<mpath>` + parallax node halos. Reads like a particle-physics readout. Says \"I work on hard things.\""
     },
     {
@@ -1796,25 +2121,29 @@
           "token": "name",
           "where": "markdown",
           "description": "Display name — also set in both headline layers",
-          "example": "Jane Doe"
+          "example": "Jane Doe",
+          "fits": "9 chars"
         },
         {
           "token": "tagline",
           "where": "markdown",
           "description": "Role line — also set in the SVG",
-          "example": "Frontend engineer"
+          "example": "Frontend engineer",
+          "fits": "52 chars"
         },
         {
           "token": "body_line_*",
           "where": "asset",
           "description": "Two lines of poster body copy",
-          "example": "Building the parts nobody notices."
+          "example": "Building the parts nobody notices.",
+          "fits": "56 chars"
         },
         {
           "token": "edition_note",
           "where": "asset",
           "description": "The footer edition line",
-          "example": "EDITION OF 100"
+          "example": "EDITION OF 100",
+          "fits": "56 chars"
         },
         {
           "token": "currently_paragraph",
@@ -1855,6 +2184,7 @@
       ],
       "credits": [],
       "sample": "<p align=\"center\">\n  <img src=\"./assets/risograph-poster.svg\" alt=\"{{name}} — {{tagline}}\" width=\"100%\" />\n</p>\n\n### now\n\n{{currently_paragraph}}\n\n### selected work\n\n- **{{project_one_name}}** — {{project_one_desc}}\n- **{{project_two_name}}** — {{project_two_desc}}\n- **{{project_three_name}}** — {{project_three_desc}}\n\n— [{{website}}]({{website_url}}) · [@{{twitter}}](https://twitter.com/{{twitter}})",
+      "agentPrompt": "Set up the Risograph Poster template from https://beydemirfurkan.github.io/awesome-github-profile/llms.txt in my GitHub profile repo.",
       "pitch": "Two spot inks, screened sixty degrees apart and deliberately out of register — a poster that looks like it came off a drum duplicator, built entirely from `<pattern>` and `feTurbulence`."
     },
     {
@@ -1881,25 +2211,36 @@
           "token": "name",
           "where": "markdown",
           "description": "Display name — also set in the title block",
-          "example": "Jane Doe"
+          "example": "Jane Doe",
+          "fits": "20 chars"
         },
         {
           "token": "callout_*",
           "where": "asset",
           "description": "The four numbered callout labels",
-          "example": "HERO — self-hosted SVG"
+          "example": "HERO — self-hosted SVG",
+          "fits": "31 chars"
         },
         {
           "token": "drawn_by",
           "where": "asset",
           "description": "Title-block author field",
-          "example": "janedoe"
+          "example": "janedoe",
+          "fits": "18 chars"
         },
         {
           "token": "revision",
           "where": "asset",
           "description": "Title-block revision letter",
-          "example": "C"
+          "example": "C",
+          "fits": "12 chars"
+        },
+        {
+          "token": "drawn_date",
+          "where": "asset",
+          "description": "Title-block DATE field",
+          "example": "2026-09",
+          "fits": "12 chars"
         },
         {
           "token": "section_one_note",
@@ -1928,8 +2269,9 @@
         {
           "token": "website",
           "where": "markdown",
-          "description": "Domain shown to the reader",
-          "example": "jane.dev"
+          "description": "Domain shown to the reader — also in the title block",
+          "example": "jane.dev",
+          "fits": "14 chars"
         },
         {
           "token": "website_url",
@@ -1946,6 +2288,7 @@
       ],
       "credits": [],
       "sample": "<p align=\"center\">\n  <img src=\"./assets/blueprint-schematic.svg\" alt=\"{{name}} — profile assembly\" width=\"100%\" />\n</p>\n\n### 01 — hero\n\n{{section_one_note}}\n\n### 02 — currently\n\n{{section_two_note}}\n\n### 03 — work\n\n- **{{project_one_name}}** — {{project_one_desc}}\n- **{{project_two_name}}** — {{project_two_desc}}\n\n### 04 — contact\n\n[{{website}}]({{website_url}}) · [@{{twitter}}](https://twitter.com/{{twitter}})",
+      "agentPrompt": "Set up the Blueprint Schematic template from https://beydemirfurkan.github.io/awesome-github-profile/llms.txt in my GitHub profile repo.",
       "pitch": "Your profile drawn as an exploded technical elevation on cyanotype stock — leadered, numbered, dimensioned, with a title block. The linework wobbles very slightly, because a drafting hand does."
     },
     {
@@ -1971,26 +2314,71 @@
         {
           "token": "name",
           "where": "markdown",
-          "description": "Display name — also set as the passenger",
+          "description": "Display name (the ticket prints its own passenger field)",
           "example": "Jane Doe"
+        },
+        {
+          "token": "passenger",
+          "where": "asset",
+          "description": "Name as an airline prints it, SURNAME / GIVEN — set on the coupon and the stub, upper-cased",
+          "example": "Doe / Jane",
+          "fits": "25 chars"
+        },
+        {
+          "token": "monogram",
+          "where": "asset",
+          "description": "Two-letter mark in the header band, like an airline code",
+          "example": "JD",
+          "fits": "2 chars"
+        },
+        {
+          "token": "discipline",
+          "where": "asset",
+          "description": "Ticket class, after CLASS · in the header — upper-cased",
+          "example": "Engineering",
+          "fits": "43 chars"
         },
         {
           "token": "origin_code",
           "where": "asset",
-          "description": "Three-letter origin",
-          "example": "IST"
+          "description": "Three-letter origin — also on the stub route line",
+          "example": "IST",
+          "fits": "3 chars"
         },
         {
           "token": "destination_code",
           "where": "asset",
-          "description": "Three-letter destination",
-          "example": "PRD"
+          "description": "Three-letter destination — also on the stub route line",
+          "example": "PRD",
+          "fits": "3 chars"
+        },
+        {
+          "token": "origin_caption",
+          "where": "asset",
+          "description": "Small line under the origin code",
+          "example": "design systems",
+          "fits": "47 chars"
+        },
+        {
+          "token": "destination_caption",
+          "where": "asset",
+          "description": "Small line under the destination code",
+          "example": "shipped, not staged",
+          "fits": "68 chars"
         },
         {
           "token": "field_*",
           "where": "asset",
-          "description": "The five foot fields: flight, gate, seat, boards, status",
-          "example": "GATE 47"
+          "description": "The five foot fields: field_flight, field_gate, field_seat, field_boards, field_status (seat also prints on the stub)",
+          "example": "47",
+          "fits": "8 chars"
+        },
+        {
+          "token": "github",
+          "where": "asset",
+          "description": "GitHub username on the stub, upper-cased",
+          "example": "janedoe",
+          "fits": "15 chars"
         },
         {
           "token": "itinerary_paragraph",
@@ -2013,8 +2401,9 @@
         {
           "token": "website",
           "where": "markdown",
-          "description": "Domain shown to the reader",
-          "example": "jane.dev"
+          "description": "Domain shown to the reader — also on the stub, upper-cased",
+          "example": "jane.dev",
+          "fits": "18 chars"
         },
         {
           "token": "website_url",
@@ -2031,6 +2420,7 @@
       ],
       "credits": [],
       "sample": "<p align=\"center\">\n  <img src=\"./assets/boarding-pass.svg\" alt=\"{{name}} — boarding pass\" width=\"100%\" />\n</p>\n\n### itinerary\n\n{{itinerary_paragraph}}\n\n### carry-on\n\n- **{{project_one_name}}** — {{project_one_desc}}\n- **{{project_two_name}}** — {{project_two_desc}}\n- **{{project_three_name}}** — {{project_three_desc}}\n\n— [{{website}}]({{website_url}}) · [@{{twitter}}](https://twitter.com/{{twitter}})",
+      "agentPrompt": "Set up the Boarding Pass template from https://beydemirfurkan.github.io/awesome-github-profile/llms.txt in my GitHub profile repo.",
       "pitch": "Your profile as an airline boarding pass — origin, destination, gate, seat, and a torn-off stub with a barcode. A status field that says `OPEN TO WORK` without a banner."
     },
     {
@@ -2057,19 +2447,22 @@
           "token": "name",
           "where": "markdown",
           "description": "Display name — also set on the sleeve",
-          "example": "Jane Doe"
+          "example": "Jane Doe",
+          "fits": "13 chars"
         },
         {
           "token": "monogram",
           "where": "asset",
           "description": "Two letters on the record label",
-          "example": "JD"
+          "example": "JD",
+          "fits": "3 chars"
         },
         {
-          "token": "tracklist_*",
+          "token": "track_*_time",
           "where": "asset",
-          "description": "The five tracklist rows",
-          "example": "A1 · acme design system · 4:12"
+          "description": "Run time at the end of each tracklist row (one–five)",
+          "example": "4:12",
+          "fits": "7 chars"
         },
         {
           "token": "liner_notes",
@@ -2080,8 +2473,9 @@
         {
           "token": "track_*_name",
           "where": "markdown",
-          "description": "Project name, one per bullet",
-          "example": "acme design system"
+          "description": "Project name, one per bullet (one–three) — also the tracklist titles in the SVG (one–five)",
+          "example": "acme design system",
+          "fits": "24 chars"
         },
         {
           "token": "track_*_desc",
@@ -2092,8 +2486,9 @@
         {
           "token": "website",
           "where": "markdown",
-          "description": "Domain shown to the reader",
-          "example": "jane.dev"
+          "description": "Domain shown to the reader — also on the sleeve, upper-cased",
+          "example": "jane.dev",
+          "fits": "21 chars"
         },
         {
           "token": "website_url",
@@ -2106,10 +2501,18 @@
           "where": "markdown",
           "description": "Twitter/X handle, no @",
           "example": "janedoe"
+        },
+        {
+          "token": "sleeve_credit",
+          "where": "asset",
+          "description": "Tiny credit line at the foot of the sleeve — an @handle, initials, or anything up to ten characters",
+          "example": "@janedoe",
+          "fits": "10 chars"
         }
       ],
       "credits": [],
       "sample": "<p align=\"center\">\n  <img src=\"./assets/vinyl-sleeve.svg\" alt=\"{{name}} — selected works\" width=\"100%\" />\n</p>\n\n### liner notes\n\n{{liner_notes}}\n\n### side a\n\n- **{{track_one_name}}** — {{track_one_desc}}\n- **{{track_two_name}}** — {{track_two_desc}}\n- **{{track_three_name}}** — {{track_three_desc}}\n\n— [{{website}}]({{website_url}}) · [@{{twitter}}](https://twitter.com/{{twitter}})",
+      "agentPrompt": "Set up the Vinyl Sleeve template from https://beydemirfurkan.github.io/awesome-github-profile/llms.txt in my GitHub profile repo.",
       "pitch": "A twelve-inch sleeve with the record drawn behind it, so the disc reads as half pulled out. Your projects are the tracklist, with run times."
     },
     {
@@ -2135,26 +2538,64 @@
         {
           "token": "name",
           "where": "markdown",
-          "description": "Display name — split across two elements in the SVG",
+          "description": "Display name in the README — the SVG sets it as name_first + name_last",
           "example": "Jane Doe"
         },
         {
           "token": "tagline",
           "where": "markdown",
-          "description": "Role line in the running head",
-          "example": "Frontend engineer"
+          "description": "Role line — also the running head in the SVG (set in caps)",
+          "example": "Frontend engineer",
+          "fits": "32 chars"
         },
         {
-          "token": "statement_*",
+          "token": "statement_line_*",
           "where": "asset",
-          "description": "The three ragged-right statement lines",
-          "example": "Interfaces that hold up"
+          "description": "The three ragged-right statement lines (statement_line_one … statement_line_three)",
+          "example": "Interfaces that hold up",
+          "fits": "28 chars"
         },
         {
-          "token": "index_*",
+          "token": "index_*_title",
           "where": "asset",
-          "description": "The four numbered index entries",
-          "example": "Design systems"
+          "description": "Index entry heading, one per column (index_one_title … index_four_title)",
+          "example": "Design systems",
+          "fits": "26 chars"
+        },
+        {
+          "token": "index_*_note",
+          "where": "asset",
+          "description": "Mono note under each index heading",
+          "example": "tokens · primitives · docs",
+          "fits": "36 chars"
+        },
+        {
+          "token": "name_first",
+          "where": "asset",
+          "description": "First half of the name, set in black at 140px",
+          "example": "Jane",
+          "fits": "5 chars"
+        },
+        {
+          "token": "name_last",
+          "where": "asset",
+          "description": "Second half of the name, set in the red accent at x=470",
+          "example": "Doe",
+          "fits": "4 chars"
+        },
+        {
+          "token": "location",
+          "where": "asset",
+          "description": "City in the running head (set in caps)",
+          "example": "Istanbul",
+          "fits": "16 chars"
+        },
+        {
+          "token": "year",
+          "where": "asset",
+          "description": "Year in the running head, in Roman numerals as drawn",
+          "example": "MMXXVI",
+          "fits": "8 chars"
         },
         {
           "token": "statement_heading",
@@ -2184,7 +2625,8 @@
           "token": "website",
           "where": "markdown",
           "description": "Domain shown to the reader",
-          "example": "jane.dev"
+          "example": "jane.dev",
+          "fits": "24 chars"
         },
         {
           "token": "website_url",
@@ -2196,11 +2638,13 @@
           "token": "twitter",
           "where": "markdown",
           "description": "Twitter/X handle, no @",
-          "example": "janedoe"
+          "example": "janedoe",
+          "fits": "15 chars"
         }
       ],
       "credits": [],
       "sample": "<p align=\"center\">\n  <img src=\"./assets/swiss-grid.svg\" alt=\"{{name}} — {{tagline}}\" width=\"100%\" />\n</p>\n\n### {{statement_heading}}\n\n{{statement_paragraph}}\n\n### index\n\n- **{{project_one_name}}** — {{project_one_desc}}\n- **{{project_two_name}}** — {{project_two_desc}}\n- **{{project_three_name}}** — {{project_three_desc}}\n\n— [{{website}}]({{website_url}}) · [@{{twitter}}](https://twitter.com/{{twitter}})",
+      "agentPrompt": "Set up the Swiss Grid template from https://beydemirfurkan.github.io/awesome-github-profile/llms.txt in my GitHub profile repo.",
       "pitch": "A twelve-column grid that is drawn rather than hidden. Everything sits on a column edge or a baseline, and the single red is the only thing allowed to break the black."
     },
     {
@@ -2227,25 +2671,64 @@
           "token": "name",
           "where": "markdown",
           "description": "Display name, set on the black slab",
-          "example": "Jane Doe"
+          "example": "Jane Doe",
+          "fits": "8 chars"
         },
         {
           "token": "tagline",
           "where": "markdown",
-          "description": "Role line under the name",
-          "example": "Frontend engineer"
+          "description": "Role line under the name (set in caps on the slab)",
+          "example": "Frontend engineer",
+          "fits": "34 chars"
         },
         {
           "token": "slab_line_*",
           "where": "asset",
-          "description": "The three lines on the yellow slab",
-          "example": "NO FRAMEWORKS WERE"
+          "description": "The three lines on the yellow slab (slab_line_one … slab_line_three), set in caps",
+          "example": "No frameworks were",
+          "fits": "27 chars"
         },
         {
-          "token": "cell_*",
+          "token": "cell_*_label",
           "where": "asset",
-          "description": "The four index cells: label, value, note",
-          "example": "STREAK · 47 DAYS"
+          "description": "Small caps label of index cells one to three",
+          "example": "Streak",
+          "fits": "24 chars"
+        },
+        {
+          "token": "cell_*_value",
+          "where": "asset",
+          "description": "Big value in index cells one to three (set in caps)",
+          "example": "47 days",
+          "fits": "11 chars"
+        },
+        {
+          "token": "cell_*_note",
+          "where": "asset",
+          "description": "Mono note under each value",
+          "example": "longest 112",
+          "fits": "33 chars"
+        },
+        {
+          "token": "since_year",
+          "where": "asset",
+          "description": "Year in the \"EST. …\" line",
+          "example": "2017",
+          "fits": "9 chars"
+        },
+        {
+          "token": "location",
+          "where": "asset",
+          "description": "City in the \"EST. …\" line (set in caps)",
+          "example": "Istanbul",
+          "fits": "30 chars"
+        },
+        {
+          "token": "email",
+          "where": "asset",
+          "description": "Contact address in the CONTACT cell",
+          "example": "hello@jane.dev",
+          "fits": "22 chars"
         },
         {
           "token": "statement_heading",
@@ -2275,7 +2758,8 @@
           "token": "website",
           "where": "markdown",
           "description": "Domain shown to the reader",
-          "example": "jane.dev"
+          "example": "jane.dev",
+          "fits": "14 chars"
         },
         {
           "token": "website_url",
@@ -2287,11 +2771,13 @@
           "token": "twitter",
           "where": "markdown",
           "description": "Twitter/X handle, no @",
-          "example": "janedoe"
+          "example": "janedoe",
+          "fits": "15 chars"
         }
       ],
       "credits": [],
       "sample": "<p align=\"center\">\n  <img src=\"./assets/brutalist-slab.svg\" alt=\"{{name}} — {{tagline}}\" width=\"100%\" />\n</p>\n\n## {{statement_heading}}\n\n{{statement_paragraph}}\n\n## WORK\n\n- **{{project_one_name}}** — {{project_one_desc}}\n- **{{project_two_name}}** — {{project_two_desc}}\n- **{{project_three_name}}** — {{project_three_desc}}\n\n**{{website}}** · [@{{twitter}}](https://twitter.com/{{twitter}}) · [{{website_url}}]({{website_url}})",
+      "agentPrompt": "Set up the Brutalist Slab template from https://beydemirfurkan.github.io/awesome-github-profile/llms.txt in my GitHub profile repo.",
       "pitch": "Every element is a box with a six-pixel border. Boxes overlap instead of aligning, nothing is rounded, and the structure is the only decoration."
     },
     {
@@ -2318,19 +2804,36 @@
           "token": "name",
           "where": "markdown",
           "description": "Display name — appears at all five settings in the SVG",
-          "example": "Jane Doe"
+          "example": "Jane Doe",
+          "fits": "16 chars"
         },
         {
-          "token": "ladder_*",
+          "token": "tagline",
           "where": "asset",
-          "description": "The four smaller settings, each adding detail",
-          "example": "Jane Doe — frontend engineer"
+          "description": "Role, as the size ladder sets it after your name (30, 19 and 13px lines) — the sample is lowercase",
+          "example": "frontend engineer",
+          "fits": "44 chars"
+        },
+        {
+          "token": "location",
+          "where": "asset",
+          "description": "City, on the 19 and 13px ladder lines",
+          "example": "Istanbul",
+          "fits": "30 chars"
+        },
+        {
+          "token": "focus",
+          "where": "asset",
+          "description": "What you work on, closing the 13px ladder line",
+          "example": "design systems, motion, typography",
+          "fits": "54 chars"
         },
         {
           "token": "glyph_row",
           "where": "asset",
-          "description": "The alphabet and figures row",
-          "example": "ABCDEFGHIJKLM… 0123456789"
+          "description": "The alphabet and figures row — swap in your own character set (e.g. ÇĞİÖŞÜ) if you like",
+          "example": "ABCDEFGHIJKLM… 0123456789",
+          "fits": "66 chars"
         },
         {
           "token": "colophon_heading",
@@ -2360,7 +2863,8 @@
           "token": "website",
           "where": "markdown",
           "description": "Domain shown to the reader",
-          "example": "jane.dev"
+          "example": "jane.dev",
+          "fits": "24 chars"
         },
         {
           "token": "website_url",
@@ -2372,11 +2876,13 @@
           "token": "twitter",
           "where": "markdown",
           "description": "Twitter/X handle, no @",
-          "example": "janedoe"
+          "example": "janedoe",
+          "fits": "15 chars"
         }
       ],
       "credits": [],
       "sample": "<p align=\"center\">\n  <img src=\"./assets/type-specimen.svg\" alt=\"{{name}} — specimen\" width=\"100%\" />\n</p>\n\n### {{colophon_heading}}\n\n{{colophon_paragraph}}\n\n### set in\n\n- **{{project_one_name}}** — {{project_one_desc}}\n- **{{project_two_name}}** — {{project_two_desc}}\n\n— [{{website}}]({{website_url}}) · [@{{twitter}}](https://twitter.com/{{twitter}})",
+      "agentPrompt": "Set up the Type Specimen template from https://beydemirfurkan.github.io/awesome-github-profile/llms.txt in my GitHub profile repo.",
       "pitch": "Your name set the way a type foundry sets a specimen sheet: one word at five sizes, with cap-height, x-height and baseline ruled and labelled, and a glyph row underneath."
     },
     {
@@ -2403,13 +2909,22 @@
           "token": "name",
           "where": "markdown",
           "description": "Display name — also set in the SVG",
-          "example": "Jane Doe"
+          "example": "Jane Doe",
+          "fits": "65 chars"
         },
         {
           "token": "caption",
           "where": "asset",
-          "description": "The mono caption under your name",
-          "example": "A YEAR, AS A VECTOR FIELD"
+          "description": "The mono caption after your role, under your name (set in caps)",
+          "example": "A year, as a vector field",
+          "fits": "52 chars"
+        },
+        {
+          "token": "tagline",
+          "where": "asset",
+          "description": "Role, opening the caption line under your name (set in caps). The field itself is seeded art and is not regenerated",
+          "example": "Frontend engineer",
+          "fits": "32 chars"
         },
         {
           "token": "year_paragraph",
@@ -2432,8 +2947,9 @@
         {
           "token": "website",
           "where": "markdown",
-          "description": "Domain shown to the reader",
-          "example": "jane.dev"
+          "description": "Domain shown to the reader — also bottom right of the SVG",
+          "example": "jane.dev",
+          "fits": "24 chars"
         },
         {
           "token": "website_url",
@@ -2450,6 +2966,7 @@
       ],
       "credits": [],
       "sample": "<p align=\"center\">\n  <img src=\"./assets/flow-field.svg\" alt=\"{{name}} — a year as a vector field\" width=\"100%\" />\n</p>\n\n### the year\n\n{{year_paragraph}}\n\n### what came out of it\n\n- **{{project_one_name}}** — {{project_one_desc}}\n- **{{project_two_name}}** — {{project_two_desc}}\n- **{{project_three_name}}** — {{project_three_desc}}\n\n— [{{website}}]({{website_url}}) · [@{{twitter}}](https://twitter.com/{{twitter}})",
+      "agentPrompt": "Set up the Flow Field template from https://beydemirfurkan.github.io/awesome-github-profile/llms.txt in my GitHub profile repo.",
       "pitch": "Five hundred streamlines tracing one continuous vector field. Neighbours stay parallel because they follow the same field; only the density changes, and it changes with how much you committed."
     },
     {
@@ -2475,14 +2992,23 @@
         {
           "token": "name",
           "where": "markdown",
-          "description": "Display name — also set in the SVG",
-          "example": "Jane Doe"
+          "description": "Display name — also in the SVG caption (set in caps)",
+          "example": "Jane Doe",
+          "fits": "40 chars"
         },
         {
-          "token": "language_*",
+          "token": "language_*_name",
           "where": "asset",
-          "description": "The nine language names and shares",
-          "example": "TypeScript · 31.0%"
+          "description": "Language name by rank, language_one_name (largest) … language_nine_name. The top six also label their cells; the cell areas are a solved diagram and are NOT recomputed — keep your ranking in the same order, or regenerate the art",
+          "example": "TypeScript",
+          "fits": "13 chars"
+        },
+        {
+          "token": "language_*_share",
+          "where": "asset",
+          "description": "Share for the same rank, as printed (legend and cell). Text only: the cell areas do not change",
+          "example": "31.0%",
+          "fits": "6 chars"
         },
         {
           "token": "territory_paragraph",
@@ -2505,8 +3031,9 @@
         {
           "token": "website",
           "where": "markdown",
-          "description": "Domain shown to the reader",
-          "example": "jane.dev"
+          "description": "Domain shown to the reader — also bottom right of the SVG",
+          "example": "jane.dev",
+          "fits": "24 chars"
         },
         {
           "token": "website_url",
@@ -2523,6 +3050,7 @@
       ],
       "credits": [],
       "sample": "<p align=\"center\">\n  <img src=\"./assets/voronoi-territory.svg\" alt=\"{{name}} — languages by area\" width=\"100%\" />\n</p>\n\n### territory\n\n{{territory_paragraph}}\n\n### built with it\n\n- **{{project_one_name}}** — {{project_one_desc}}\n- **{{project_two_name}}** — {{project_two_desc}}\n\n— [{{website}}]({{website_url}}) · [@{{twitter}}](https://twitter.com/{{twitter}})",
+      "agentPrompt": "Set up the Voronoi Territory template from https://beydemirfurkan.github.io/awesome-github-profile/llms.txt in my GitHub profile repo.",
       "pitch": "A power diagram whose weights were solved until every cell's area equals its language's share — so the map and the legend cannot disagree."
     },
     {
@@ -2548,14 +3076,30 @@
         {
           "token": "name",
           "where": "markdown",
-          "description": "Display name — also set in the SVG",
-          "example": "Jane Doe"
+          "description": "Display name — also in the SVG caption (set in caps)",
+          "example": "Jane Doe",
+          "fits": "40 chars"
         },
         {
           "token": "year_*",
           "where": "asset",
-          "description": "The six year labels and their commit counts",
-          "example": "2026 · 1,842 commits"
+          "description": "Year label of each bed, newest first (year_one … year_six). Labels only: bed thickness is drawn from the sample data and is NOT recomputed",
+          "example": "2026",
+          "fits": "9 chars"
+        },
+        {
+          "token": "year_*_commits",
+          "where": "asset",
+          "description": "Commit count printed under each year label, as you want it shown",
+          "example": "1,842",
+          "fits": "9 chars"
+        },
+        {
+          "token": "commit_total",
+          "where": "asset",
+          "description": "Total commits, top right before \"TOTAL\" (text only — the beds are not rescaled)",
+          "example": "6,722",
+          "fits": "9 chars"
         },
         {
           "token": "log_paragraph",
@@ -2578,8 +3122,9 @@
         {
           "token": "website",
           "where": "markdown",
-          "description": "Domain shown to the reader",
-          "example": "jane.dev"
+          "description": "Domain shown to the reader — also bottom right of the SVG",
+          "example": "jane.dev",
+          "fits": "24 chars"
         },
         {
           "token": "website_url",
@@ -2596,6 +3141,7 @@
       ],
       "credits": [],
       "sample": "<p align=\"center\">\n  <img src=\"./assets/strata-core.svg\" alt=\"{{name}} — six years, by thickness\" width=\"100%\" />\n</p>\n\n### the log\n\n{{log_paragraph}}\n\n### deepest layers\n\n- **{{project_one_name}}** — {{project_one_desc}}\n- **{{project_two_name}}** — {{project_two_desc}}\n\n— [{{website}}]({{website_url}}) · [@{{twitter}}](https://twitter.com/{{twitter}})",
+      "agentPrompt": "Set up the Strata Core template from https://beydemirfurkan.github.io/awesome-github-profile/llms.txt in my GitHub profile repo.",
       "pitch": "Each year is a bed whose thickness is its share of all your commits, with wavy contacts between them and a depth scale down the side. A timeline that reads as rock."
     },
     {
@@ -2622,31 +3168,43 @@
           "token": "name",
           "where": "markdown",
           "description": "Display name — also set on the card",
-          "example": "Jane Doe"
+          "example": "Jane Doe",
+          "fits": "37 chars"
         },
         {
           "token": "role_line",
           "where": "asset",
           "description": "Role and specialisms under your name",
-          "example": "Senior frontend engineer"
+          "example": "Senior frontend engineer",
+          "fits": "108 chars"
         },
         {
           "token": "looking_for_*",
           "where": "asset",
-          "description": "The three things you want",
-          "example": "Product teams that own a surface"
+          "description": "The three things you want (looking_for_one … looking_for_three)",
+          "example": "Product teams that own a surface",
+          "fits": "66 chars"
         },
         {
           "token": "not_looking_for_*",
           "where": "asset",
-          "description": "The three things you do not",
-          "example": "Relocation, or on-site five days"
+          "description": "The three things you do not (not_looking_for_one … not_looking_for_three)",
+          "example": "Relocation, or on-site five days",
+          "fits": "54 chars"
         },
         {
           "token": "fact_*",
           "where": "asset",
-          "description": "Availability, timezone, type, notice",
-          "example": "UTC+3"
+          "description": "The facts strip: fact_available, fact_timezone, fact_type, fact_notice",
+          "example": "UTC+3",
+          "fits": "16 chars"
+        },
+        {
+          "token": "updated",
+          "where": "asset",
+          "description": "Month the card was last updated, top right (set in caps)",
+          "example": "September 2026",
+          "fits": "24 chars"
         },
         {
           "token": "recent_paragraph",
@@ -2657,8 +3215,9 @@
         {
           "token": "email",
           "where": "markdown",
-          "description": "Contact address",
-          "example": "hello@jane.dev"
+          "description": "Contact address — also on the card's button",
+          "example": "hello@jane.dev",
+          "fits": "24 chars"
         },
         {
           "token": "project_*_name",
@@ -2693,6 +3252,7 @@
       ],
       "credits": [],
       "sample": "<p align=\"center\">\n  <img src=\"./assets/open-to-work.svg\" alt=\"{{name}} — open to work\" width=\"100%\" />\n</p>\n\n### what I've been doing\n\n{{recent_paragraph}}\n\n### where you can see it\n\n- **{{project_one_name}}** — {{project_one_desc}}\n- **{{project_two_name}}** — {{project_two_desc}}\n- **{{project_three_name}}** — {{project_three_desc}}\n\n**Reach me:** [{{email}}](mailto:{{email}}) · [{{website}}]({{website_url}}) · [@{{twitter}}](https://twitter.com/{{twitter}})",
+      "agentPrompt": "Set up the Open to Work template from https://beydemirfurkan.github.io/awesome-github-profile/llms.txt in my GitHub profile repo.",
       "pitch": "Everything a hiring manager checks in the first ten seconds, in the order they check it — including the column almost nobody writes down: what you are *not* looking for."
     },
     {
@@ -2719,19 +3279,85 @@
           "token": "name",
           "where": "markdown",
           "description": "Display name — also set on the card",
-          "example": "Jane Doe"
+          "example": "Jane Doe",
+          "fits": "56 chars"
         },
         {
-          "token": "repo_*",
+          "token": "repo_*_name",
           "where": "asset",
-          "description": "The three project rows and their figures",
-          "example": "acme-design-system · 1,243"
+          "description": "Repository name, one per row (repo_one_name … repo_three_name)",
+          "example": "acme-design-system",
+          "fits": "44 chars"
+        },
+        {
+          "token": "repo_*_desc",
+          "where": "asset",
+          "description": "Mono one-liner under each repository name",
+          "example": "token pipeline · 412 components · used by 14 teams",
+          "fits": "70 chars"
+        },
+        {
+          "token": "repo_*_stars",
+          "where": "asset",
+          "description": "Star count, as you want it printed — a static figure, not fetched",
+          "example": "1,243",
+          "fits": "10 chars"
+        },
+        {
+          "token": "repo_*_open",
+          "where": "asset",
+          "description": "Open issue count",
+          "example": "18",
+          "fits": "10 chars"
+        },
+        {
+          "token": "repo_*_goodfirst",
+          "where": "asset",
+          "description": "Good-first-issue count, inside the small green pill",
+          "example": "6",
+          "fits": "3 chars"
+        },
+        {
+          "token": "repo_*_release",
+          "where": "asset",
+          "description": "Latest release and its age, right-aligned",
+          "example": "v3.2.0 · 9d ago",
+          "fits": "28 chars"
         },
         {
           "token": "commitment_*",
           "where": "asset",
-          "description": "First response, triage day, review, security",
-          "example": "within 72h"
+          "description": "The expectations strip: commitment_response, commitment_triage, commitment_review, commitment_security",
+          "example": "within 72h",
+          "fits": "19 chars"
+        },
+        {
+          "token": "maintainer_since",
+          "where": "asset",
+          "description": "Year in \"MAINTAINER SINCE …\"",
+          "example": "2019",
+          "fits": "9 chars"
+        },
+        {
+          "token": "project_count",
+          "where": "asset",
+          "description": "Number before \"PROJECTS\" in the identity line",
+          "example": "3",
+          "fits": "4 chars"
+        },
+        {
+          "token": "license",
+          "where": "asset",
+          "description": "License after the project count (set in caps)",
+          "example": "MIT",
+          "fits": "20 chars"
+        },
+        {
+          "token": "start_here",
+          "where": "asset",
+          "description": "The green call to action, bottom right — usually your good-first-issue total",
+          "example": "13 good first issues",
+          "fits": "26 chars"
         },
         {
           "token": "contributing_paragraph",
@@ -2784,6 +3410,7 @@
       ],
       "credits": [],
       "sample": "<p align=\"center\">\n  <img src=\"./assets/oss-maintainer.svg\" alt=\"{{name}} — maintainer\" width=\"100%\" />\n</p>\n\n### how to contribute\n\n{{contributing_paragraph}}\n\nStart with a [good first issue]({{good_first_url}}). Read [CONTRIBUTING.md]({{contributing_url}}) first — it is short.\n\n### what I maintain\n\n- **{{project_one_name}}** — {{project_one_desc}}\n- **{{project_two_name}}** — {{project_two_desc}}\n- **{{project_three_name}}** — {{project_three_desc}}\n\n— [{{website}}]({{website_url}}) · [@{{twitter}}](https://twitter.com/{{twitter}})",
+      "agentPrompt": "Set up the OSS Maintainer template from https://beydemirfurkan.github.io/awesome-github-profile/llms.txt in my GitHub profile repo.",
       "pitch": "A maintainer card that sets expectations before anyone opens an issue: response times, triage day, security policy, and a count of good first issues."
     }
   ]

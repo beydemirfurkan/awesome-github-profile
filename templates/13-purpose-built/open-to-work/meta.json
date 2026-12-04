@@ -30,20 +30,26 @@
     {
       "token": "looking_for_*",
       "where": "asset",
-      "description": "The three things you want",
+      "description": "The three things you want (looking_for_one … looking_for_three)",
       "example": "Product teams that own a surface"
     },
     {
       "token": "not_looking_for_*",
       "where": "asset",
-      "description": "The three things you do not",
+      "description": "The three things you do not (not_looking_for_one … not_looking_for_three)",
       "example": "Relocation, or on-site five days"
     },
     {
       "token": "fact_*",
       "where": "asset",
-      "description": "Availability, timezone, type, notice",
+      "description": "The facts strip: fact_available, fact_timezone, fact_type, fact_notice",
       "example": "UTC+3"
+    },
+    {
+      "token": "updated",
+      "where": "asset",
+      "description": "Month the card was last updated, top right (set in caps)",
+      "example": "September 2026"
     },
     {
       "token": "recent_paragraph",
@@ -54,7 +60,7 @@
     {
       "token": "email",
       "where": "markdown",
-      "description": "Contact address",
+      "description": "Contact address — also on the card's button",
       "example": "hello@jane.dev"
     },
     {

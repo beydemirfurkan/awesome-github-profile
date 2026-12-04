@@ -19,7 +19,7 @@
   <g transform="translate(60,52)" font-family="'JetBrains Mono', 'IBM Plex Mono', ui-monospace, monospace" font-size="10" letter-spacing="3" fill="#0a0a0a">
     <line x1="0" y1="-10" x2="22" y2="-10" stroke="#0a0a0a" stroke-width="0.7"/>
     <line x1="0" y1="-10" x2="0" y2="12" stroke="#0a0a0a" stroke-width="0.7"/>
-    <text x="32" y="-6">STUDIO  ·  EST. 2017  ·  ISTANBUL</text>
+    <text x="32" y="-6">STUDIO  ·  EST. <tspan data-slot="established_year" data-max="9">2017</tspan>  ·  <tspan data-slot="location" data-max="40" data-case="upper">ISTANBUL</tspan></text>
   </g>
   <g transform="translate(1140,52)" font-family="'JetBrains Mono', monospace" font-size="10" letter-spacing="3" fill="#0a0a0a" text-anchor="end">
     <line x1="0" y1="-10" x2="-22" y2="-10" stroke="#0a0a0a" stroke-width="0.7"/>
@@ -32,7 +32,7 @@
 
   <!-- Wordmark -->
   <g font-family="'Bodoni Moda', 'Playfair Display', 'Tiempos Headline', Georgia, serif" font-weight="900" fill="#0a0a0a">
-    <text x="92" y="270" font-size="200" letter-spacing="-9">JANE</text>
+    <text x="92" y="270" font-size="200" letter-spacing="-9" data-slot="name_short" data-max="4" data-case="upper">JANE</text>
   </g>
 
   <!-- Morphing glyph (right side) -->
@@ -77,8 +77,8 @@
   <!-- Bottom strip -->
   <line x1="60" y1="360" x2="1140" y2="360" stroke="#0a0a0a" stroke-width="0.5"/>
   <g font-family="'JetBrains Mono', monospace" font-size="10" letter-spacing="3" fill="#0a0a0a">
-    <text x="60" y="382">INTERFACE  /  TYPE  /  MOTION  /  RUNTIME ESSAYS</text>
-    <text x="1140" y="382" text-anchor="end" fill="#d62828">JANE.DEV  →</text>
+    <text x="60" y="382" data-slot="disciplines" data-max="80" data-case="upper">INTERFACE  /  TYPE  /  MOTION  /  RUNTIME ESSAYS</text>
+    <text x="1140" y="382" text-anchor="end" fill="#d62828"><tspan data-slot="website" data-max="28" data-case="upper">JANE.DEV</tspan>  →</text>
   </g>
 
   <!-- Registration crosses (printer's marks) -->

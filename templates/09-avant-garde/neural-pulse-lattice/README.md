@@ -43,6 +43,11 @@ What you'd otherwise need WebGL or D3 for is happening here in plain XML, no scr
 
 ## Copy & Customize (paste into README.md)
 
+<!-- BEGIN:agent -->
+> **Or let an agent fill it in.** Paste into Claude Code, Cursor or Codex: *"Set up the Neural Pulse Lattice template from https://beydemirfurkan.github.io/awesome-github-profile/llms.txt in my GitHub profile repo."*  
+> By hand: `npx github:beydemirfurkan/awesome-github-profile schema neural-pulse-lattice` lists the fields; `npx github:beydemirfurkan/awesome-github-profile fill neural-pulse-lattice --data me.json --out .` writes the files, holding every line to what the layout fits.
+<!-- END:agent -->
+
 ```markdown
 <p align="center">
   <img src="./assets/neural-pulse-lattice.svg" alt="{{name}} — neural pulse lattice" width="100%" />
@@ -67,18 +72,19 @@ What you'd otherwise need WebGL or D3 for is happening here in plain XML, no scr
 ## Placeholders
 
 <!-- BEGIN:placeholders -->
-| Token | Replace it | Description | Example |
-|-------|------------|-------------|---------|
-| `{{name}}` | in the block below | Display name | `Jane Doe` |
-| `{{role}}` | inside the SVG | Role line in caps | `FRONTEND · INTERFACE · MOTION` |
-| `{{stats_*}}` | inside the SVG | The 5 stat rows | `nodes / 10` |
-| `{{transmission_paragraph}}` | in the block below | 1–2 sentence bio | `I build the kind of...` |
-| `{{node_*_label}}` | in the block below | Active project label | `acme/design-system` |
-| `{{node_*_text}}` | in the block below | Active project description | `tokens shipped to 14 product teams` |
-| `{{website}}` | in the block below | Domain | `jane.dev` |
-| `{{website_url}}` | in the block below | URL | `https://jane.dev` |
-| `{{twitter}}` | in the block below | Twitter without @ | `janedoe` |
-| `{{email}}` | in the block below | Email | `hello@jane.dev` |
+| Token | Replace it | Description | Example | Fits |
+|-------|------------|-------------|---------|------|
+| `{{name}}` | in the block below | Display name — also set in the side panel | `Jane Doe` | 16 chars |
+| `{{role}}` | inside the SVG | Role line under the name, upper-cased | `FRONTEND · INTERFACE · MOTION` | 31 chars |
+| `{{stat_*_label}}` | inside the SVG | Label of each of the five read-out rows (one–five) | `commits/yr` | 20 chars |
+| `{{stat_*_value}}` | inside the SVG | Value of each read-out row. Rows one–three describe the drawn network (10 nodes, 15 edges, 9 signals); the graph and the footer status line are not redrawn from them | `1,842` | 20 chars |
+| `{{transmission_paragraph}}` | in the block below | 1–2 sentence bio | `I build the kind of...` | — |
+| `{{node_*_label}}` | in the block below | Active project label | `acme/design-system` | — |
+| `{{node_*_text}}` | in the block below | Active project description | `tokens shipped to 14 product teams` | — |
+| `{{website}}` | in the block below | Domain — also in the side panel contact line | `jane.dev` | 26 chars |
+| `{{website_url}}` | in the block below | URL | `https://jane.dev` | — |
+| `{{twitter}}` | in the block below | Twitter without @ — also in the side panel contact line | `janedoe` | 15 chars |
+| `{{email}}` | in the block below | Email | `hello@jane.dev` | — |
 <!-- END:placeholders -->
 
 ## Customization Tips
