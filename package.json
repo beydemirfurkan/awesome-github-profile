@@ -9,6 +9,13 @@
   "bin": {
     "awesome-github-profile": "scripts/cli.mjs"
   },
+  "files": [
+    "scripts/",
+    "templates/",
+    "assets/**/*.svg",
+    "workflows/",
+    "llms.txt"
+  ],
   "scripts": {
     "build": "node scripts/build.mjs",
     "check": "node scripts/build.mjs --check && node scripts/validate.mjs",
