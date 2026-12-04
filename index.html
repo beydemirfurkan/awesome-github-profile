@@ -3,331 +3,485 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Awesome GitHub Profile — design-led README templates</title>
-<meta name="description" content="Thirty-two design-led GitHub profile README templates across thirteen categories. Copy, paste, ship.">
+<title>Awesome GitHub Profile — design-led README templates your agent can fill in</title>
+<meta name="description" content="Thirty-two design-led GitHub profile README templates. Paste one line into Claude Code, Cursor or Codex and it fills one in from your GitHub, fitted to the design.">
 <meta property="og:title" content="Awesome GitHub Profile">
-<meta property="og:description" content="Design-led GitHub profile README templates. Copy, paste, ship.">
+<meta property="og:description" content="Design-led GitHub profile README templates your coding agent can fill in.">
 <meta property="og:image" content="assets/shared/og.png">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%23111'/><circle cx='16' cy='16' r='6' fill='%23d4321e'/></svg>">
+<meta name="theme-color" content="#0f0f11">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%23ff7a45'/><rect x='8' y='11' width='16' height='3' rx='1.5' fill='%231a0e08'/><rect x='8' y='18' width='10' height='3' rx='1.5' fill='%231a0e08'/></svg>">
 <style>
-  /* Self-hosted, so the page still makes no third-party request. Instrument
-     Serif and Instrument Sans, OFL 1.1 — see assets/fonts/. The templates
-     themselves cannot use these: GitHub proxies README images, so a webfont
-     never loads inside an SVG and every template stays on a system stack.
-     The gallery is a web page, not a template, so it gets a real face.
-     `swap` plus a genuine fallback on every rule means the page reads
-     correctly before, during and after the fonts arrive. */
+  /* Self-hosted, so the page makes no third-party request on load: Geist for
+     everything you read, DM Mono for the terminal and for code. OFL 1.1 — see
+     assets/fonts/. The templates cannot use these (GitHub proxies README
+     images, so a webfont never loads inside one); the gallery is a web page,
+     so it can. */
   @font-face {
-    font-family: 'Instrument Sans'; font-style: normal; font-weight: 400 700;
-    font-display: swap; src: url(assets/fonts/instrument-sans-latin.woff2) format('woff2');
+    font-family: 'Geist'; font-style: normal; font-weight: 100 900; font-display: swap;
+    src: url(assets/fonts/geist-latin.woff2) format('woff2');
     unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
   }
   @font-face {
-    font-family: 'Instrument Sans'; font-style: normal; font-weight: 400 700;
-    font-display: swap; src: url(assets/fonts/instrument-sans-latin-ext.woff2) format('woff2');
-    unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+    font-family: 'Geist'; font-style: normal; font-weight: 100 900; font-display: swap;
+    src: url(assets/fonts/geist-latin-ext.woff2) format('woff2');
+    unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
   }
   @font-face {
-    font-family: 'Instrument Serif'; font-style: normal; font-weight: 400;
-    font-display: swap; src: url(assets/fonts/instrument-serif-latin.woff2) format('woff2');
+    font-family: 'DM Mono'; font-style: normal; font-weight: 400; font-display: swap;
+    src: url(assets/fonts/dm-mono-400-latin.woff2) format('woff2');
     unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
   }
   @font-face {
-    font-family: 'Instrument Serif'; font-style: normal; font-weight: 400;
-    font-display: swap; src: url(assets/fonts/instrument-serif-latin-ext.woff2) format('woff2');
-    unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+    font-family: 'DM Mono'; font-style: normal; font-weight: 400; font-display: swap;
+    src: url(assets/fonts/dm-mono-400-latin-ext.woff2) format('woff2');
+    unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
   }
   @font-face {
-    font-family: 'Instrument Serif'; font-style: italic; font-weight: 400;
-    font-display: swap; src: url(assets/fonts/instrument-serif-italic-latin.woff2) format('woff2');
+    font-family: 'DM Mono'; font-style: normal; font-weight: 500; font-display: swap;
+    src: url(assets/fonts/dm-mono-500-latin.woff2) format('woff2');
     unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
   }
   @font-face {
-    font-family: 'Instrument Serif'; font-style: italic; font-weight: 400;
-    font-display: swap; src: url(assets/fonts/instrument-serif-italic-latin-ext.woff2) format('woff2');
-    unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+    font-family: 'DM Mono'; font-style: normal; font-weight: 500; font-display: swap;
+    src: url(assets/fonts/dm-mono-500-latin-ext.woff2) format('woff2');
+    unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
   }
 
-  /* Tokens. Light is the default because the shell is a gallery wall; the
-     work hanging on it supplies the colour. */
   :root {
-    color-scheme: light dark;
-    --paper: #f3f0e9;
-    --paper-2: #eae6dd;
-    --ink: #111111;
-    --ink-2: #5c5851;
-    --ink-3: #8c8578;
-    --rule: #d8d2c6;
-    --accent: #d4321e;
-    --card: #ffffff;
-    --shadow: 0 1px 2px rgba(17,17,17,.06), 0 8px 24px rgba(17,17,17,.06);
-    /* Mono stays on the system stack on purpose: system monos are
-       characterful rather than generic, and it saves two more files. */
-    --mono: ui-monospace, Menlo, Consolas, "SF Mono", monospace;
-    --sans: "Instrument Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
-    --serif: "Instrument Serif", Georgia, "Times New Roman", serif;
-  }
-  :root:not([data-theme="light"]) { }
-  @media (prefers-color-scheme: dark) {
-    :root:not([data-theme="light"]) {
-      --paper: #0e0e0d; --paper-2: #151513; --ink: #f2efe8; --ink-2: #a8a29a;
-      --ink-3: #78736b; --rule: #2a2925; --card: #171715;
-      --shadow: 0 1px 2px rgba(0,0,0,.5), 0 8px 24px rgba(0,0,0,.4);
-    }
-  }
-  :root[data-theme="dark"] {
-    --paper: #0e0e0d; --paper-2: #151513; --ink: #f2efe8; --ink-2: #a8a29a;
-    --ink-3: #78736b; --rule: #2a2925; --card: #171715;
-    --shadow: 0 1px 2px rgba(0,0,0,.5), 0 8px 24px rgba(0,0,0,.4);
+    color-scheme: dark;
+    --paper: #0f0f11;
+    --inset: #131316;
+    --card: #17171a;
+    --raised: #1c1c20;
+    --control: #26262b;
+    --line: #26262b;
+    --line-hi: #3a3a41;
+    --rule: #1f1f23;
+    --ink: #ededef;
+    --ink-head: #fafafa;
+    --muted: #a1a1aa;
+    --faint: #8a8a93;
+    --accent: #ff7a45;
+    --accent-ink: #ff9a70;
+    --on-accent: #1a0e08;
+    --ok: #6fcf8a;
+    --radius: 16px;
+    --radius-in: 12px;
+    --sans: 'Geist', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+    --mono: 'DM Mono', ui-monospace, Menlo, Consolas, monospace;
+    --col: 1080px;
   }
 
   * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
   body {
     margin: 0; background: var(--paper); color: var(--ink);
-    font: 15px/1.55 var(--sans);
+    font: 16px/1.6 var(--sans); font-feature-settings: 'ss01';
     -webkit-font-smoothing: antialiased;
   }
   a { color: inherit; }
   img { max-width: 100%; display: block; }
-  button { font: inherit; color: inherit; }
-
-  .wrap { max-width: 1240px; margin: 0 auto; padding: 0 24px; }
+  button, input, select { font: inherit; color: inherit; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 6px; }
+  .wrap { max-width: var(--col); margin: 0 auto; padding: 0 24px; }
+  code, kbd, pre { font-family: var(--mono); }
 
   /* ---------------------------------------------------------------- header */
-  header {
-    position: sticky; top: 0; z-index: 20;
-    background: color-mix(in srgb, var(--paper) 88%, transparent);
-    backdrop-filter: blur(10px);
-    border-bottom: 2px solid var(--ink);
+  .top { display: flex; align-items: center; gap: 14px; padding: 22px 0; }
+  .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; font-weight: 640; letter-spacing: -.02em; font-size: 19px; color: var(--ink-head); }
+  .brand-mark { width: 26px; height: 26px; border-radius: 7px; background: var(--accent); display: grid; place-content: center; gap: 3px; padding: 0 6px; }
+  .brand-mark i { display: block; width: 14px; height: 3px; border-radius: 2px; background: var(--on-accent); }
+  .brand-mark i:last-child { width: 9px; }
+  .tagline { font: 13px var(--mono); color: var(--faint); padding-left: 14px; border-left: 1px solid var(--line); }
+  .top .grow { flex: 1; }
+  .btn-ghost {
+    display: inline-flex; align-items: center; gap: 8px; text-decoration: none;
+    border: 1px solid var(--line); background: transparent; border-radius: 10px;
+    padding: 8px 14px; font-size: 14px; font-weight: 560; cursor: pointer; color: var(--ink-head);
   }
-  .bar { display: flex; align-items: center; gap: 16px; padding: 14px 0; }
-  .mark { font: italic 400 30px/1 var(--serif); letter-spacing: -.4px; white-space: nowrap; }
-  .mark b { font: 600 26px/1 var(--sans); letter-spacing: -.8px; font-style: normal; }
-  .grow { flex: 1; }
+  .btn-ghost:hover { border-color: var(--line-hi); background: var(--card); }
+  .btn {
+    display: inline-flex; align-items: center; gap: 10px; text-decoration: none; border: 0; cursor: pointer;
+    background: var(--accent); color: var(--on-accent); font-weight: 620; font-size: 16px;
+    border-radius: 10px; padding: 13px 22px;
+  }
+  .btn:hover { background: var(--accent-ink); }
+  .btn[disabled] { opacity: .35; cursor: not-allowed; }
+  .btn svg { width: 16px; height: 16px; }
+
+  /* ------------------------------------------------------------------ hero */
+  .hero { text-align: center; padding: 64px 0 48px; }
+  .pill {
+    display: inline-flex; align-items: center; gap: 10px; border: 1px solid var(--line);
+    border-radius: 999px; padding: 6px 14px; font: 14px var(--mono); color: var(--muted); background: var(--inset);
+  }
+  .pill::before { content: ''; width: 7px; height: 7px; border-radius: 50%; background: var(--accent); }
+  h1 {
+    margin: 26px auto 0; max-width: 15ch;
+    font-size: clamp(44px, 7.4vw, 80px); line-height: 1.02; font-weight: 640; letter-spacing: -.035em; color: var(--ink-head);
+  }
+  h1 span { display: block; color: var(--accent); }
+  .lede { max-width: 34em; margin: 24px auto 0; font-size: 19px; line-height: 1.55; color: var(--muted); }
+  .hero .btn { margin-top: 32px; }
+
+  /* The demo: a real agent session, scripted, against the real fill code. */
+  .demo {
+    margin: 56px 0 0; border: 1px solid var(--line); border-radius: var(--radius);
+    background: var(--card); overflow: hidden; text-align: left;
+  }
+  .demo-bar { display: flex; align-items: center; gap: 12px; padding: 12px 16px; border-bottom: 1px solid var(--line); font: 13px var(--mono); color: var(--faint); }
+  .demo-bar .grow { flex: 1; }
+  .demo-bar button { background: none; border: 1px solid var(--line); border-radius: 8px; padding: 4px 10px; cursor: pointer; color: var(--muted); font: 12px var(--mono); }
+  .demo-bar button:hover { border-color: var(--line-hi); color: var(--ink); }
+  .demo-grid { display: grid; grid-template-columns: minmax(0, 11fr) minmax(0, 10fr); }
+  .term {
+    padding: 20px 22px; font: 13px/1.75 var(--mono); color: var(--muted);
+    border-right: 1px solid var(--line); background: var(--inset); overflow: hidden;
+  }
+  .term .ln { white-space: pre-wrap; word-break: break-word; opacity: 0; }
+  .term .ln[data-on] { opacity: 1; }
+  .term .you { color: var(--ink-head); }
+  .term .you b { color: var(--accent); font-weight: 500; }
+  .term .run { color: var(--ink); }
+  .term .run::before { content: '● '; color: var(--faint); }
+  .term .out { padding-left: 1.4em; }
+  .term .kv { padding-left: 1.4em; color: var(--ink); }
+  .term .kv i { font-style: normal; color: var(--faint); display: inline-block; width: 8.5em; }
+  .term .bad { padding-left: 1.4em; color: var(--accent-ink); }
+  .term .good { padding-left: 1.4em; color: var(--ok); }
+  .term .ask { color: var(--ink-head); margin-top: 6px; }
+  .term .ask::after { content: ''; display: inline-block; width: .6em; height: 1.1em; vertical-align: -3px; margin-left: 6px; background: var(--accent); animation: blink 1s steps(1) infinite; }
+  @keyframes blink { 50% { opacity: 0; } }
+  .stage { padding: 28px; display: flex; flex-direction: column; justify-content: center; gap: 22px; }
+  .poster { border-radius: 10px; overflow: hidden; outline: 1px solid var(--line); transition: outline-color .2s; }
+  .poster[data-over] { outline: 2px solid var(--accent); }
+  .meters { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px 18px; }
+  .meter { font: 12px var(--mono); color: var(--faint); display: grid; grid-template-columns: 1fr auto; gap: 5px 8px; }
+  .meter b { font-weight: 400; color: var(--muted); font-variant-numeric: tabular-nums; }
+  .meter s { grid-column: 1 / -1; height: 2px; background: var(--line); border-radius: 2px; text-decoration: none; overflow: hidden; }
+  .meter s i { display: block; height: 100%; width: 0; background: var(--faint); transition: width .35s ease; }
+  .meter[data-over] b { color: var(--accent-ink); }
+  .meter[data-over] s i { background: var(--accent); }
+  .demo-note { text-align: center; font-size: 14px; color: var(--faint); margin: 16px auto 0; max-width: 46em; }
+
+  /* -------------------------------------------------------------- sections */
+  .section { padding: 112px 0 0; }
+  .divider { border: 0; border-top: 1px solid var(--rule); margin: 0; }
+  .eyebrow { font: 14px var(--mono); color: var(--accent); margin: 0 0 14px; }
+  h2 { margin: 0; font-size: clamp(34px, 5vw, 52px); line-height: 1.05; font-weight: 640; letter-spacing: -.03em; color: var(--ink-head); max-width: 21ch; text-wrap: balance; }
+  .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; margin: 56px 0 0; padding: 0; list-style: none; counter-reset: step; }
+  .steps li { counter-increment: step; }
+  .steps li::before {
+    content: counter(step, decimal-leading-zero); display: grid; place-content: center;
+    width: 38px; height: 38px; border-radius: 50%; border: 1px solid var(--line); background: var(--card);
+    font: 13px var(--mono); color: var(--accent); margin-bottom: 26px;
+  }
+  .steps h3 { margin: 0 0 10px; font-size: 20px; font-weight: 620; letter-spacing: -.02em; color: var(--ink-head); }
+  .steps p { margin: 0; color: var(--muted); font-size: 15.5px; }
+  details.reveal { margin-top: 44px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--card); }
+  details.reveal > summary { list-style: none; cursor: pointer; display: flex; align-items: center; gap: 14px; padding: 16px 18px; }
+  details.reveal > summary::-webkit-details-marker { display: none; }
+  .ico { width: 36px; height: 36px; border-radius: 10px; border: 1px solid var(--line); display: grid; place-content: center; color: var(--muted); flex: none; }
+  .ico svg { width: 18px; height: 18px; }
+  details.reveal summary strong { display: block; font-weight: 600; color: var(--ink-head); }
+  details.reveal summary code { font-size: 13px; color: var(--faint); }
+  details.reveal summary .chev { margin-left: auto; transition: transform .2s; color: var(--faint); }
+  details.reveal[open] summary .chev { transform: rotate(180deg); }
+  details.reveal pre { margin: 0; border-top: 1px solid var(--line); padding: 18px 20px; overflow-x: auto; font-size: 13px; line-height: 1.7; color: var(--muted); max-height: 420px; }
+  details.reveal pre .k { color: var(--ink); }
+  details.reveal pre .s { color: var(--accent-ink); }
+  details.reveal pre .n { color: var(--ok); }
+
+  /* ------------------------------------------------------------ collection */
+  .coll-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 24px; flex-wrap: wrap; }
   .search {
-    flex: 1 1 260px; max-width: 380px; min-width: 0;
-    display: flex; align-items: center; gap: 8px;
-    border: 1px solid var(--rule); background: var(--card);
-    border-radius: 8px; padding: 7px 11px;
+    display: flex; align-items: center; gap: 10px; flex: 0 1 340px;
+    border: 1px solid var(--line); background: var(--inset); border-radius: 10px; padding: 9px 12px;
   }
-  .search input {
-    border: 0; background: transparent; color: inherit; outline: none;
-    font: 14px var(--mono); width: 100%; min-width: 0;
-  }
-  .search kbd {
-    font: 11px var(--mono); color: var(--ink-3); border: 1px solid var(--rule);
-    border-radius: 4px; padding: 1px 5px;
-  }
-  .ghost {
-    border: 1px solid var(--rule); background: var(--card); border-radius: 8px;
-    padding: 7px 12px; cursor: pointer; font: 12px var(--mono); white-space: nowrap;
-  }
-  .ghost:hover { border-color: var(--ink); }
-
-  /* --------------------------------------------------------------- filters */
-  .filters { padding: 18px 0 6px; display: grid; gap: 10px; }
-  .row { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
-  .row > .lbl {
-    font: 10px var(--mono); letter-spacing: 2.5px; color: var(--ink-3);
-    width: 78px; flex: none; text-transform: uppercase;
-  }
+  .search:focus-within { border-color: var(--line-hi); }
+  .search input { border: 0; background: transparent; outline: none; width: 100%; min-width: 0; font-size: 15px; }
+  .search kbd { font-size: 12px; color: var(--faint); border: 1px solid var(--line); border-radius: 5px; padding: 0 6px; }
+  .filters { display: flex; flex-wrap: wrap; gap: 8px; margin: 36px 0 0; }
+  .filters + .filters { margin-top: 10px; }
   .chip {
-    border: 1px solid var(--rule); background: transparent; color: var(--ink-2);
-    border-radius: 999px; padding: 4px 11px; cursor: pointer;
-    font: 12px var(--mono); transition: .12s;
+    border: 1px solid var(--line); background: transparent; color: var(--muted);
+    border-radius: 999px; padding: 6px 14px; cursor: pointer; font-size: 14px;
   }
-  .chip:hover { border-color: var(--ink-2); color: var(--ink); }
-  .chip[aria-pressed="true"] { background: var(--ink); color: var(--paper); border-color: var(--ink); }
-  .chip.k[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: #fff; }
-
-  .count { font: 11px var(--mono); color: var(--ink-3); letter-spacing: 2px; padding: 10px 0 0; }
-
-  /* ------------------------------------------------------------------ grid */
-  .grid {
-    display: grid; gap: 22px; padding: 16px 0 64px;
-    grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
-  }
+  .chip:hover { color: var(--ink); border-color: var(--line-hi); }
+  .chip[aria-pressed="true"] { background: var(--ink-head); border-color: var(--ink-head); color: var(--paper); }
+  .count { margin: 22px 0 0; font-size: 14px; color: var(--faint); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(310px, 1fr)); gap: 18px; margin: 18px 0 0; }
   .card {
-    border: 1px solid var(--rule); background: var(--card); border-radius: 10px;
-    overflow: hidden; cursor: pointer; text-align: left; padding: 0;
-    display: flex; flex-direction: column; transition: .15s;
-    /* Thirty-two animated SVGs on one page is a lot of compositing, and
-       `loading="lazy"` only defers the fetch — once decoded, an offscreen
-       SMIL animation keeps running. This skips rendering entirely for cards
-       outside the viewport; the intrinsic size keeps the scrollbar honest. */
-    content-visibility: auto;
-    contain-intrinsic-size: auto 320px;
+    display: flex; flex-direction: column; text-align: left; padding: 0; cursor: pointer;
+    border: 1px solid var(--line); background: var(--card); border-radius: var(--radius); overflow: hidden;
   }
-  .card:hover { border-color: var(--ink); box-shadow: var(--shadow); transform: translateY(-2px); }
-  .card:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
-  .card .shot { aspect-ratio: 1200 / 420; background: var(--paper-2); }
+  .card:hover { border-color: var(--line-hi); }
+  .card .shot { aspect-ratio: 1200 / 420; background: var(--inset); border-bottom: 1px solid var(--line); }
   .card .shot img { width: 100%; height: 100%; object-fit: cover; }
-  .card .meta { padding: 13px 15px 15px; border-top: 1px solid var(--rule); }
-  .card h3 { margin: 0 0 3px; font-family: var(--serif); font-size: 21px; font-weight: 400; letter-spacing: -.2px; line-height: 1.15; }
-  .card p { margin: 0; color: var(--ink-2); font-size: 13.5px; }
-  .tagline { display: flex; align-items: center; gap: 7px; margin-bottom: 7px; }
-  .kind {
-    font: 10px var(--mono); letter-spacing: 1px; padding: 2px 7px; border-radius: 4px;
-    border: 1px solid var(--rule); color: var(--ink-2);
-  }
-  .kind[data-k="svg"] { border-color: var(--accent); color: var(--accent); }
-  .dot { color: var(--ink-3); font-size: 11px; font-family: var(--mono); }
+  .card .body { padding: 16px 18px 18px; display: grid; gap: 4px; }
+  .card h3 { margin: 0; font-size: 17px; font-weight: 620; letter-spacing: -.015em; color: var(--ink-head); }
+  .card p { margin: 0; font-size: 14.5px; color: var(--muted); }
+  .card .foot { display: flex; gap: 10px; align-items: center; margin-top: 10px; font-size: 13px; color: var(--faint); }
+  .kind { font: 12px var(--mono); border: 1px solid var(--line); border-radius: 6px; padding: 1px 7px; color: var(--muted); }
+  .kind[data-k="svg"] { color: var(--accent-ink); border-color: color-mix(in srgb, var(--accent) 35%, var(--line)); }
+  .empty { grid-column: 1 / -1; padding: 60px 0; text-align: center; color: var(--faint); }
 
-  .empty { padding: 60px 0; text-align: center; color: var(--ink-3); font-family: var(--mono); }
-
-  /* ----------------------------------------------------------------- panel */
-  .scrim {
-    position: fixed; inset: 0; background: rgba(10,10,10,.5); z-index: 30;
-    opacity: 0; pointer-events: none; transition: opacity .18s;
+  /* -------------------------------------------------------------- closing */
+  .band {
+    position: relative; overflow: hidden; text-align: center; margin: 112px 0 0;
+    border: 1px solid var(--line); border-radius: var(--radius); padding: 64px 28px;
+    background: radial-gradient(60% 70% at 50% 60%, color-mix(in srgb, var(--accent) 9%, transparent), transparent 70%), var(--card);
   }
-  .scrim[data-open] { opacity: 1; pointer-events: auto; }
-  aside {
-    position: fixed; top: 0; right: 0; bottom: 0; width: min(720px, 100%);
-    background: var(--paper); border-left: 2px solid var(--ink); z-index: 31;
-    transform: translateX(100%); transition: transform .22s cubic-bezier(.4,0,.2,1);
-    overflow-y: auto; overscroll-behavior: contain;
+  .band h2 { margin: 0 auto; }
+  .band p.sub { max-width: 34em; margin: 18px auto 0; color: var(--muted); font-size: 17px; }
+  .cmds { max-width: 640px; margin: 34px auto 0; text-align: left; }
+  .cmd {
+    display: flex; align-items: center; gap: 12px; border: 1px solid var(--line); background: var(--inset);
+    border-radius: var(--radius-in); padding: 12px 12px 12px 16px; margin-top: 10px;
   }
-  aside[data-open] { transform: none; }
-  .panel-head {
-    position: sticky; top: 0; background: var(--paper); z-index: 2;
-    border-bottom: 1px solid var(--rule); padding: 16px 24px;
-    display: flex; align-items: flex-start; gap: 14px;
-  }
-  .panel-head h2 { margin: 0; font-family: var(--serif); font-size: 28px; font-weight: 400; letter-spacing: -.3px; line-height: 1.1; }
-  .panel-body { padding: 0 24px 48px; }
-  .panel-body h4 {
-    font: 10px var(--mono); letter-spacing: 3px; color: var(--ink-3);
-    margin: 28px 0 10px; text-transform: uppercase;
-  }
-  .panel-body p { margin: 0 0 12px; color: var(--ink-2); }
-  pre {
-    margin: 0; background: var(--paper-2); border: 1px solid var(--rule);
-    border-radius: 8px; padding: 14px; overflow-x: auto;
-    font: 12.5px/1.6 var(--mono); color: var(--ink);
-  }
-  .copywrap { position: relative; }
+  .cmd small { font-size: 13px; color: var(--faint); width: 8.6em; flex: none; }
+  .cmd code { flex: 1; min-width: 0; font-size: 13.5px; line-height: 1.55; color: var(--ink); overflow-wrap: anywhere; }
   .copy {
-    position: absolute; top: 9px; right: 9px;
-    border: 1px solid var(--rule); background: var(--card); border-radius: 6px;
-    padding: 5px 10px; cursor: pointer; font: 11px var(--mono);
+    flex: none; border: 1px solid var(--line); background: var(--card); border-radius: 8px;
+    padding: 4px 10px; cursor: pointer; font: 12px var(--mono); color: var(--muted);
   }
-  .copy:hover { border-color: var(--ink); }
-  .copy[data-done] { background: var(--accent); border-color: var(--accent); color: #fff; }
-  table { width: 100%; border-collapse: collapse; font-size: 13px; }
-  th { text-align: left; font: 10px var(--mono); letter-spacing: 2px; color: var(--ink-3); padding: 0 10px 7px 0; text-transform: uppercase; }
-  td { padding: 7px 10px 7px 0; border-top: 1px solid var(--rule); vertical-align: top; color: var(--ink-2); }
-  td code, .panel-body p code { font: 12px var(--mono); color: var(--ink); background: var(--paper-2); padding: 1px 5px; border-radius: 4px; }
-  .facts { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 4px; }
-  .fact { font: 11px var(--mono); border: 1px solid var(--rule); border-radius: 999px; padding: 4px 10px; color: var(--ink-2); }
-  .cta {
-    display: inline-block; margin-top: 8px; background: var(--ink); color: var(--paper);
-    text-decoration: none; border-radius: 8px; padding: 10px 16px; font: 13px var(--mono);
-  }
+  .copy:hover { color: var(--ink); border-color: var(--line-hi); }
+  .copy[data-done] { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
+  .band .btn { margin-top: 34px; }
 
-  .cta[disabled] { opacity: .35; cursor: not-allowed; }
-  button.cta { border: 0; cursor: pointer; }
+  footer { margin-top: 112px; border-top: 1px solid var(--rule); padding: 48px 0 64px; }
+  .foot-grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 32px; }
+  .foot-grid h4 { margin: 0 0 14px; font-size: 14px; font-weight: 500; color: var(--muted); }
+  .foot-grid a { display: block; text-decoration: none; color: var(--faint); font-size: 14.5px; padding: 4px 0; }
+  .foot-grid a:hover { color: var(--ink); }
+  .foot-grid .brand { display: flex; padding: 0; color: var(--ink-head); font-size: 17px; }
+  .foot-grid .tagline { display: block; border: 0; padding: 0; margin-top: 12px; }
 
-  /* ----------------------------------------------------------- personalise
-     A form that is also a proof sheet: every line shows how much of its
-     measured width it uses, and the preview above redraws as you type. */
-  details.pz { border: 1px solid var(--rule); border-radius: 8px; background: var(--card); }
-  details.pz > summary {
-    list-style: none; cursor: pointer; padding: 13px 14px;
-    display: flex; align-items: baseline; gap: 10px; font: 13px var(--mono);
+  /* ---------------------------------------------------------------- studio */
+  .scrim { position: fixed; inset: 0; background: #000000b0; opacity: 0; pointer-events: none; transition: opacity .2s; z-index: 30; }
+  .scrim[data-open] { opacity: 1; pointer-events: auto; }
+  .studio {
+    position: fixed; inset: 20px; z-index: 31; max-width: 1320px; margin: 0 auto;
+    display: grid; grid-template-rows: auto 1fr;
+    background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden;
+    opacity: 0; transform: translateY(12px) scale(.99); pointer-events: none; transition: opacity .2s, transform .2s;
   }
-  details.pz > summary::-webkit-details-marker { display: none; }
-  details.pz > summary::before { content: '+'; color: var(--ink-3); width: 10px; }
-  details.pz[open] > summary::before { content: '−'; }
-  details.pz[open] > summary { border-bottom: 1px solid var(--rule); }
-  details.pz > summary .dot { margin-left: auto; font-size: 11px; }
-  .pz-body { padding: 14px; }
-  .pz-gh { display: flex; flex-wrap: wrap; gap: 8px; }
-  /* The proof stays in view while you type: it sticks under the panel head. */
-  .pz-pv {
-    position: sticky; top: var(--head, 72px); z-index: 1;
-    margin: -14px -14px 14px; padding: 10px 14px;
-    background: color-mix(in srgb, var(--card) 92%, transparent); backdrop-filter: blur(6px);
-    border-bottom: 1px solid var(--rule);
+  .studio[data-open] { opacity: 1; transform: none; pointer-events: auto; }
+  .st-head { display: flex; align-items: center; gap: 16px; padding: 16px 20px; border-bottom: 1px solid var(--line); }
+  .st-head h2 { font-size: 26px; max-width: none; }
+  .st-head .meta { display: flex; gap: 8px; align-items: center; font-size: 13px; color: var(--faint); margin-top: 4px; }
+  .st-head .grow { flex: 1; }
+  .st-body { display: grid; grid-template-columns: minmax(340px, 420px) minmax(0, 1fr); min-height: 0; }
+  .st-left { overflow-y: auto; padding: 22px 22px 40px; border-right: 1px solid var(--line); overscroll-behavior: contain; }
+  .st-right { overflow-y: auto; padding: 0 28px 40px; background: var(--inset); overscroll-behavior: contain; }
+  .st-sticky { position: sticky; top: 0; z-index: 1; padding: 24px 0 18px; background: var(--inset); }
+  .st-sticky img { border-radius: 10px; outline: 1px solid var(--line); width: 100%; }
+  .st-sticky p { margin: 10px 0 0; font-size: 13px; color: var(--faint); }
+  .st-left p.pitch { margin: 0; color: var(--muted); font-size: 15.5px; }
+  .blk { margin-top: 26px; }
+  .blk h3 { margin: 0 0 6px; font-size: 15px; font-weight: 620; color: var(--ink-head); }
+  .blk > p { margin: 0 0 12px; font-size: 14px; color: var(--faint); }
+  .prompt { position: relative; border: 1px solid var(--line); border-radius: var(--radius-in); background: var(--card); padding: 14px 70px 14px 14px; font: 13.5px/1.6 var(--mono); color: var(--ink); }
+  .prompt .copy { position: absolute; top: 10px; right: 10px; }
+  .gh { display: flex; gap: 8px; flex-wrap: wrap; }
+  .field-in, .gh input, .gh select {
+    background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px; font-size: 14px; min-width: 0;
   }
-  .pz-pv img { border-radius: 4px; }
-  .pz input, .pz select {
-    font: 13px var(--mono); color: var(--ink); background: var(--paper);
-    border: 1px solid var(--rule); border-radius: 6px; padding: 7px 9px; min-width: 0;
-  }
-  .pz input:focus, .pz select:focus { outline: none; border-color: var(--ink); }
-  .pz-gh input { flex: 1 1 180px; }
-  .pz-status { font: 11px var(--mono); color: var(--ink-3); margin: 8px 0 4px; min-height: 16px; }
-  .fld { display: grid; grid-template-columns: 1fr auto; gap: 3px 12px; padding: 11px 0; border-top: 1px solid var(--rule); }
-  .fld:first-child { border-top: 0; }
-  .fld label { font: 12px var(--mono); color: var(--ink); }
-  .fld .d { grid-column: 1 / -1; font-size: 12.5px; color: var(--ink-3); line-height: 1.4; }
-  .fld input { grid-column: 1 / -1; width: 100%; }
-  .fld .n { font: 11px var(--mono); color: var(--ink-3); align-self: end; font-variant-numeric: tabular-nums; }
-  /* The meter: how much of the measured width this line uses. */
-  .fld .m { grid-column: 1 / -1; height: 2px; background: var(--rule); border-radius: 2px; overflow: hidden; }
-  .fld .m i { display: block; height: 100%; width: 0; background: var(--ink-3); transition: width .12s; }
-  .fld[data-over] .n { color: var(--accent); }
+  .gh input { flex: 1 1 160px; font-family: var(--mono); font-size: 13.5px; }
+  .field-in:focus, .gh input:focus, .gh select:focus { outline: none; border-color: var(--line-hi); }
+  .status { margin: 10px 0 0; font-size: 13px; color: var(--faint); min-height: 20px; }
+  .fields { margin-top: 10px; }
+  .fld { display: grid; grid-template-columns: 1fr auto; gap: 4px 12px; padding: 12px 0; border-top: 1px solid var(--rule); }
+  .fld label { font: 13px var(--mono); color: var(--ink); }
+  .fld .n { font: 12px var(--mono); color: var(--faint); font-variant-numeric: tabular-nums; align-self: end; }
+  .fld .d { grid-column: 1 / -1; font-size: 13px; color: var(--faint); line-height: 1.45; }
+  .fld .field-in { grid-column: 1 / -1; width: 100%; }
+  .fld .m { grid-column: 1 / -1; height: 2px; background: var(--line); border-radius: 2px; overflow: hidden; }
+  .fld .m i { display: block; height: 100%; width: 0; background: var(--faint); transition: width .12s; }
+  .fld[data-over] .n { color: var(--accent-ink); }
   .fld[data-over] .m i { background: var(--accent); }
-  .fld[data-over] input { border-color: var(--accent); }
-  .pz-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; padding-top: 14px; border-top: 1px solid var(--rule); }
-  .pz-actions .cta { margin: 0; }
-  .pz-actions .pz-status { margin: 0; }
+  .fld[data-over] .field-in { border-color: var(--accent); }
+  .acts { display: flex; flex-wrap: wrap; gap: 10px 14px; align-items: center; margin-top: 14px; }
+  .acts .btn { padding: 10px 18px; font-size: 15px; }
+  .acts .status { margin: 0; flex: 1 1 200px; min-height: 0; }
+  .studio:focus { outline: none; }
+  .readme { position: relative; margin-top: 8px; }
+  .readme h3 { margin: 0 0 10px; font: 13px var(--mono); color: var(--faint); font-weight: 400; }
+  .readme pre { margin: 0; border: 1px solid var(--line); border-radius: var(--radius-in); background: var(--card); padding: 16px; overflow-x: auto; font-size: 13px; line-height: 1.65; color: var(--muted); white-space: pre-wrap; word-break: break-word; }
+  .readme .copy { position: absolute; top: 0; right: 0; }
+  .facts { margin-top: 26px; display: grid; gap: 14px; font-size: 14px; color: var(--muted); }
+  .facts dt { font-size: 13px; color: var(--faint); }
+  .facts dd { margin: 2px 0 0; }
+  .facts code { font-size: 13px; color: var(--ink); }
 
-  footer { border-top: 2px solid var(--ink); padding: 24px 0 48px; font: 12px var(--mono); color: var(--ink-3); }
-  footer a { color: var(--ink-2); }
-
+  @media (max-width: 900px) {
+    .demo-grid { grid-template-columns: 1fr; }
+    .term { border-right: 0; border-top: 1px solid var(--line); order: 2; min-height: 380px; }
+    .steps { grid-template-columns: 1fr; gap: 32px; }
+    .foot-grid { grid-template-columns: 1fr 1fr; }
+    /* One column, in the order you use it: what you are making stays pinned
+       at the top, the form is next, the README to paste comes last. */
+    .studio { inset: 0; border-radius: 0; border: 0; }
+    .st-body { display: flex; flex-direction: column; overflow-y: auto; overscroll-behavior: contain; }
+    .st-right { display: contents; }
+    .st-sticky { order: 0; padding: 12px 16px; border-bottom: 1px solid var(--line); }
+    .st-left { order: 1; overflow: visible; border-right: 0; padding: 18px 16px 24px; }
+    .readme { order: 2; margin: 0 16px 40px; }
+    .st-head { padding: 12px 16px; }
+    .st-head h2 { font-size: 21px; }
+    .st-head a.btn-ghost, .st-head kbd { display: none; }
+  }
   @media (max-width: 620px) {
-    .bar { flex-wrap: wrap; }
-    .row > .lbl { width: 100%; }
-    .panel-head, .panel-body { padding-left: 16px; padding-right: 16px; }
+    .tagline { display: none; }
+    .brand { font-size: 16px; white-space: nowrap; }
+    .top .btn-ghost .long { display: none; }
+    #demo-title { display: none; }
+    .demo-bar { white-space: nowrap; }
+    .hero { padding-top: 40px; }
+    .cmd { flex-wrap: wrap; }
+    .cmd small { width: 100%; }
   }
   @media (prefers-reduced-motion: reduce) {
-    * { transition: none !important; }
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { transition: none !important; animation: none !important; }
   }
 </style>
 </head>
 <body>
 
-<header>
-  <div class="wrap bar">
-    <div class="mark">Awesome <b>GitHub Profile.</b></div>
-    <div class="grow"></div>
-    <label class="search">
-      <span aria-hidden="true" style="color:var(--ink-3)">⌕</span>
-      <input id="q" type="search" placeholder="search templates, tags, techniques" aria-label="Search templates">
-      <kbd>/</kbd>
-    </label>
-    <button class="ghost" id="theme" title="Toggle theme">◐ theme</button>
-    <a class="ghost" id="repo" href="https://github.com/beydemirfurkan/awesome-github-profile" style="text-decoration:none">★ repo</a>
-  </div>
-</header>
-
 <div class="wrap">
-  <div class="filters">
-    <div class="row" id="f-cat"><span class="lbl">Category</span></div>
-    <div class="row" id="f-kind"><span class="lbl">Kind</span></div>
-    <div class="row" id="f-diff"><span class="lbl">Level</span></div>
-  </div>
-  <div class="count" id="count"></div>
-  <div class="grid" id="grid"></div>
+  <header class="top">
+    <a class="brand" href="./"><span class="brand-mark" aria-hidden="true"><i></i><i></i></span>awesome-github-profile</a>
+    <span class="tagline">you pick it, your agent fills it</span>
+    <span class="grow"></span>
+    <a class="btn-ghost" href="https://github.com/beydemirfurkan/awesome-github-profile">
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 .2l2.4 4.9 5.4.8-3.9 3.8.9 5.4L8 12.6l-4.8 2.5.9-5.4L.2 5.9l5.4-.8z"/></svg>
+      star<span class="long"> on GitHub</span>
+    </a>
+  </header>
+
+  <section class="hero">
+    <span class="pill">32 templates, now installable by your coding agent</span>
+    <h1>profile READMEs <span>your agent fills in</span></h1>
+    <p class="lede">Pick a design. Paste one line into Claude Code, Cursor or Codex. It writes the words from your GitHub, and a script fits every line to the layout — or refuses it.</p>
+    <a class="btn" href="#collection">browse the templates
+      <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M8 2.5v11M3.5 9 8 13.5 12.5 9"/></svg>
+    </a>
+
+    <figure class="demo" id="demo" aria-label="Demo: an agent fills in the Risograph Poster template">
+      <div class="demo-bar">
+        <span id="demo-title">~/mira — claude code</span>
+        <span class="grow"></span>
+        <span id="demo-state">filling risograph-poster</span>
+        <button type="button" id="replay">replay</button>
+      </div>
+      <div class="demo-grid">
+        <div class="term" id="term" aria-live="off"></div>
+        <div class="stage">
+          <div class="poster" id="poster"><img id="poster-img" src="assets/print-analog/risograph-poster.svg" alt="The Risograph Poster template, as the demo fills it in"></div>
+          <div class="meters" id="meters"></div>
+        </div>
+      </div>
+    </figure>
+    <p class="demo-note">The poster is redrawn by the same fill code your agent runs. Mira is made up; the refusal is not — her full name really is six characters too long for that headline.</p>
+  </section>
+
+  <hr class="divider">
+
+  <section class="section" id="how">
+    <p class="eyebrow">how it works</p>
+    <h2>you choose the design, the agent writes the words</h2>
+    <ol class="steps">
+      <li>
+        <h3>pick a template</h3>
+        <p>Thirty-two designs, from a riso poster to a boarding pass. Each one says what it costs you: a file you commit, plain markdown, or a GitHub Action.</p>
+      </li>
+      <li>
+        <h3>paste one line into your agent</h3>
+        <p>Claude Code, Cursor, Codex — anything that can run a command. It reads your profile and repos and writes copy in the register each line expects.</p>
+      </li>
+      <li>
+        <h3>review the diff, then push</h3>
+        <p>Every line of every SVG knows how many characters it holds, measured in a real browser. Too long is refused, not cropped. Nothing is pushed until you say yes.</p>
+      </li>
+    </ol>
+    <details class="reveal" id="schema-reveal">
+      <summary>
+        <span class="ico" aria-hidden="true"><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="14" height="12" rx="2"/><path d="m5.5 7.5 2 1.5-2 1.5M9.5 11h3"/></svg></span>
+        <span><strong>see what your agent reads</strong><code>schema risograph-poster</code></span>
+        <svg class="chev" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg>
+      </summary>
+      <pre id="schema-out">loading…</pre>
+    </details>
+  </section>
+
+  <section class="section" id="collection">
+    <div class="coll-head">
+      <div>
+        <p class="eyebrow">the collection</p>
+        <h2>find the one that sounds like you</h2>
+      </div>
+      <label class="search">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true" style="color:var(--faint)"><circle cx="7" cy="7" r="4.5"/><path d="m10.5 10.5 3 3"/></svg>
+        <input id="q" type="search" placeholder="search riso, terminal, open to work…" aria-label="Search templates">
+        <kbd>/</kbd>
+      </label>
+    </div>
+    <div class="filters" id="f-cat" role="group" aria-label="Category"></div>
+    <div class="filters" id="f-kind" role="group" aria-label="Kind"></div>
+    <p class="count" id="count"></p>
+    <div class="grid" id="grid"></div>
+  </section>
+
+  <section class="band">
+    <p class="eyebrow">for agents</p>
+    <h2>one line, any agent</h2>
+    <p class="sub">Every template has a prompt you can paste. Or install the skill in Claude Code, or run the CLI yourself — nothing to install either way.</p>
+    <div class="cmds" id="cmds">
+      <div class="cmd"><small>any agent</small><code>Set up a template from https://beydemirfurkan.github.io/awesome-github-profile/llms.txt in my GitHub profile repo.</code><button class="copy" type="button">copy</button></div>
+      <div class="cmd"><small>Claude Code</small><code>/plugin marketplace add beydemirfurkan/awesome-github-profile</code><button class="copy" type="button">copy</button></div>
+      <div class="cmd"><small>by hand</small><code>npx github:beydemirfurkan/awesome-github-profile schema risograph-poster</code><button class="copy" type="button">copy</button></div>
+    </div>
+    <a class="btn" href="#collection">browse the templates
+      <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M8 2.5v11M3.5 9 8 13.5 12.5 9"/></svg>
+    </a>
+  </section>
 </div>
 
 <footer>
-  <div class="wrap">
-    Every template ships a 1200×420 SVG and declares what it costs you.
-    <a href="https://github.com/beydemirfurkan/awesome-github-profile">Source</a> ·
-    <a href="https://github.com/beydemirfurkan/awesome-github-profile/blob/main/CONTRIBUTING.md">Contribute</a> ·
-    MIT
+  <div class="wrap foot-grid">
+    <div>
+      <a class="brand" href="./"><span class="brand-mark" aria-hidden="true"><i></i><i></i></span>awesome-github-profile</a>
+      <span class="tagline">MIT. Every template declares what it costs you.</span>
+    </div>
+    <div>
+      <h4>templates</h4>
+      <a href="#collection">browse</a>
+      <a href="https://github.com/beydemirfurkan/awesome-github-profile#full-template-index">full index</a>
+      <a href="https://github.com/beydemirfurkan/awesome-github-profile/releases">releases</a>
+    </div>
+    <div>
+      <h4>for agents</h4>
+      <a href="llms.txt">llms.txt</a>
+      <a href="https://github.com/beydemirfurkan/awesome-github-profile/blob/main/AGENTS.md">AGENTS.md</a>
+      <a href="https://github.com/beydemirfurkan/awesome-github-profile/tree/main/plugins/profile-readme">Claude Code skill</a>
+    </div>
+    <div>
+      <h4>project</h4>
+      <a href="https://github.com/beydemirfurkan/awesome-github-profile">source</a>
+      <a href="https://github.com/beydemirfurkan/awesome-github-profile/blob/main/CONTRIBUTING.md">contribute a template</a>
+      <a href="https://github.com/beydemirfurkan/awesome-github-profile/issues">report a problem</a>
+    </div>
   </div>
 </footer>
 
 <div class="scrim" id="scrim"></div>
-<aside id="panel" aria-hidden="true" tabindex="-1"></aside>
+<div class="studio" id="studio" role="dialog" aria-modal="true" aria-labelledby="st-title" tabindex="-1" hidden></div>
 
 <script type="module">
-// The same slot code the CLI runs, so the gallery and an agent can never
-// disagree about what fits.
+// The same slot code the CLI runs, so the gallery, the demo and an agent can
+// never disagree about what fits.
 import { collectFields, skeletonOf, assetTarget, fillSvg, fillText, charLength, applyCase } from './scripts/fill-core.mjs'
 import { zip } from './scripts/zip.mjs'
 
@@ -337,195 +491,36 @@ const el = (t, a = {}, ...kids) => {
   for (const k of kids) n.append(k)
   return n
 }
-const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]))
+const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]))
+const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms))
 
 let DATA = null
-const state = { q: '', cat: null, kind: null, diff: null }
+const state = { q: '', cat: null, kind: null }
 
-// ------------------------------------------------------------------- theme
-const theme = $('#theme')
-const stored = (() => { try { return localStorage.getItem('agp-theme') } catch { return null } })()
-if (stored) document.documentElement.dataset.theme = stored
-theme.onclick = () => {
-  const now = document.documentElement.dataset.theme
-  const next = now === 'dark' ? 'light' : now === 'light' ? 'dark'
-    : (matchMedia('(prefers-color-scheme: dark)').matches ? 'light' : 'dark')
-  document.documentElement.dataset.theme = next
-  try { localStorage.setItem('agp-theme', next) } catch {}
-}
-
-// ----------------------------------------------------------------- filters
-function chips(host, items, key) {
-  host.append(...items.map(([value, label]) => {
-    const b = el('button', { className: 'chip' + (key === 'kind' ? ' k' : ''), type: 'button', textContent: label })
-    b.setAttribute('aria-pressed', 'false')
-    b.onclick = () => { state[key] = state[key] === value ? null : value; render() }
-    b.dataset.value = value
-    return b
-  }))
-}
-
-function syncChips() {
-  for (const b of document.querySelectorAll('.chip')) {
-    const key = b.parentElement.id.slice(2)
-    const k = key === 'cat' ? 'cat' : key === 'kind' ? 'kind' : 'diff'
-    b.setAttribute('aria-pressed', String(state[k] === b.dataset.value))
+// ------------------------------------------------------------------ copying
+function wireCopy(btn, text) {
+  btn.onclick = async () => {
+    const value = typeof text === 'function' ? text() : text
+    try { await navigator.clipboard.writeText(value) } catch {
+      // Clipboard API needs a secure context; fall back to a selection.
+      const t = el('textarea', { value })
+      document.body.append(t); t.select(); document.execCommand('copy'); t.remove()
+    }
+    btn.textContent = 'copied'
+    btn.dataset.done = '1'
+    setTimeout(() => { btn.textContent = 'copy'; delete btn.dataset.done }, 1400)
   }
 }
+for (const cmd of document.querySelectorAll('#cmds .cmd')) wireCopy(cmd.querySelector('.copy'), cmd.querySelector('code').textContent)
 
-// -------------------------------------------------------------------- grid
-function matches(t) {
-  if (state.cat && t.category !== state.cat) return false
-  if (state.kind && t.kind !== state.kind) return false
-  if (state.diff && t.difficulty !== state.diff) return false
-  if (!state.q) return true
-  const hay = [t.name, t.blurb, t.pitch, t.categoryTitle, t.kind, t.difficulty, ...(t.tags || [])].join(' ').toLowerCase()
-  return state.q.toLowerCase().split(/\s+/).every((w) => hay.includes(w))
-}
-
-function card(t) {
-  const c = el('button', { className: 'card', type: 'button' })
-  c.innerHTML = `
-    <div class="shot"><img src="${esc(t.asset)}" alt="${esc(t.name)}" loading="lazy" decoding="async"></div>
-    <div class="meta">
-      <div class="tagline">
-        <span class="kind" data-k="${esc(t.kind)}">${esc(t.kind)}</span>
-        <span class="dot">${esc(t.categoryTitle)} · ${esc(t.difficulty)}</span>
-      </div>
-      <h3>${esc(t.name)}</h3>
-      <p>${esc(t.blurb)}</p>
-    </div>`
-  c.onclick = () => open(t.slug)
-  return c
-}
-
-function render() {
-  syncChips()
-  const list = DATA.templates.filter(matches)
-  const grid = $('#grid')
-  grid.replaceChildren(...list.map(card))
-  if (!list.length) grid.append(el('div', { className: 'empty', textContent: 'nothing matches that' }))
-  $('#count').textContent =
-    `${list.length} of ${DATA.templates.length} templates` +
-    (state.cat || state.kind || state.diff || state.q ? ' · filtered' : ` · ${DATA.categories.length} categories`)
-}
-
-// ------------------------------------------------------------------- panel
-const panel = $('#panel'), scrim = $('#scrim')
-let lastFocus = null
-
-function close() {
-  panel.removeAttribute('data-open')
-  delete panel.dataset.slug
-  scrim.removeAttribute('data-open')
-  panel.setAttribute('aria-hidden', 'true')
-  if (location.hash) history.replaceState(null, '', location.pathname + location.search)
-  lastFocus?.focus()
-}
-
-function open(slug) {
-  const t = DATA.templates.find((x) => x.slug === slug)
-  if (!t) return
-  lastFocus = document.activeElement
-  const services = t.services.length
-    ? t.services.map((s) => `<code>${esc(s.host)}</code>${s.optional ? ' <span class="dot">optional</span>' : ''}`).join(', ')
-    : 'none'
-  const rows = t.placeholders.map((p) => `
-    <tr><td><code>{{${esc(p.token)}}}</code></td>
-    <td>${esc({ markdown: 'in the block', setup: 'in the workflow', asset: 'inside the SVG' }[p.where] || p.where)}</td>
-    <td>${esc(p.description)}</td>
-    <td>${p.fits ? esc(p.fits) : '—'}</td></tr>`).join('')
-  const credits = t.credits.length
-    ? t.credits.map((c) => `<a href="${esc(c.url)}">${esc(c.name)}</a> — ${esc(c.author)}, ${esc(c.license)}`).join('<br>')
-    : 'Self-hosted. No third-party services.'
-  const repo = 'https://github.com/beydemirfurkan/awesome-github-profile/tree/main/' + t.href
-
-  panel.innerHTML = `
-    <div class="panel-head">
-      <div style="flex:1">
-        <div class="tagline">
-          <span class="kind" data-k="${esc(t.kind)}">${esc(t.kind)}</span>
-          <span class="dot">${esc(t.categoryTitle)} · ${esc(t.difficulty)}</span>
-        </div>
-        <h2>${esc(t.name)}</h2>
-      </div>
-      <button class="ghost" id="x" type="button">esc ✕</button>
-    </div>
-    <div class="panel-body">
-      <img id="pv" src="${esc(t.asset)}" alt="${esc(t.name)}" style="border:1px solid var(--rule);border-radius:8px;margin:18px 0 0">
-      <p style="margin-top:16px">${esc(t.pitch)}</p>
-      <div class="facts">
-        <span class="fact">${esc(DATA.kinds[t.kind] || t.kind)}</span>
-        ${t.picture ? '<span class="fact">light/dark via &lt;picture&gt;</span>' : ''}
-        ${(t.tags || []).map((x) => `<span class="fact">${esc(x)}</span>`).join('')}
-      </div>
-
-      <h4>Let an agent do it</h4>
-      <p>Paste into Claude Code, Cursor or Codex. It reads your GitHub, writes the copy, fits it to the design and asks before it pushes.</p>
-      <div class="copywrap">
-        <button class="copy" id="cp-agent" type="button">copy</button>
-        <pre id="agent" style="white-space:pre-wrap;padding-right:64px">${esc(t.agentPrompt)}</pre>
-      </div>
-
-      <h4>Or fill it in here</h4>
-      <details class="pz" id="pz">
-        <summary>Personalise ${esc(t.name)} <span class="dot">${t.kind === 'svg' ? 'live preview · .zip' : '.zip'}</span></summary>
-        <div class="pz-body" id="pz-body"></div>
-      </details>
-
-      <h4>Paste this yourself</h4>
-      <div class="copywrap">
-        <button class="copy" id="cp" type="button">copy</button>
-        <pre id="sample">${esc(t.sample)}</pre>
-      </div>
-
-      <h4>Placeholders</h4>
-      <table><thead><tr><th>Token</th><th>Replace it</th><th>Description</th><th>Fits</th></tr></thead><tbody>${rows}</tbody></table>
-
-      <h4>External services</h4>
-      <p>${services}</p>
-
-      <h4>Credits</h4>
-      <p>${credits}</p>
-
-      <a class="cta" href="${esc(repo)}">Full instructions on GitHub →</a>
-    </div>`
-
-  $('#x').onclick = close
-  wireCopy($('#cp'), $('#sample'), () => $('#sample').textContent)
-  $('#pz').addEventListener('toggle', (e) => { if (e.target.open && !e.target.dataset.ready) personalise(t) })
-  wireCopy($('#cp-agent'), $('#agent'), t.agentPrompt)
-
-  panel.dataset.open = '1'
-  panel.dataset.slug = t.slug
-  scrim.dataset.open = '1'
-  panel.setAttribute('aria-hidden', 'false')
-  panel.scrollTop = 0
-  panel.focus()
-  // pushState rather than replaceState, so Back steps out of the panel
-  // instead of leaving the gallery. Guarded because open() is also called
-  // *from* the hash listener, and that path must not push again.
-  if (location.hash !== '#' + t.slug) history.pushState(null, '', '#' + t.slug)
-}
-
-// ------------------------------------------------------------- personalise
-// Values are remembered across templates, so trying a second design does
-// not mean typing your name again. Nothing leaves the browser except the
-// GitHub lookup the reader asks for.
-const STORE = 'agp-values'
-const saved = (() => { try { return JSON.parse(localStorage.getItem(STORE)) || {} } catch { return {} } })()
-const persist = () => { try { localStorage.setItem(STORE, JSON.stringify(saved)) } catch {} }
-const LOCALES = [['en-US', 'English'], ['tr', 'Türkçe'], ['de', 'Deutsch'], ['fr', 'Français'], ['es', 'Español'], ['pt', 'Português'], ['nl', 'Nederlands'], ['az', 'Azərbaycan']]
-const ORD = ['one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine']
-let previewUrl = null
-
-/** The files a template writes, and the fields they need. Fetched once per template. */
+// --------------------------------------------------------- sources & fields
 async function sourcesOf(t) {
   if (t._src) return t._src
   const files = [{ path: 'README.md', text: t.sample }]
   if (t.kind === 'svg') {
     const r = await fetch(t.asset)
-    if (!r.ok) throw new Error(`could not load ${t.asset}`)
+    if (!r.ok) throw new Error(`Could not load ${t.asset}. Reload the page to try again.`)
     files.push({ path: assetTarget(t.sample), svg: await r.text() })
   }
   if (t.kind === 'action') {
@@ -536,12 +531,188 @@ async function sourcesOf(t) {
   return (t._src = { files, fields, skeleton: skeletonOf(fields) })
 }
 
-/** What a GitHub account can tell us, keyed by the tokens templates use. */
+// --------------------------------------------------------------------- demo
+// A scripted agent session played against the real template and the real
+// fill code. The overflow is genuine: "Mira Kayalıoğlu" is 15 characters and
+// the measured headline holds 9, so fill refuses it and the agent shortens.
+const DEMO_SLUG = 'risograph-poster'
+const DEMO_LONG = {
+  name: 'Mira Kayalıoğlu',
+  tagline: 'Type designer · Istanbul',
+  body_line_one: 'Letterforms for interfaces that are read at speed.',
+  body_line_two: 'Variable fonts, signage, and the occasional poster.',
+  edition_note: 'EDITION OF 1 · MIRA.STUDIO',
+}
+const DEMO_SHORT = { ...DEMO_LONG, name: 'Mira Kaya' }
+const DEMO_SCRIPT = [
+  { c: 'you', type: true, html: '<b>›</b> set up the risograph poster in my GitHub profile' },
+  { c: 'run', text: 'gh api user', wait: 700 },
+  { c: 'out', text: 'Mira Kayalıoğlu, type designer, Istanbul' },
+  { c: 'run', text: 'npx github:…/awesome-github-profile schema risograph-poster', wait: 900 },
+  { c: 'out', text: '5 lines on the poster, the headline holds 9 chars' },
+  { c: 'run', text: 'writing the copy', wait: 700 },
+  { c: 'kv', k: 'name', v: DEMO_LONG.name, show: DEMO_LONG },
+  { c: 'kv', k: 'tagline', v: DEMO_LONG.tagline },
+  { c: 'kv', k: 'body_line_one', v: 'Letterforms for interfaces…' },
+  { c: 'run', text: 'fill risograph-poster --data mira.json', wait: 1100 },
+  { c: 'bad', text: '✗ refused: name is 15 chars, the layout holds 9' },
+  { c: 'run', text: 'shortening — the full name stays in the README', wait: 1300 },
+  { c: 'kv', k: 'name', v: DEMO_SHORT.name, show: DEMO_SHORT },
+  { c: 'run', text: 'fill risograph-poster --data mira.json', wait: 900 },
+  { c: 'good', text: '✓ README.md' },
+  { c: 'good', text: '✓ assets/risograph-poster.svg' },
+  { c: 'ask', text: 'push to mira/mira? (y/n)', wait: 700 },
+]
+
+const demo = { svg: null, fields: [], run: 0, url: null }
+
+function drawPoster(values) {
+  const { svg, errors } = fillSvg(demo.svg, values, { keepMissing: true, drawOverflow: true })
+  if (demo.url) URL.revokeObjectURL(demo.url)
+  demo.url = URL.createObjectURL(new Blob([svg], { type: 'image/svg+xml' }))
+  $('#poster-img').src = demo.url
+  $('#poster').toggleAttribute('data-over', errors.length > 0)
+  for (const m of document.querySelectorAll('#meters .meter')) {
+    const f = demo.fields.find((x) => x.token === m.dataset.token)
+    const len = values[f.token] === undefined ? charLength(f.sample) : charLength(values[f.token])
+    m.querySelector('b').textContent = `${len} / ${f.maxChars}`
+    m.querySelector('i').style.width = `${Math.min(100, (len / f.maxChars) * 100)}%`
+    m.toggleAttribute('data-over', len > f.maxChars)
+  }
+}
+
+function termLine(step) {
+  const n = el('div', { className: `ln ${step.c}` })
+  if (step.html) n.innerHTML = step.html
+  else if (step.c === 'kv') n.innerHTML = `<i>${esc(step.k)}</i>${esc(step.v)}`
+  else n.textContent = step.text
+  return n
+}
+
+async function playDemo() {
+  const run = ++demo.run
+  const term = $('#term')
+  term.replaceChildren()
+  drawPoster({})
+  $('#demo-state').textContent = 'filling risograph-poster'
+  const live = () => run === demo.run
+  // Every line is laid out up front and only revealed, so the frame never
+  // changes height while it plays — or when it replays.
+  const lines = DEMO_SCRIPT.map(termLine)
+  term.append(...lines)
+  for (const [i, step] of DEMO_SCRIPT.entries()) {
+    if (!live()) return
+    const n = lines[i]
+    if (step.type && !reduced) {
+      const full = n.innerHTML
+      const text = n.textContent
+      n.textContent = ''
+      n.dataset.on = '1'
+      for (let i = 1; i <= text.length; i++) {
+        if (!live()) return
+        n.textContent = text.slice(0, i)
+        await sleep(i < 2 ? 300 : 28)
+      }
+      n.innerHTML = full
+    } else {
+      await sleep(reduced ? 0 : step.wait ?? 240)
+      n.dataset.on = '1'
+    }
+    if (step.show) drawPoster(step.show)
+  }
+  if (live()) $('#demo-state').textContent = 'waiting for you'
+}
+
+async function bootDemo(t) {
+  const { files, fields } = await sourcesOf(t)
+  demo.svg = files.find((f) => f.svg).svg
+  demo.fields = fields.filter((f) => f.maxChars !== null && Object.hasOwn(DEMO_LONG, f.token))
+  $('#meters').innerHTML = demo.fields.map((f) => `
+    <div class="meter" data-token="${esc(f.token)}"><span>${esc(f.token)}</span><b></b><s><i></i></s></div>`).join('')
+  $('#replay').onclick = playDemo
+  // Play when the demo is on screen, once; the button replays it.
+  const io = new IntersectionObserver((entries) => {
+    if (entries.some((e) => e.isIntersecting)) { io.disconnect(); playDemo() }
+  }, { threshold: 0.35 })
+  io.observe($('#demo'))
+
+  // The schema reveal shows the real output for the same template.
+  const out = fields.slice(0, 4).map((f) => ({ token: f.token, description: f.description, in: f.in, maxChars: f.maxChars, case: f.case, sample: f.sample }))
+  const json = JSON.stringify({ slug: t.slug, kind: t.kind, fields: out }, null, 2)
+  $('#schema-out').innerHTML = esc(json)
+    .replace(/(&quot;[a-zA-Z_]+&quot;)(:)/g, '<span class="k">$1</span>$2')
+    .replace(/: (&quot;.*?&quot;)/g, ': <span class="s">$1</span>')
+    .replace(/: (\d+|null)/g, ': <span class="n">$1</span>')
+    + `\n  <span class="k">…</span> ${fields.length - out.length} more fields, then "skeleton" and "rules"`
+}
+
+// --------------------------------------------------------------- collection
+function chips(host, items, key) {
+  host.append(...items.map(([value, label]) => {
+    const b = el('button', { className: 'chip', type: 'button', textContent: label })
+    b.setAttribute('aria-pressed', 'false')
+    b.dataset.value = value
+    b.dataset.key = key
+    b.onclick = () => { state[key] = state[key] === value ? null : value; render() }
+    return b
+  }))
+}
+
+function matches(t) {
+  if (state.cat && t.category !== state.cat) return false
+  if (state.kind && t.kind !== state.kind) return false
+  if (!state.q) return true
+  const hay = [t.name, t.blurb, t.pitch, t.categoryTitle, t.kind, t.difficulty, ...(t.tags || [])].join(' ').toLowerCase()
+  return state.q.toLowerCase().split(/\s+/).every((w) => hay.includes(w))
+}
+
+function card(t) {
+  const c = el('button', { className: 'card', type: 'button' })
+  c.innerHTML = `
+    <div class="shot"><img src="${esc(t.asset)}" alt="" loading="lazy" decoding="async"></div>
+    <div class="body">
+      <h3>${esc(t.name)}</h3>
+      <p>${esc(t.blurb)}</p>
+      <div class="foot"><span class="kind" data-k="${esc(t.kind)}">${esc(t.kind)}</span><span>${esc(t.categoryTitle)}</span></div>
+    </div>`
+  c.setAttribute('aria-label', `${t.name}: ${t.blurb}`)
+  c.onclick = () => open(t.slug)
+  return c
+}
+
+function render() {
+  for (const b of document.querySelectorAll('.chip')) b.setAttribute('aria-pressed', String(state[b.dataset.key] === b.dataset.value))
+  const list = DATA.templates.filter(matches)
+  $('#grid').replaceChildren(...list.map(card))
+  if (!list.length) $('#grid').append(el('div', { className: 'empty', textContent: 'No template matches that. Clear a filter or try a shorter search.' }))
+  const filtered = state.cat || state.kind || state.q
+  $('#count').textContent = filtered ? `${list.length} of ${DATA.templates.length} templates` : `${DATA.templates.length} templates in ${DATA.categories.length} categories`
+}
+
+// ------------------------------------------------------------------- studio
+// Values are remembered across templates, so trying a second design does not
+// mean typing your name again. Nothing leaves the browser except the GitHub
+// lookup the reader asks for.
+const STORE = 'agp-values'
+const saved = (() => { try { return JSON.parse(localStorage.getItem(STORE)) || {} } catch { return {} } })()
+const persist = () => { try { localStorage.setItem(STORE, JSON.stringify(saved)) } catch {} }
+const LOCALES = [['en-US', 'English'], ['tr', 'Türkçe'], ['de', 'Deutsch'], ['fr', 'Français'], ['es', 'Español'], ['pt', 'Português'], ['nl', 'Nederlands'], ['az', 'Azərbaycan']]
+const ORD = ['one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine']
+const KIND_NOTE = {
+  svg: 'One SVG you commit to your profile repo. No service to go down.',
+  markdown: 'Plain markdown. No image files at all.',
+  action: 'A GitHub Action draws the image in your repo on a schedule.',
+  technique: 'A pattern you use inside another template.',
+}
+const studio = $('#studio'), scrim = $('#scrim')
+let lastFocus = null
+let previewUrl = null
+
 async function fromGitHub(login) {
   const api = 'https://api.github.com/users/' + encodeURIComponent(login)
   const u = await fetch(api)
-  if (u.status === 404) throw new Error(`no GitHub user "${login}"`)
-  if (!u.ok) throw new Error(u.status === 403 ? 'GitHub rate limit hit — try again in a few minutes' : `GitHub answered ${u.status}`)
+  if (u.status === 404) throw new Error(`GitHub has no user "${login}". Check the spelling.`)
+  if (!u.ok) throw new Error(u.status === 403 ? 'GitHub is rate-limiting this browser. Try again in a few minutes, or fill the fields in by hand.' : `GitHub answered ${u.status}. Try again, or fill the fields in by hand.`)
   const user = await u.json()
   const repos = await fetch(api + '/repos?per_page=100&type=owner').then((r) => (r.ok ? r.json() : []))
   const top = repos
@@ -558,59 +729,139 @@ async function fromGitHub(login) {
   top.slice(0, ORD.length).forEach((r, i) => {
     for (const p of ['project', 'repo', 'case', 'track']) {
       const k = `${p}_${ORD[i]}`
-      Object.assign(found, {
-        [`${k}_name`]: r.name, [`${k}_desc`]: r.description || '',
-        [`${k}_url`]: r.html_url, [`${k}_stars`]: String(r.stargazers_count),
-      })
+      Object.assign(found, { [`${k}_name`]: r.name, [`${k}_desc`]: r.description || '', [`${k}_url`]: r.html_url, [`${k}_stars`]: String(r.stargazers_count) })
     }
   })
   return found
 }
 
+function close() {
+  studio.removeAttribute('data-open')
+  scrim.removeAttribute('data-open')
+  delete studio.dataset.slug
+  document.body.style.overflow = ''
+  setTimeout(() => { if (!studio.dataset.open) studio.hidden = true }, 220)
+  if (location.hash) history.replaceState(null, '', location.pathname + location.search)
+  lastFocus?.focus()
+}
+
+async function open(slug) {
+  const t = DATA.templates.find((x) => x.slug === slug)
+  if (!t) return
+  if (!studio.dataset.open) lastFocus = document.activeElement
+  const services = t.services.length
+    ? t.services.map((s) => `<code>${esc(s.host)}</code>${s.optional ? ' (optional)' : ''}`).join(', ')
+    : 'None. Nothing outside your repo.'
+  const credits = t.credits.length
+    ? t.credits.map((c) => `<a href="${esc(c.url)}">${esc(c.name)}</a> by ${esc(c.author)}, ${esc(c.license)}`).join('<br>')
+    : 'Original to this collection. CC0.'
+  const docs = 'https://github.com/beydemirfurkan/awesome-github-profile/tree/main/' + t.href
+
+  studio.hidden = false
+  studio.dataset.slug = t.slug
+  studio.innerHTML = `
+    <header class="st-head">
+      <div>
+        <h2 id="st-title">${esc(t.name)}</h2>
+        <div class="meta"><span class="kind" data-k="${esc(t.kind)}">${esc(t.kind)}</span><span>${esc(t.categoryTitle)}, ${esc(t.difficulty.toLowerCase())}</span></div>
+      </div>
+      <span class="grow"></span>
+      <a class="btn-ghost" href="${esc(docs)}">full instructions</a>
+      <button class="btn-ghost" id="x" type="button" aria-label="Close">close <kbd style="font-size:12px;color:var(--faint)">esc</kbd></button>
+    </header>
+    <div class="st-body">
+      <section class="st-left">
+        <p class="pitch">${esc(t.pitch)}</p>
+
+        <div class="blk">
+          <h3>with your agent</h3>
+          <p>Paste this into Claude Code, Cursor or Codex. It asks before it creates, overwrites or pushes anything.</p>
+          <div class="prompt"><button class="copy" id="cp-agent" type="button">copy</button>${esc(t.agentPrompt)}</div>
+        </div>
+
+        <div class="blk">
+          <h3>or fill it in here</h3>
+          <p>Pull your details from GitHub, edit any line, download the files. Each line shows how much of its space it uses.</p>
+          <div class="gh">
+            <input id="pz-login" placeholder="your GitHub username" autocomplete="off" spellcheck="false" value="${esc(saved.username || '')}" aria-label="GitHub username">
+            <button class="btn-ghost" id="pz-pull" type="button">fill from GitHub</button>
+            <select id="pz-locale" aria-label="Language for capital letters"></select>
+          </div>
+          <p class="status" id="pz-msg"></p>
+          <div class="fields" id="pz-fields"><p class="status">loading the template…</p></div>
+        </div>
+
+        <dl class="facts">
+          <div><dt>what it costs you</dt><dd>${esc(KIND_NOTE[t.kind] || DATA.kinds[t.kind])}</dd></div>
+          <div><dt>external services</dt><dd>${services}</dd></div>
+          <div><dt>credits</dt><dd>${credits}</dd></div>
+        </dl>
+      </section>
+
+      <section class="st-right">
+        <div class="st-sticky">
+          <img id="pv" src="${esc(t.asset)}" alt="Preview of ${esc(t.name)}">
+          ${t.kind === 'svg' ? '' : `<p>${t.kind === 'action' ? 'An Action draws this from your contributions after its first run.' : 'This is the gallery card. What lands on your profile is the README below.'}</p>`}
+          <div class="acts">
+            <button class="btn" id="pz-zip" type="button">download the files</button>
+            <button class="btn-ghost" id="pz-reset" type="button">start over</button>
+            <p class="status" id="pz-sum"></p>
+          </div>
+        </div>
+        <div class="readme">
+          <h3>README.md</h3>
+          <button class="copy" id="cp" type="button">copy</button>
+          <pre id="sample">${esc(t.sample)}</pre>
+        </div>
+      </section>
+    </div>`
+
+  $('#x').onclick = close
+  wireCopy($('#cp-agent'), t.agentPrompt)
+  wireCopy($('#cp'), () => $('#sample').textContent)
+
+  requestAnimationFrame(() => {
+    studio.dataset.open = '1'
+    scrim.dataset.open = '1'
+  })
+  document.body.style.overflow = 'hidden'
+  studio.focus()
+  // pushState rather than replaceState, so Back closes the studio instead of
+  // leaving the gallery. open() is also called from the hash listener, and
+  // that path must not push again.
+  if (location.hash !== '#' + t.slug) history.pushState(null, '', '#' + t.slug)
+
+  personalise(t)
+}
+
 async function personalise(t) {
-  const body = $('#pz-body')
-  $('#pz').dataset.ready = '1'
-  body.innerHTML = '<p class="pz-status">loading…</p>'
+  const host = $('#pz-fields')
   let src
-  try { src = await sourcesOf(t) } catch (e) { body.innerHTML = `<p class="pz-status">${esc(e.message)}</p>`; return }
+  try { src = await sourcesOf(t) } catch (e) { host.innerHTML = `<p class="status">${esc(e.message)}</p>`; return }
+  if (studio.dataset.slug !== t.slug) return
   const { files, fields, skeleton } = src
   const values = { ...skeleton }
   for (const f of fields) if (typeof saved[f.token] === 'string') values[f.token] = saved[f.token]
   const guess = LOCALES.find(([v]) => v !== 'en-US' && (navigator.language || '').toLowerCase().startsWith(v))?.[0]
   let locale = saved.$locale || guess || 'en-US'
 
-  panel.style.setProperty('--head', `${$('.panel-head').offsetHeight}px`)
-  body.innerHTML = `
-    ${t.kind === 'svg' ? `<div class="pz-pv"><img id="pv2" alt="Live preview of ${esc(t.name)}"></div>` : ''}
-    <div class="pz-gh">
-      <input id="pz-login" placeholder="your GitHub username" autocomplete="off" spellcheck="false" value="${esc(saved.username || '')}" aria-label="GitHub username">
-      <button class="ghost" id="pz-pull" type="button">pull from GitHub</button>
-      <select id="pz-locale" aria-label="Language for upper-casing">
-        ${LOCALES.map(([v, l]) => `<option value="${v}"${v === locale ? ' selected' : ''}>${l}</option>`).join('')}
-      </select>
-    </div>
-    <p class="pz-status" id="pz-msg">Fills your name, links and top repos. Each line shows how much of its space it uses.</p>
-    <div id="pz-fields">${fields.map((f) => `
-      <div class="fld" data-token="${esc(f.token)}">
-        <label for="f-${esc(f.token)}">${esc(f.token)}</label>
-        <span class="n"></span>
-        ${f.description ? `<span class="d">${esc(f.description)}</span>` : ''}
-        <input id="f-${esc(f.token)}" value="${esc(values[f.token] ?? '')}" spellcheck="false" autocomplete="off">
-        ${f.maxChars ? '<span class="m"><i></i></span>' : ''}
-      </div>`).join('')}
-    </div>
-    <div class="pz-actions">
-      <button class="cta" id="pz-zip" type="button">download .zip</button>
-      <button class="ghost" id="pz-reset" type="button">reset to sample</button>
-      <span class="pz-status" id="pz-sum"></span>
-    </div>`
+  $('#pz-locale').innerHTML = LOCALES.map(([v, l]) => `<option value="${v}"${v === locale ? ' selected' : ''}>${l}</option>`).join('')
+  $('#pz-msg').textContent = saved.username ? '' : 'Fills your name, links and top repos.'
+  host.innerHTML = fields.map((f) => `
+    <div class="fld" data-token="${esc(f.token)}">
+      <label for="f-${esc(f.token)}">${esc(f.token)}</label>
+      <span class="n"></span>
+      ${f.description ? `<span class="d">${esc(f.description)}</span>` : ''}
+      <input class="field-in" id="f-${esc(f.token)}" value="${esc(values[f.token] ?? '')}" spellcheck="false" autocomplete="off">
+      ${f.maxChars ? '<span class="m"><i></i></span>' : ''}
+    </div>`).join('')
 
   const byToken = new Map(fields.map((f) => [f.token, f]))
   const svgFile = files.find((f) => f.svg)
 
   const update = () => {
     let over = 0
-    for (const row of body.querySelectorAll('.fld')) {
+    for (const row of host.querySelectorAll('.fld')) {
       const f = byToken.get(row.dataset.token)
       const len = charLength(applyCase(values[f.token] ?? '', f.case === 'upper' || f.case === 'lower' ? f.case : null, locale))
       const isOver = f.maxChars !== null && len > f.maxChars
@@ -620,55 +871,51 @@ async function personalise(t) {
       const bar = row.querySelector('.m i')
       if (bar) bar.style.width = `${Math.min(100, (len / f.maxChars) * 100)}%`
     }
-    // README and the preview both redraw from the same values the zip uses.
     $('#sample').textContent = fillText(t.sample, values, { keepMissing: true }).text
     if (svgFile) {
+      // Too-long values are still drawn, so you see the collision rather than
+      // read about it; the download stays off until everything fits.
       const { svg } = fillSvg(svgFile.svg, values, { keepMissing: true, locale, drawOverflow: true })
       if (previewUrl) URL.revokeObjectURL(previewUrl)
       previewUrl = URL.createObjectURL(new Blob([svg], { type: 'image/svg+xml' }))
       $('#pv').src = previewUrl
-      $('#pv2').src = previewUrl
     }
     $('#pz-zip').disabled = over > 0
-    $('#pz-sum').textContent = over ? `${over} line${over > 1 ? 's' : ''} too long for the design` : 'ready'
+    $('#pz-sum').textContent = over ? `${over} line${over > 1 ? 's are' : ' is'} too long for the design. Shorten the red ${over > 1 ? 'ones' : 'one'} to download.` : 'Every line fits.'
   }
 
   let frame = 0
   const schedule = () => { cancelAnimationFrame(frame); frame = requestAnimationFrame(update) }
-  body.querySelector('#pz-fields').addEventListener('input', (e) => {
+  host.addEventListener('input', (e) => {
     const token = e.target.closest('.fld')?.dataset.token
     if (!token) return
-    values[token] = e.target.value
-    saved[token] = e.target.value
+    values[token] = saved[token] = e.target.value
     persist()
     schedule()
   })
   $('#pz-locale').onchange = (e) => { locale = saved.$locale = e.target.value; persist(); schedule() }
 
-  const apply = (found) => {
-    let n = 0
-    for (const f of fields) {
-      const v = found[f.token]
-      if (typeof v !== 'string' || !v.trim()) continue
-      values[f.token] = saved[f.token] = v.trim().replace(/\s+/g, ' ')
-      body.querySelector(`#f-${CSS.escape(f.token)}`).value = values[f.token]
-      n++
-    }
-    persist()
-    update()
-    return n
-  }
   const pull = async () => {
     const login = $('#pz-login').value.trim().replace(/^@/, '')
     if (!login) return $('#pz-login').focus()
-    const msg = $('#pz-msg')
-    msg.textContent = `asking GitHub about @${login}…`
     saved.username = login
     persist()
+    const msg = $('#pz-msg')
+    msg.textContent = `Reading @${login} from GitHub…`
     try {
-      const n = apply(await fromGitHub(login))
-      const over = body.querySelectorAll('.fld[data-over]').length
-      msg.textContent = `filled ${n} field${n === 1 ? '' : 's'} from @${login}` + (over ? ` · shorten the ${over} marked in red` : '') + ' · the rest is yours to write'
+      const found = await fromGitHub(login)
+      let n = 0
+      for (const f of fields) {
+        const v = found[f.token]
+        if (typeof v !== 'string' || !v.trim()) continue
+        values[f.token] = saved[f.token] = v.trim().replace(/\s+/g, ' ')
+        $(`#f-${CSS.escape(f.token)}`).value = values[f.token]
+        n++
+      }
+      persist()
+      update()
+      const over = host.querySelectorAll('.fld[data-over]').length
+      msg.textContent = `Filled ${n} field${n === 1 ? '' : 's'} from @${login}.` + (over ? ` Shorten the ${over} in red.` : '') + ' The rest are yours to write.'
     } catch (e) {
       msg.textContent = e.message
     }
@@ -680,7 +927,7 @@ async function personalise(t) {
     for (const f of fields) {
       values[f.token] = skeleton[f.token]
       delete saved[f.token]
-      body.querySelector(`#f-${CSS.escape(f.token)}`).value = skeleton[f.token]
+      $(`#f-${CSS.escape(f.token)}`).value = skeleton[f.token]
     }
     persist()
     update()
@@ -702,44 +949,24 @@ async function personalise(t) {
     a.click()
     setTimeout(() => { URL.revokeObjectURL(a.href); a.remove() }, 60000)
     const login = values.username || saved.username
-    $('#pz-sum').textContent = `unzip into your ${login ? login + '/' + login : '<username>/<username>'} repo and push`
+    $('#pz-sum').textContent = `Downloaded. Unzip it into your ${login ? `${login}/${login}` : '<username>/<username>'} repo and push.`
   }
 
   update()
 }
 
-function wireCopy(btn, pre, text) {
-  btn.onclick = async () => {
-    try {
-      await navigator.clipboard.writeText(typeof text === 'function' ? text() : text)
-    } catch {
-      // Clipboard API needs a secure context; select the block so ctrl+C works.
-      const r = document.createRange()
-      r.selectNodeContents(pre)
-      getSelection().removeAllRanges()
-      getSelection().addRange(r)
-    }
-    btn.textContent = 'copied'
-    btn.dataset.done = '1'
-    setTimeout(() => { btn.textContent = 'copy'; delete btn.dataset.done }, 1400)
-  }
-}
-
 scrim.onclick = close
 
-// A hash link is shareable, which means it has to work in three cases, not
-// one: a cold load, a link followed while the page is already open (the
-// document never re-boots, only the hash changes), and Back/Forward between
-// templates. Reading the hash once at boot only covered the first.
+// A hash link is shareable, so it has to work on a cold load, when followed
+// while the page is already open, and across Back/Forward.
 addEventListener('hashchange', () => {
   const slug = location.hash.slice(1)
-  if (!slug) { if (panel.dataset.open) close(); return }
-  if (slug !== panel.dataset.slug) open(slug)
+  if (!DATA || !DATA.templates.some((t) => t.slug === slug)) { if (studio.dataset.open) close(); return }
+  if (slug !== studio.dataset.slug) open(slug)
 })
-
 addEventListener('keydown', (e) => {
-  if (e.key === 'Escape' && panel.dataset.open) close()
-  if (e.key === '/' && document.activeElement !== $('#q')) { e.preventDefault(); $('#q').focus() }
+  if (e.key === 'Escape' && studio.dataset.open) close()
+  if (e.key === '/' && !studio.dataset.open && !/INPUT|SELECT|TEXTAREA/.test(document.activeElement?.tagName)) { e.preventDefault(); $('#q').focus() }
 })
 $('#q').oninput = (e) => { state.q = e.target.value.trim(); render() }
 
@@ -749,13 +976,14 @@ fetch('docs/templates.json')
   .then((d) => {
     DATA = d
     chips($('#f-cat'), d.categories.map((c) => [c.id, c.title]), 'cat')
-    chips($('#f-kind'), Object.keys(d.kinds).map((k) => [k, k]), 'kind')
-    chips($('#f-diff'), ['Basic', 'Intermediate', 'Advanced'].map((x) => [x, x]), 'diff')
+    chips($('#f-kind'), Object.keys(d.kinds).map((k) => [k, { svg: 'self-hosted svg', markdown: 'plain markdown', action: 'github action', technique: 'technique' }[k] || k]), 'kind')
     render()
-    if (location.hash) open(location.hash.slice(1))
+    const slug = location.hash.slice(1)
+    if (d.templates.some((t) => t.slug === slug)) open(slug)
+    bootDemo(d.templates.find((t) => t.slug === DEMO_SLUG)).catch(() => { $('#demo-state').textContent = 'demo unavailable' })
   })
   .catch(() => {
-    $('#grid').append(el('div', { className: 'empty', textContent: 'could not load docs/templates.json — run npm run build' }))
+    $('#grid').append(el('div', { className: 'empty', textContent: 'Could not load docs/templates.json. If you cloned the repo, run npm run build and serve the folder over http.' }))
   })
 </script>
 </body>

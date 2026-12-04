@@ -4,14 +4,14 @@ Two families, self-hosted, used only by the gallery page at [`/index.html`](../.
 
 | Family | Files | Role |
 |---|---|---|
-| Instrument Serif | regular, italic (latin + latin-ext) | display — wordmark, template names, panel titles |
-| Instrument Sans | variable 400–700 (latin + latin-ext) | body and UI |
+| Geist | variable 100–900 (latin + latin-ext) | everything you read: headlines, body, UI |
+| DM Mono | 400 and 500 (latin + latin-ext) | the terminal in the hero demo, commands, code, section labels |
 
 ## Why these are here rather than linked
 
 Linking Google Fonts would mean the gallery makes a third-party request on
 every visit, in a repository whose whole argument is that you should not need
-one. 120 KB of woff2 committed here costs less than that argument.
+one. About 95 KB of woff2 committed here costs less than that argument.
 
 ## Why the templates do not use them
 
@@ -26,7 +26,7 @@ the templates do not.
 Both families are licensed under the SIL Open Font License 1.1 — see
 [`OFL.txt`](OFL.txt). Sources:
 
-- Instrument Serif — https://github.com/Instrument/instrument-serif
-- Instrument Sans — https://github.com/Instrument/instrument-sans
+- Geist — https://github.com/vercel/geist-font
+- DM Mono — https://github.com/googlefonts/dm-mono
 
 Subsets were taken from the Google Fonts CDN and are unmodified.
