@@ -83,7 +83,7 @@ The legend panel is where the jokes live — a scale bar in years, a contour int
 
 - **Waypoints are a year and a noun.** `2019 · first team` fits the trail; a sentence would cover the contours it is supposed to sit on.
 - **The summit is now, not the dream.** Name it after what you are working on today. A map shows where you are standing.
-- **Want a different mountain?** The terrain is generated; change the seed and the massif positions in the generator described below and rerun it — never hand-edit the contour paths.
+- **Want a different mountain?** The terrain is generated; change the seed and the massif positions in [`generators/contour-map.mjs`](../../../generators/contour-map.mjs) and rerun it — never hand-edit the contour paths.
 - **Palette:** paper `#fbfaf6` · contour `#b06d33` · index contour `#8a4e1f` · water `#bcd9ec` · trail `#d7322b`.
 
 ## Technical notes
